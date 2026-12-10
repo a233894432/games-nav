@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AI 游戏导航 · Fable 5.2 作品集</title>
+<title>AI 游戏导航 · 作品集</title>
 <meta name="description" content="304 款可立即打开的 AI 生成游戏、3D 世界与网页工具，附试玩与源码链接。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c5cff'/%3E%3Cpath d='M11 9l13 7-13 7z' fill='%23fff'/%3E%3C/svg%3E">
 <script>/* 主题与语言在 CSS 之前定好，避免闪白 */
@@ -21,27 +21,48 @@
 <body>
 <div class="wrap">
   <nav class="topnav" aria-label="主导航">
-    <a href="index.html" class="active" data-i18n="navGames">游戏作品</a>
-    <a href="models.html" data-i18n="navModels">公益 Model 站</a>
-  </nav>
-  <header>
-    <div class="eyebrow"><i></i> <span data-i18n="verified">链接实测</span> · <span id="checked">2026-12-09</span></div>
-    <h1 data-i18n-html="h1">AI 游戏<span class="g">导航站</span></h1>
-    <p class="lede" data-i18n-html="lede">
-      用 Claude Fable 5.2 / GPT ai 做出来、<b>点开就能玩</b>的东西：网页游戏、3D 世界、网页工具和动画短片。
-      共 <b id="h-live">—</b> 个可打开作品，另有 <b id="h-video">—</b> 个只有视频演示，每条都标了作者和源码地址。
-    </p>
-    <p class="lang-note" id="langNote" hidden></p>
-    <div class="stats">
-      <div class="stat"><div class="n" id="s-live">—</div><div class="l" data-i18n="stLive">可试玩作品</div></div>
-      <div class="stat"><div class="n" id="s-games">—</div><div class="l" data-i18n="stGames">网页游戏</div></div>
-      <div class="stat"><div class="n" id="s-repo">—</div><div class="l" data-i18n="stRepo">公开源码</div></div>
-      <div class="stat"><div class="n" id="s-authors">—</div><div class="l" data-i18n="stAuthors">位作者</div></div>
+    <div class="navleft">
+      <a class="brand" href="index.html">PLAYMORA<span class="brand-dot"></span></a>
+      <div class="navlinks">
+        <a href="index.html" class="active" aria-current="page" data-i18n="navGames">游戏作品</a>
+        <a href="models.html" data-i18n="navModels">公益 Model 站</a>
+      </div>
     </div>
+    <div class="prefs">
+      <button class="pbtn" id="themeBtn" type="button" aria-label="切换主题"><span id="themeIco"></span><span id="themeLbl">自动</span></button>
+      <button class="pbtn" id="langBtn" type="button" aria-label="切换语言">EN</button>
+    </div>
+  </nav>
+  <header class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><i></i> <span data-i18n="verified">链接实测</span> · <span id="checked">2026-12-09</span></div>
+      <h1 data-i18n-html="h1">AI 生成的游戏，<span class="g">已经能玩到什么程度？</span></h1>
+      <p class="lede" data-i18n-html="lede">收录由 AI 创建的浏览器游戏、3D 世界、动画与实验工具。直接试玩，查看源码，找到下一种游戏形态。</p>
+      <p class="lang-note" id="langNote" hidden></p>
+      <div class="hero-actions">
+        <button class="btn btn-hero" id="heroExplore" data-i18n="explore">探索热门作品</button>
+        <button class="btn btn-hero-ghost" id="heroOpenSource" data-i18n="exploreSrc">查看开源项目</button>
+      </div>
+      <div class="stats hero-stats">
+        <div class="stat"><div class="n" id="s-total">—</div><div class="l"><span class="en">WORKS</span><span data-i18n="stWorks">收录作品</span></div></div>
+        <div class="stat"><div class="n" id="s-live">—</div><div class="l"><span class="en">PLAYABLE</span><span data-i18n="stLive">可试玩</span></div></div>
+        <div class="stat"><div class="n" id="s-repo">—</div><div class="l"><span class="en">OPEN SOURCE</span><span data-i18n="stRepo">开源</span></div></div>
+        <div class="stat"><div class="n" id="s-authors">—</div><div class="l"><span class="en">AUTHORS</span><span data-i18n="stAuthors">作者</span></div></div>
+      </div>
+    </div>
+    <div class="hero-showcase" id="heroShowcase"></div>
   </header>
 </div>
 
-<div class="toolbar">
+<section class="wrap featured" id="featured">
+  <div class="sec-head">
+    <h2><span class="sec-kicker">TOP 3</span><span data-i18n="featuredTitle">本周精选</span></h2>
+    <span class="sec-sub" data-i18n="featuredSub">按热度挑选，先玩这三款</span>
+  </div>
+  <div class="featured-grid" id="featuredGrid"></div>
+</section>
+
+<div class="toolbar" id="toolbar">
   <div class="wrap">
     <div class="tb-row">
       <div class="search" id="searchBox">
@@ -58,20 +79,24 @@
           <option value="new" data-i18n="sortNew">最新添加</option>
         </select>
       </div>
-      <div class="prefs">
-        <button class="pbtn" id="themeBtn" type="button" aria-label="切换主题"><span id="themeIco"></span><span id="themeLbl">自动</span></button>
-        <button class="pbtn" id="langBtn" type="button" aria-label="切换语言">EN</button>
-      </div>
+      
     </div>
     <div class="chips" id="chips" role="group" aria-label="分区筛选" data-i18n-aria="chipsAria"></div>
     <div class="tb-meta">
       <div><span data-i18n="loaded">已加载</span> <b id="count">0</b><span data-i18n="unit"> 款</span><span id="ofTotal"></span></div>
-      <label class="toggle"><input type="checkbox" id="showVideo"> <span data-i18n="showVideo">含仅视频演示</span></label>
+      <div class="tb-toggles">
+        <label class="toggle"><input type="checkbox" id="onlyRepo"> <span data-i18n="onlyRepo">只看有源码</span></label>
+        <label class="toggle"><input type="checkbox" id="showVideo"> <span data-i18n="showVideo">含仅视频演示</span></label>
+      </div>
     </div>
   </div>
 </div>
 
-<main class="wrap">
+<main class="wrap" id="all">
+  <div class="sec-head">
+    <h2><span class="sec-kicker">ALL WORKS</span><span data-i18n="allTitle">全部作品</span></h2>
+    <span class="sec-sub" data-i18n="allSub">按热度不断往下翻</span>
+  </div>
   <div class="grid" id="grid"></div>
   <div id="empty" class="empty" hidden>
     <div class="big">🔍</div>
@@ -93,7 +118,7 @@
       <a href="https://github.com/fengyiqicoder/awesome-fable-5.2" target="_blank" rel="noopener">fengyiqicoder/awesome-fable-5.2</a>
       （CC0-1.0），链接由原清单实测。作品版权归各作者所有。
     </div>
-    <div><span data-i18n="total">共</span> <span id="f-total">—</span><span data-i18n="records"> 条记录</span> · <a href="admin.html" data-i18n="admin">后台</a></div>
+    <div><span data-i18n="total">共</span> <span id="f-total">—</span><span data-i18n="records"> 条记录</span> · <a href="https://github.com/fengyiqicoder/awesome-fable-5.2/issues" target="_blank" rel="noopener" data-i18n="submit">提交作品</a> · <a href="admin.html" data-i18n="admin">后台</a></div>
   </footer>
 </div>
 
@@ -113,13 +138,16 @@
   var lang = readLang();
   var DICT = {
     zh: {
-      title: 'AI 游戏导航 · Fable 5.2 作品集',
-      h1: 'AI 游戏<span class="g">导航站</span>',
+      title: 'PLAYMORA · AI 游戏展厅',
+      h1: 'AI 生成的游戏，<span class="g">已经能玩到什么程度？</span>',
       admin: '后台',
       verified: '链接实测',
-      lede: '用 Claude Fable 5.2 做出来、<b>点开就能玩</b>的东西：网页游戏、3D 世界、网页工具和动画短片。共 <b id="h-live">—</b> 个可打开作品，另有 <b id="h-video">—</b> 个只有视频演示，每条都标了作者和源码地址。',
+      lede: '收录由 AI 创建的浏览器游戏、3D 世界、动画与实验工具。直接试玩，查看源码，找到下一种游戏形态。',
       note: '',
-      stLive: '可试玩作品', stGames: '网页游戏', stRepo: '公开源码', stAuthors: '位作者',
+      explore: '探索热门作品', exploreSrc: '查看开源项目',
+      featuredTitle: '本周精选', featuredSub: '按热度挑选，先玩这三款',
+      allTitle: '全部作品', allSub: '按热度不断往下翻', onlyRepo: '只看有源码', submit: '提交作品',
+      stWorks: '收录作品', stLive: '可试玩', stRepo: '开源', stAuthors: '作者',
       searchPh: '搜名称、描述或作者…', searchAria: '搜索作品', clearAria: '清空搜索',
       sortAria: '排序', sortLikes: '按热度', sortHot: '按点击', sortName: '按名称', sortNew: '最新添加',
       navGames: '游戏作品', navModels: '公益 Model 站',
@@ -137,13 +165,16 @@
       themeAuto: '自动', themeLight: '亮色', themeDark: '暗色', themeAria: '切换主题', langAria: '切换到英文'
     },
     en: {
-      title: 'AI Game Directory · Fable 5.2 works',
-      h1: 'AI <span class="g">Game Directory</span>',
+      title: 'PLAYMORA · AI Game Gallery',
+      h1: 'AI-made games, <span class="g">how playable are they now?</span>',
       admin: 'Admin',
       verified: 'links verified',
-      lede: 'Made with Claude Fable 5.2, <b>click and play</b>: browser games, 3D worlds, web tools and animated shorts. <b id="h-live">—</b> openable works plus <b id="h-video">—</b> with a video demo only, each credited to its author with source links.',
+      lede: 'Browser games, 3D worlds, animations and experimental tools built with AI. Play them instantly, read the source, and find the next kind of game.',
       note: 'Titles use the English name where the source list has one; descriptions stay in their original language.',
-      stLive: 'playable works', stGames: 'web games', stRepo: 'open source', stAuthors: 'authors',
+      explore: 'Explore popular works', exploreSrc: 'Browse open source',
+      featuredTitle: 'Featured this week', featuredSub: 'Top three by likes — start here',
+      allTitle: 'All works', allSub: 'Scroll by popularity', onlyRepo: 'Open source only', submit: 'Submit a work',
+      stWorks: 'works', stLive: 'playable', stRepo: 'open source', stAuthors: 'authors',
       searchPh: 'Search name, description or author…', searchAria: 'Search works', clearAria: 'Clear search',
       sortAria: 'Sort', sortLikes: 'Most liked', sortHot: 'Most clicked', sortName: 'Name', sortNew: 'Newest',
       navGames: 'Games', navModels: 'Free Model Sites',
@@ -165,7 +196,7 @@
   function catLabel(c){ return lang === 'en' ? (CAT_EN[c] || c) : c; }
   // 单文件预览版会把全部数据内联到 window.__WORKS__；部署版走 /api
   var LOCAL = Array.isArray(window.__WORKS__) ? window.__WORKS__ : null;
-  var state = { q:'', cat:'全部', sort:'likes', showVideo:false, page:1, totalPages:1, total:0, loading:false, acc:[] };
+  var state = { q:'', cat:'全部', sort:'likes', showVideo:false, repo:false, page:1, totalPages:1, total:0, loading:false, acc:[] };
 
   var grid = document.getElementById('grid');
   var empty = document.getElementById('empty');
@@ -209,57 +240,66 @@
   }
 
   /* ---------- 卡片 ---------- */
-  function thumbHTML(w){
+  function kindOf(w){
+    if (w.video_only) return 'showcase';
+    if (/github\.com/i.test(w.play_url || '')) return 'source';
+    return 'play';
+  }
+  function kindLabel(k){ return k === 'showcase' ? 'SHOWCASE' : (k === 'source' ? 'SOURCE' : 'PLAY'); }
+  function titleOf(w){ return lang === 'en' && w.name_en ? w.name_en : w.name; }
+  function subOf(w){
+    var sub = (lang === 'en') ? (w.name !== w.name_en ? w.name : '') : (w.name_en && w.name_en !== w.name ? w.name_en : '');
+    return sub ? String(sub) : '';
+  }
+
+  function thumbHTML(w, eager){
     var idx = w.source_id || w.id || '';
+    var kind = kindOf(w);
     var ph = '<div class="thumb-ph"><b>#' + esc(idx) + '</b></div>';
+    var src = esc(w.thumb_url || '');
     var img = w.thumb_url
-      ? '<img class="thumb-still" data-src="' + esc(w.thumb_url) + '" alt="" decoding="async">'
+      ? '<img class="thumb-still" ' + (eager ? 'src="' + src + '"' : 'data-src="' + src + '"') + ' alt="" decoding="async">'
       : '';
     var gif = w.preview_gif
       ? '<img class="thumb-gif" data-gif="' + esc(w.preview_gif) + '" alt="" decoding="async">'
       : '';
-    var badge = w.video_only ? '<span class="badge vid">' + esc(t('badgeVideo')) + '</span>'
-      : (w.preview_gif ? '<span class="badge gif">GIF</span>' : '');
+    var sub = subOf(w);
     return '<div class="thumb' + (w.thumb_url ? '' : ' is-ph') + '"'
       + (w.preview_gif ? ' data-anim="1" role="button" tabindex="0" aria-label="' + esc(t('playGif')) + '"' : '')
-      + '>' + ph + img + gif + badge + '</div>';
+      + '>'
+      + ph + img + gif
+      + '<span class="thumb-idx">#' + esc(idx) + '</span>'
+      + '<span class="kind-badge ' + kind + '">' + kindLabel(kind) + '</span>'
+      + (w.desc ? '<p class="thumb-desc">' + esc(w.desc) + '</p>' : '')
+      + '<div class="thumb-shade">'
+      + '<div class="thumb-kicker"><span class="tag cat-' + esc(w.category).replace(/\s/g, '') + '">' + esc(catLabel(w.category)) + '</span>'
+      + '<span class="thumb-likes">♥ ' + fmtLikes(w.likes) + '</span></div>'
+      + '<div class="thumb-title">' + esc(titleOf(w)) + '</div>'
+      + (sub ? '<p class="thumb-sub">' + esc(sub) + '</p>' : '')
+      + '</div></div>';
   }
 
-  function cardHTML(w){
-    var isRepo = w.video_only ? false : /github\.com/.test(w.play_url||'');
-    var playLabel = w.video_only ? t('watchVideo') : (isRepo ? t('viewSource') : t('play'));
+  function cardHTML(w, i, featured){
+    var isRepo = !w.video_only && /github\.com/i.test(w.play_url || '');
     var playHref = w.play_url || w.post_url || '';
-    var playIcon = w.video_only
-      ? '<svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20" fill="currentColor" stroke="none"/></svg>'
-      : '<svg viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7"/></svg>';
-    var tags = '<span class="tag cat-' + esc(w.category).replace(/\s/g,'') + '">' + esc(catLabel(w.category)) + '</span>';
-    if (w.repo_url && !isRepo) tags += '<span class="tag ghost">' + esc(t('src')) + '</span>';
-    tags += '<span class="tag like">♥ <b>' + fmtLikes(w.likes) + '</b></span>';
-    var desc = w.desc
-      ? '<p class="c-desc">' + esc(w.desc) + '</p>'
-      : '<p class="c-desc empty">' + (w.video_only ? t('descVideo') : t('descNone')) + '</p>';
-    return '<article class="card" data-id="' + esc(w.id) + '">'
-      + thumbHTML(w)
-      + '<div class="c-top"><span class="idx">#' + esc(w.source_id || w.id) + '</span>'
-      + '<div style="flex:1 1 auto;min-width:0"><h2 class="c-title">' + esc(lang === 'en' && w.name_en ? w.name_en : w.name) + '</h2>'
-      + ((function(){
-          var sub = (lang === 'en') ? (w.name !== w.name_en ? w.name : '') : (w.name_en && w.name_en !== w.name ? w.name_en : '');
-          return sub ? '<p class="c-en">' + esc(sub) + '</p>' : '';
-        })())
-      + '</div></div>'
-      + desc
-      + '<div class="c-tags">' + tags + '</div>'
-      + '<div class="c-author">@<span class="at">' + esc(w.author || '未知') + '</span></div>'
+    var label = w.video_only ? t('watchVideo') : (isRepo ? t('viewSource') : t('play'));
+    return '<article class="card work-card' + (featured ? ' fcard' : '') + '" data-id="' + esc(w.id) + '" style="--i:' + (i || 0) + '">'
+      + thumbHTML(w, !!featured)
+      + (featured && w.desc ? '<p class="fdesc">' + esc(w.desc) + '</p>' : '')
+      + '<div class="card-foot">'
+      + '<span class="c-author">@<span class="at">' + esc(w.author || '未知') + '</span></span>'
       + '<div class="c-actions">'
       + (playHref
-          ? '<a class="btn btn-play' + (isRepo ? ' is-repo' : '') + '" data-track="play" data-id="' + esc(w.id) + '" href="' + esc(playHref) + '" target="_blank" rel="noopener noreferrer">' + playIcon + playLabel + '</a>'
-          : '<span class="btn btn-ghost" style="opacity:.55">' + esc(t('noEntry')) + '</span>')
+          ? '<a class="btn btn-play btn-quick" data-track="play" data-id="' + esc(w.id) + '" href="' + esc(playHref) + '" target="_blank" rel="noopener noreferrer">' + esc(label)
+            + '<svg viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>'
+          : '<span class="btn btn-ghost btn-quick" style="opacity:.55">' + esc(t('noEntry')) + '</span>')
       + (w.repo_url && !isRepo
-          ? '<a class="btn btn-ghost" data-track="repo" data-id="' + esc(w.id) + '" href="' + esc(w.repo_url) + '" target="_blank" rel="noopener noreferrer">' + esc(t('src')) + '</a>'
+          ? '<a class="btn btn-icon" data-track="repo" data-id="' + esc(w.id) + '" href="' + esc(w.repo_url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(t('src')) + '" title="' + esc(t('src')) + '">'
+            + '<svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>'
           : '')
       + '<button class="btn btn-icon" data-copy="' + esc(playHref || w.repo_url || '') + '" aria-label="' + esc(t('copyLink')) + '" title="' + esc(t('copyLink')) + '">'
       + '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg>'
-      + '</button></div></article>';
+      + '</button></div></div></article>';
   }
 
   /* ---------- 数据源：本地内联 or 服务端 API ---------- */
@@ -267,6 +307,7 @@
     var q = state.q.trim().toLowerCase();
     return LOCAL.filter(function(w){
       if (!state.showVideo && w.video_only) return false;
+      if (state.repo && !w.repo_url) return false;
       if (state.cat !== '全部' && w.category !== state.cat) return false;
       if (!q) return true;
       return [w.name, w.name_en, w.desc, w.author].some(function(v){
@@ -294,6 +335,7 @@
     if (state.cat !== '全部') p.set('cat', state.cat);
     if (state.sort !== 'likes') p.set('sort', state.sort);
     if (state.showVideo) p.set('video', '1');
+    if (state.repo) p.set('repo', '1');
     p.set('page', page);
     p.set('pageSize', PAGE);
     var r = await fetch('/api/works?' + p.toString(), { headers: { accept: 'application/json' } });
@@ -317,6 +359,47 @@
     return r.json();
   }
 
+  /* ---------- 本周精选 / Hero 展位 ---------- */
+  var featuredItems = [];
+  function showCardHTML(w, n){
+    var kind = kindOf(w);
+    var href = w.play_url || w.post_url || w.repo_url || '';
+    var tag = href ? 'a' : 'div';
+    var track = (tag === 'a' && (w.play_url || w.post_url)) ? ' data-track="play" data-id="' + esc(w.id) + '"' : '';
+    return '<' + tag + ' class="show-card s' + n + '"'
+      + (tag === 'a' ? ' href="' + esc(href) + '" target="_blank" rel="noopener noreferrer"' + track : '')
+      + '>'
+      + (w.thumb_url ? '<img src="' + esc(w.thumb_url) + '" alt="" decoding="async" onerror="this.remove()">' : '')
+      + '<span class="kind-badge ' + kind + '">' + kindLabel(kind) + '</span>'
+      + '<span class="show-title">' + esc(titleOf(w)) + '</span>'
+      + '</' + tag + '>';
+  }
+  function renderFeatured(){
+    var hero = document.getElementById('heroShowcase');
+    if (hero) hero.innerHTML = featuredItems.slice(0, 3).map(function(w, i){ return showCardHTML(w, i); }).join('');
+    var fg = document.getElementById('featuredGrid');
+    if (fg){
+      fg.innerHTML = featuredItems.slice(0, 3).map(function(w, i){ return cardHTML(w, i, true); }).join('');
+      observeThumbs();
+    }
+  }
+  async function loadFeatured(){
+    try {
+      var items;
+      if (LOCAL){
+        items = LOCAL.filter(function(w){ return w.published !== 0 && !w.video_only; })
+          .sort(function(a, b){ return (b.likes || 0) - (a.likes || 0) || (a.id - b.id); })
+          .slice(0, 3);
+      } else {
+        var r = await fetch('/api/works?sort=likes&pageSize=3', { headers: { accept: 'application/json' } });
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        items = (await r.json()).items || [];
+      }
+      featuredItems = items;
+      renderFeatured();
+    } catch (e) { /* 精选区失败不影响主列表 */ }
+  }
+
   async function load(reset){
     if (state.loading) return;
     state.loading = true;
@@ -325,8 +408,9 @@
     try {
       var d = await fetchPage(state.page);
       state.total = d.total; state.totalPages = d.totalPages;
+      var startIndex = state.acc.length;
       state.acc = state.acc.concat(d.items || []);
-      grid.insertAdjacentHTML('beforeend', (d.items || []).map(cardHTML).join(''));
+      grid.insertAdjacentHTML('beforeend', (d.items || []).map(function(w, i){ return cardHTML(w, startIndex + i); }).join(''));
       countEl.textContent = state.acc.length;
       document.getElementById('ofTotal').textContent = ' / ' + d.total;
       empty.hidden = d.total !== 0;
@@ -369,24 +453,53 @@
   }
   function stopGif(thumb){ thumb.classList.remove('on'); }
 
-  grid.addEventListener('mouseover', function(e){
-    var t = e.target.closest('.thumb[data-anim]'); if (t) playGif(t);
-  });
-  grid.addEventListener('mouseout', function(e){
-    var t = e.target.closest('.thumb[data-anim]'); if (!t) return;
-    if (t.contains(e.relatedTarget)) return;
-    stopGif(t);
-  });
-  grid.addEventListener('click', function(e){
-    var t = e.target.closest('.thumb[data-anim]');
-    if (t && !e.target.closest('[data-copy]')){
-      if (t.classList.contains('on')) stopGif(t); else playGif(t);
-      return;
-    }
-    var b = e.target.closest('[data-copy]'); if (!b) return;
-    copy(b.getAttribute('data-copy'));
-    b.classList.add('done'); setTimeout(function(){ b.classList.remove('done'); }, 1200);
-  });
+  function reducedMotion(){
+    return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+  function bindCardGrid(el){
+    if (!el) return;
+    el.addEventListener('mouseover', function(e){
+      var t = e.target.closest('.thumb[data-anim]'); if (t) playGif(t);
+    });
+    el.addEventListener('mouseout', function(e){
+      var t = e.target.closest('.thumb[data-anim]'); if (!t) return;
+      if (t.contains(e.relatedTarget)) return;
+      stopGif(t);
+    });
+    el.addEventListener('click', function(e){
+      var t = e.target.closest('.thumb[data-anim]');
+      if (t && !e.target.closest('[data-copy]')){
+        if (t.classList.contains('on')) stopGif(t); else playGif(t);
+        return;
+      }
+      var b = e.target.closest('[data-copy]'); if (!b) return;
+      copy(b.getAttribute('data-copy'));
+      b.classList.add('done'); setTimeout(function(){ b.classList.remove('done'); }, 1200);
+    });
+    el.addEventListener('keydown', function(e){
+      var t = e.target.closest && e.target.closest('.thumb[data-anim]');
+      if (t && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); t.classList.contains('on') ? stopGif(t) : playGif(t); }
+    });
+    // 静态首帧加载失败 → 退化成占位块，不出破图
+    el.addEventListener('error', function(e){
+      var img = e.target;
+      if (img.classList && img.classList.contains('thumb-still')){
+        img.style.opacity = '0';
+        var t = img.closest('.thumb'); if (t) t.classList.add('is-ph');
+      }
+    }, true);
+    // 鼠标附近柔和光晕（尊重 reduced-motion）
+    el.addEventListener('pointermove', function(e){
+      if (reducedMotion()) return;
+      var card = e.target.closest('.work-card'); if (!card) return;
+      var r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  }
+  bindCardGrid(grid);
+  bindCardGrid(document.getElementById('featuredGrid'));
+
   // 点击统计：只用 sendBeacon，target=_blank 跳转也不会丢请求；同页同作品同类型只报一次
   var trackSent = {};
   function trackClick(a){
@@ -403,28 +516,18 @@
       fetch('/api/click', { method: 'POST', headers: { 'content-type': 'application/json' }, body: payload, keepalive: true }).catch(function(){});
     }
   }
-  grid.addEventListener('click', function(e){ trackClick(e.target.closest('a[data-track]')); });
-  grid.addEventListener('auxclick', function(e){ if (e.button === 1) trackClick(e.target.closest('a[data-track]')); });
-  grid.addEventListener('keydown', function(e){
-    var t = e.target.closest && e.target.closest('.thumb[data-anim]');
-    if (t && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); t.classList.contains('on') ? stopGif(t) : playGif(t); }
+  [grid, document.getElementById('featuredGrid'), document.getElementById('heroShowcase')].forEach(function(el){
+    if (!el) return;
+    el.addEventListener('click', function(e){ trackClick(e.target.closest('a[data-track]')); });
+    el.addEventListener('auxclick', function(e){ if (e.button === 1) trackClick(e.target.closest('a[data-track]')); });
   });
-  // 静态首帧加载失败 → 退化成占位块，不出破图
-  grid.addEventListener('error', function(e){
-    var img = e.target;
-    if (img.classList && img.classList.contains('thumb-still')){
-      var t = img.closest('.thumb'); if (t) t.classList.add('is-ph');
-    }
-  }, true);
 
   /* ---------- 统计 / chips ---------- */
   var lastStats = null;
   function renderStats(s){
     lastStats = s;
+    document.getElementById('s-total').textContent = s.total;
     document.getElementById('s-live').textContent = s.live;
-    document.getElementById('h-live').textContent = s.live;
-    document.getElementById('h-video').textContent = s.video;
-    document.getElementById('s-games').textContent = (s.byCategory && s.byCategory['游戏']) || 0;
     document.getElementById('s-repo').textContent = s.withRepo;
     document.getElementById('s-authors').textContent = s.authors;
     document.getElementById('f-total').textContent = s.total;
@@ -455,10 +558,19 @@
   });
   document.getElementById('sort').addEventListener('change', function(e){ state.sort = e.target.value; syncURL(); load(true); });
   document.getElementById('showVideo').addEventListener('change', function(e){ state.showVideo = e.target.checked; syncURL(); load(true); });
+  document.getElementById('onlyRepo').addEventListener('change', function(e){ state.repo = e.target.checked; syncURL(); load(true); });
+
+  function scrollToEl(el){ if (el) el.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' }); }
+  document.getElementById('heroExplore').addEventListener('click', function(){ scrollToEl(document.getElementById('featured')); });
+  document.getElementById('heroOpenSource').addEventListener('click', function(){
+    state.repo = true; document.getElementById('onlyRepo').checked = true;
+    syncURL(); load(true); scrollToEl(document.getElementById('toolbar'));
+  });
   document.getElementById('reset').addEventListener('click', function(){
-    state.q=''; state.cat='全部'; state.sort='likes'; state.showVideo=false;
+    state.q=''; state.cat='全部'; state.sort='likes'; state.showVideo=false; state.repo=false;
     qEl.value=''; searchBox.classList.remove('has');
     document.getElementById('sort').value='likes'; document.getElementById('showVideo').checked=false;
+    document.getElementById('onlyRepo').checked=false;
     [].forEach.call(chipsEl.children, function(c){ c.setAttribute('aria-pressed', String(c.dataset.cat === '全部')); });
     syncURL(); load(true);
   });
@@ -481,6 +593,7 @@
     if (state.cat !== '全部') p.set('cat', state.cat);
     if (state.sort !== 'likes') p.set('sort', state.sort);
     if (state.showVideo) p.set('video','1');
+    if (state.repo) p.set('repo','1');
     var s = p.toString();
     if (LOCAL) return; // 单文件版不改地址栏
     history.replaceState(null, '', s ? '?' + s : location.pathname);
@@ -492,6 +605,7 @@
     if (p.get('cat') && CATS.indexOf(p.get('cat')) > -1) state.cat = p.get('cat');
     if (p.get('sort')){ state.sort = p.get('sort'); document.getElementById('sort').value = state.sort; }
     if (p.get('video') === '1'){ state.showVideo = true; document.getElementById('showVideo').checked = true; }
+    if (p.get('repo') === '1'){ state.repo = true; document.getElementById('onlyRepo').checked = true; }
   }
 
   /* ---------- 主题切换 ---------- */
@@ -550,6 +664,7 @@
     lang = (lang === 'zh') ? 'en' : 'zh';
     try { localStorage.setItem(LANG_KEY, lang); } catch(e){}
     applyLang();
+    renderFeatured();
     paintChips();
     load(true);
   }
@@ -564,6 +679,7 @@
 
   applyLang();
   fromURL();
+  loadFeatured();
   statsData().then(function(s){ counts = s.byCategory || {}; grandTotal = s.total || 0; renderStats(s); })
     .catch(function(){ counts = {}; grandTotal = 0; })
     .then(function(){ paintChips(); return load(true); });

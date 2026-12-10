@@ -18,19 +18,27 @@
 <body>
 <div class="wrap">
   <nav class="topnav" aria-label="主导航">
-    <a href="index.html">游戏作品</a>
-    <a href="models.html" class="active" aria-current="page">公益 Model 站</a>
+    <div class="navleft">
+      <a class="brand" href="index.html">PLAYMORA<span class="brand-dot"></span></a>
+      <div class="navlinks">
+        <a href="index.html">游戏作品</a>
+        <a href="models.html" class="active" aria-current="page">公益 Model 站</a>
+      </div>
+    </div>
+    <div class="prefs">
+      <button class="pbtn" id="themeBtn" type="button" aria-label="切换主题"><span id="themeIco"></span><span id="themeLbl">自动</span></button>
+    </div>
   </nav>
   <header>
-    <div class="eyebrow"><i></i> 邀请链接 · 持续收录</div>
+    <div class="eyebrow"><i></i> 邀请链接 · 持续收录 <span class="beta-tag">BETA</span></div>
     <h1>公益 <span class="g">Model 站</span></h1>
     <p class="lede">
       整理愿意公开分享额度的 AI 模型站点，<b>点开邀请链接即可注册</b>。
       各站规则、额度和可用模型以站点实际说明为准。
     </p>
-    <div class="stats">
+    <div class="stats" id="mstats" hidden>
       <div class="stat"><div class="n" id="s-sites">—</div><div class="l">收录站点</div></div>
-      <div class="stat"><div class="n" id="s-clicks">—</div><div class="l">累计访问</div></div>
+      <div class="stat" id="stat-clicks"><div class="n" id="s-clicks">—</div><div class="l">累计访问</div></div>
       <div class="stat"><div class="n" id="s-providers">—</div><div class="l">运营方</div></div>
     </div>
   </header>
@@ -51,9 +59,6 @@
           <option value="clicks">访问最多</option>
           <option value="name">按名称</option>
         </select>
-      </div>
-      <div class="prefs">
-        <button class="pbtn" id="themeBtn" type="button" aria-label="切换主题"><span id="themeIco"></span><span id="themeLbl">自动</span></button>
       </div>
     </div>
     <div class="tb-meta">
@@ -164,11 +169,15 @@
   }
 
   function renderStats(){
+    var totalClicks = items.reduce(function(n, m){ return n + (Number(m.clicks) || 0); }, 0);
     document.getElementById('s-sites').textContent = items.length;
-    document.getElementById('s-clicks').textContent = fmt(items.reduce(function(n, m){ return n + (Number(m.clicks) || 0); }, 0));
+    document.getElementById('s-clicks').textContent = fmt(totalClicks);
     var providers = {};
     items.forEach(function(m){ var p = (m.provider || '').trim(); if (p) providers[p.toLowerCase()] = 1; });
     document.getElementById('s-providers').textContent = Object.keys(providers).length;
+    // 数据太少时不展示统计栏，避免“1 个站点 / 0 次访问”削弱信任
+    document.getElementById('mstats').hidden = items.length < 2;
+    document.getElementById('stat-clicks').hidden = totalClicks === 0;
   }
 
   function load(){

@@ -74,11 +74,13 @@ export async function onRequestGet({ request, env }) {
   const page = Math.max(1, int(url.searchParams.get('page'), 1));
   const pageSize = Math.min(100, Math.max(1, int(url.searchParams.get('pageSize'), 48)));
   const video = url.searchParams.get('video') === '1';
+  const repo = url.searchParams.get('repo') === '1';
 
   const where = [];
   const args = [];
   if (!isAdmin) where.push('published = 1');
   if (!video) where.push('video_only = 0');
+  if (repo) where.push("repo_url <> ''");
   if (cat && cat !== '全部' && CATEGORIES.includes(cat)) {
     where.push('category = ?');
     args.push(cat);

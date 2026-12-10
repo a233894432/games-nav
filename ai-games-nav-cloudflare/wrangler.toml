@@ -26,3 +26,19 @@ GIF_BASE = "https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/ma
 # ADMIN_PASSWORD 不要写在这里（会进 git），用：
 #   npx wrangler secret put ADMIN_PASSWORD
 # 本地开发放 .dev.vars
+
+# 开启日志
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+persist = true
+
+[observability.traces]
+enabled = false
+head_sampling_rate = 1
+persist = true
+
+[observability.issue_detection]
+enabled = false
+

@@ -88,6 +88,11 @@ await check('分区 3D 世界 = 65', async () => {
   const d = await body(await get('?cat=' + encodeURIComponent('3D 世界')));
   assert.equal(d.total, 65);
 });
+await check('只看有源码 = 73', async () => {
+  const d = await body(await get('?repo=1&pageSize=100'));
+  assert.equal(d.total, 73);
+  assert.ok(d.items.every((i) => i.repo_url));
+});
 await check('含仅视频 = 479', async () => {
   const d = await body(await get('?video=1'));
   assert.equal(d.total, 479);
