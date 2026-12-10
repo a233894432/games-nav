@@ -3,9 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AI 游戏导航 · 作品集</title>
-<meta name="description" content="304 款可立即打开的 AI 生成游戏、3D 世界与网页工具，附试玩与源码链接。">
+<title>PLAYMORA · AI 游戏展厅 — 立即可玩的 AI 生成游戏、3D 世界与动画</title>
+<meta name="description" content="收录数百款点开就能玩的 AI 生成浏览器游戏、3D 世界、动画与实验工具，附试玩、源码与作者信息，链接逐条实测，持续更新。">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://games.playmora.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PLAYMORA">
+<meta property="og:title" content="PLAYMORA · AI 游戏展厅">
+<meta property="og:description" content="数百款点开就能玩的 AI 生成浏览器游戏、3D 世界与动画，附试玩与源码链接。">
+<meta property="og:url" content="https://games.playmora.app/">
+<meta property="og:image" content="https://games.playmora.app/thumbs/173.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PLAYMORA · AI 游戏展厅">
+<meta name="twitter:description" content="数百款点开就能玩的 AI 生成浏览器游戏、3D 世界与动画，附试玩与源码链接。">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"PLAYMORA","alternateName":"AI 游戏展厅","url":"https://games.playmora.app/","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://games.playmora.app/?q={search_term_string}"},"query-input":"required name=search_term_string"}}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c5cff'/%3E%3Cpath d='M11 9l13 7-13 7z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
+<meta name="theme-color" content="#0b0c12">
 <script>/* 主题与语言在 CSS 之前定好，避免闪白 */
 (function(){var d=document.documentElement;try{
   var m=localStorage.getItem("nav-theme")||"auto";
@@ -13,8 +29,11 @@
   d.setAttribute("data-theme",dark?"dark":"light");d.setAttribute("data-theme-mode",m);
   d.style.colorScheme=dark?"dark":"light";
   var lg=localStorage.getItem("nav-lang");
-  if(lg!=="zh"&&lg!=="en"){lg=/^zh/i.test(navigator.language||"zh")?"zh":"en";}
-  d.lang=lg==="en"?"en":"zh-CN";
+  if("zh en ja ko es".split(" ").indexOf(lg)<0){
+    var nal=(navigator.language||"zh").toLowerCase();
+    lg=nal.indexOf("zh")===0?"zh":nal.indexOf("ja")===0?"ja":nal.indexOf("ko")===0?"ko":nal.indexOf("es")===0?"es":"en";
+  }
+  d.lang=lg==="en"?"en":lg==="zh"?"zh-CN":lg;
 }catch(e){d.setAttribute("data-theme","dark");}})();</script>
 <link rel="stylesheet" href="app.css">
 </head>
@@ -129,11 +148,25 @@
   "use strict";
   var PAGE = 48;
   var CATS = ['全部','游戏','3D 世界','网页工具','动画','仅视频'];
-  var CAT_EN = {'全部':'All','游戏':'Games','3D 世界':'3D Worlds','网页工具':'Web Tools','动画':'Animations','仅视频':'Video only'};
+  var LANGS = ['zh','en','ja','ko','es'];
+  var LANG_NAME = { zh: '中', en: 'EN', ja: '日', ko: '한', es: 'ES' };
+  var CAT_I18N = {
+    '全部': { zh:'全部', en:'All', ja:'すべて', ko:'전체', es:'Todo' },
+    '游戏': { zh:'游戏', en:'Games', ja:'ゲーム', ko:'게임', es:'Juegos' },
+    '3D 世界': { zh:'3D 世界', en:'3D Worlds', ja:'3D ワールド', ko:'3D 월드', es:'Mundos 3D' },
+    '网页工具': { zh:'网页工具', en:'Web Tools', ja:'Webツール', ko:'웹 도구', es:'Herramientas' },
+    '动画': { zh:'动画', en:'Animations', ja:'アニメ', ko:'애니메이션', es:'Animaciones' },
+    '仅视频': { zh:'仅视频', en:'Video only', ja:'動画のみ', ko:'동영상만', es:'Solo video' }
+  };
   var LANG_KEY = 'nav-lang', THEME_KEY = 'nav-theme';
   function readLang(){
-    try { var v = localStorage.getItem(LANG_KEY); if (v === 'zh' || v === 'en') return v; } catch(e){}
-    return /^zh/i.test(navigator.language || 'zh') ? 'zh' : 'en';
+    try { var v = localStorage.getItem(LANG_KEY); if (LANGS.indexOf(v) > -1) return v; } catch(e){}
+    var nal = (navigator.language || 'zh').toLowerCase();
+    if (nal.indexOf('zh') === 0) return 'zh';
+    if (nal.indexOf('ja') === 0) return 'ja';
+    if (nal.indexOf('ko') === 0) return 'ko';
+    if (nal.indexOf('es') === 0) return 'es';
+    return 'en';
   }
   var lang = readLang();
   var DICT = {
@@ -162,7 +195,7 @@
       loadFail: '加载失败：', apiDown: '接口没连上', apiDownText: '确认 D1 已建表并导入数据（见部署说明）',
       footerSrc: '数据来自 GitHub 开源清单 <a href="https://github.com/fengyiqicoder/awesome-fable-5.2" target="_blank" rel="noopener">fengyiqicoder/awesome-fable-5.2</a>（CC0-1.0），链接由原清单实测。作品版权归各作者所有。',
       total: '共', records: ' 条记录',
-      themeAuto: '自动', themeLight: '亮色', themeDark: '暗色', themeAria: '切换主题', langAria: '切换到英文'
+      themeAuto: '自动', themeLight: '亮色', themeDark: '暗色', themeAria: '切换主题', langAria: '切换语言'
     },
     en: {
       title: 'PLAYMORA · AI Game Gallery',
@@ -189,11 +222,92 @@
       loadFail: 'Failed to load: ', apiDown: 'API not reachable', apiDownText: 'Check that D1 is created and seeded (see the deployment notes)',
       footerSrc: 'Data from the open-source list <a href="https://github.com/fengyiqicoder/awesome-fable-5.2" target="_blank" rel="noopener">fengyiqicoder/awesome-fable-5.2</a> (CC0-1.0); links verified against the original list. Each work belongs to its author.',
       total: '', records: ' records',
-      themeAuto: 'Auto', themeLight: 'Light', themeDark: 'Dark', themeAria: 'Switch theme', langAria: 'Switch to Chinese'
+      themeAuto: 'Auto', themeLight: 'Light', themeDark: 'Dark', themeAria: 'Switch theme', langAria: 'Switch language'
+    },
+    ja: {
+      title: 'PLAYMORA · AIゲームギャラリー',
+      h1: 'AIが作ったゲーム、<span class="g">どこまで遊べる？</span>',
+      admin: '管理',
+      verified: 'リンク検証済み',
+      lede: 'AIが作ったブラウザゲーム、3Dワールド、アニメ、実験ツールのコレクション。すぐに遊べて、ソースコードも読める。',
+      note: '',
+      explore: '人気作品を探る', exploreSrc: 'オープンソースを見る',
+      featuredTitle: '今週の注目', featuredSub: 'いいね数トップ3、まずはこの3本',
+      allTitle: 'すべての作品', allSub: '人気順にスクロール', onlyRepo: 'ソースありのみ', submit: '作品を投稿',
+      stWorks: '収録作品', stLive: 'プレイ可能', stRepo: 'オープンソース', stAuthors: '作者',
+      searchPh: '名前・説明・作者を検索…', searchAria: '作品を検索', clearAria: '検索をクリア',
+      sortAria: '並び替え', sortLikes: 'いいね順', sortHot: 'クリック順', sortName: '名前順', sortNew: '新着順',
+      navGames: 'ゲーム作品', navModels: '無料Modelサイト',
+      chipsAria: 'カテゴリで絞り込み',
+      loaded: '表示中', unit: '本', showVideo: '動画のみの作品を含む',
+      emptyTitle: '該当する作品がありません', emptyText: 'キーワードを変えるか「すべて」に戻してみてください', reset: 'フィルタをリセット',
+      more: 'さらに読み込む',
+      play: 'プレイ', viewSource: 'ソースを見る', watchVideo: '動画を見る', src: 'ソース', copyLink: 'リンクをコピー', noEntry: 'リンクなし',
+      playGif: 'アニメーションを再生', badgeVideo: '▶ 動画',
+      descVideo: '動画デモのみで、プレイ可能なページはありません', descNone: '元のリストに説明がありません',
+      copied: 'リンクをコピーしました：', copyFail: 'コピーに失敗しました。手動で選択してください',
+      loadFail: '読み込み失敗：', apiDown: 'APIに接続できません', apiDownText: 'D1の作成とデータ投入を確認してください（デプロイ手順を参照）',
+      footerSrc: 'データはGitHubのオープンソースリスト <a href="https://github.com/fengyiqicoder/awesome-fable-5.2" target="_blank" rel="noopener">fengyiqicoder/awesome-fable-5.2</a>（CC0-1.0）より。リンクは元リストで検証済み。作品の著作権は各作者に帰属します。',
+      total: '全', records: ' 件',
+      themeAuto: '自動', themeLight: 'ライト', themeDark: 'ダーク', themeAria: 'テーマを切り替え', langAria: '言語を切り替え'
+    },
+    ko: {
+      title: 'PLAYMORA · AI 게임 갤러리',
+      h1: 'AI가 만든 게임, <span class="g">얼마나 플레이할 수 있을까?</span>',
+      admin: '관리자',
+      verified: '링크 검증 완료',
+      lede: 'AI로 만든 브라우저 게임, 3D 월드, 애니메이션, 실험 도구 모음. 바로 플레이하고, 소스 코드도 확인하세요.',
+      note: '',
+      explore: '인기 작품 탐색', exploreSrc: '오픈소스 둘러보기',
+      featuredTitle: '이번 주 추천', featuredSub: '좋아요 Top 3, 여기서 시작하세요',
+      allTitle: '전체 작품', allSub: '인기 순으로 계속 스크롤', onlyRepo: '소스 있는 것만', submit: '작품 제출',
+      stWorks: '수록 작품', stLive: '플레이 가능', stRepo: '오픈소스', stAuthors: '제작자',
+      searchPh: '이름·설명·제작자 검색…', searchAria: '작품 검색', clearAria: '검색 지우기',
+      sortAria: '정렬', sortLikes: '좋아요순', sortHot: '클릭순', sortName: '이름순', sortNew: '최신순',
+      navGames: '게임 작품', navModels: '무료 Model 사이트',
+      chipsAria: '카테고리 필터',
+      loaded: '표시 중', unit: '개', showVideo: '동영상 전용 작품 포함',
+      emptyTitle: '일치하는 작품이 없습니다', emptyText: '다른 키워드로 검색하거나「전체」로 돌아가 보세요', reset: '필터 초기화',
+      more: '더 불러오기',
+      play: '플레이', viewSource: '소스 보기', watchVideo: '영상 보기', src: '소스', copyLink: '링크 복사', noEntry: '링크 없음',
+      playGif: '애니메이션 재생', badgeVideo: '▶ 동영상',
+      descVideo: '동영상 데모만 있으며 플레이 가능한 페이지가 없습니다', descNone: '원본 목록에 설명이 없습니다',
+      copied: '링크 복사됨: ', copyFail: '복사 실패, 직접 선택해 주세요',
+      loadFail: '불러오기 실패: ', apiDown: 'API에 연결할 수 없습니다', apiDownText: 'D1 생성 및 데이터 입력을 확인하세요(배포 안내 참조)',
+      footerSrc: '데이터는 GitHub 오픈소스 목록 <a href="https://github.com/fengyiqicoder/awesome-fable-5.2" target="_blank" rel="noopener">fengyiqicoder/awesome-fable-5.2</a>(CC0-1.0)에서 가져왔습니다. 링크는 원본 목록 기준으로 검증되었습니다. 저작권은 각 제작자에게 있습니다.',
+      total: '총', records: '개 기록',
+      themeAuto: '자동', themeLight: '라이트', themeDark: '다크', themeAria: '테마 전환', langAria: '언어 전환'
+    },
+    es: {
+      title: 'PLAYMORA · Galería de juegos con IA',
+      h1: 'Juegos creados con IA, <span class="g">¿hasta dónde se pueden jugar?</span>',
+      admin: 'Admin',
+      verified: 'enlaces verificados',
+      lede: 'Colección de juegos de navegador, mundos 3D, animaciones y herramientas experimentales hechas con IA. Juega al instante y lee el código fuente.',
+      note: '',
+      explore: 'Explorar populares', exploreSrc: 'Ver código abierto',
+      featuredTitle: 'Destacados de la semana', featuredSub: 'Los 3 más valorados, empieza aquí',
+      allTitle: 'Todas las obras', allSub: 'Sigue desplazándote por popularidad', onlyRepo: 'Solo con código', submit: 'Enviar una obra',
+      stWorks: 'obras', stLive: 'jugables', stRepo: 'código abierto', stAuthors: 'autores',
+      searchPh: 'Busca por nombre, descripción o autor…', searchAria: 'Buscar obras', clearAria: 'Borrar búsqueda',
+      sortAria: 'Ordenar', sortLikes: 'Más valorados', sortHot: 'Más clicados', sortName: 'Nombre', sortNew: 'Más recientes',
+      navGames: 'Obras', navModels: 'Sitios Model gratis',
+      chipsAria: 'Filtrar por categoría',
+      loaded: 'Mostrando', unit: '', showVideo: 'Incluir solo video',
+      emptyTitle: 'Ninguna coincidencia', emptyText: 'Prueba otra palabra o vuelve a «Todo»', reset: 'Restablecer filtros',
+      more: 'Cargar más',
+      play: 'Jugar', viewSource: 'Ver código', watchVideo: 'Ver video', src: 'Código', copyLink: 'Copiar enlace', noEntry: 'Sin enlace',
+      playGif: 'Reproducir animación', badgeVideo: '▶ Video',
+      descVideo: 'Solo demo en video, sin página jugable', descNone: 'Sin descripción en la lista original',
+      copied: 'Enlace copiado: ', copyFail: 'Error al copiar, selecciónalo manualmente',
+      loadFail: 'Error al cargar: ', apiDown: 'API no disponible', apiDownText: 'Verifica que D1 esté creada y con datos (ver notas de despliegue)',
+      footerSrc: 'Datos de la lista open source <a href="https://github.com/fengyiqicoder/awesome-fable-5.2" target="_blank" rel="noopener">fengyiqicoder/awesome-fable-5.2</a> (CC0-1.0); enlaces verificados contra la lista original. Cada obra pertenece a su autor.',
+      total: '', records: ' registros',
+      themeAuto: 'Auto', themeLight: 'Claro', themeDark: 'Oscuro', themeAria: 'Cambiar tema', langAria: 'Cambiar idioma'
     }
   };
   function t(k){ var d = DICT[lang] || DICT.zh; return d[k] != null ? d[k] : (DICT.zh[k] != null ? DICT.zh[k] : k); }
-  function catLabel(c){ return lang === 'en' ? (CAT_EN[c] || c) : c; }
+  function catLabel(c){ var m = CAT_I18N[c]; return m ? (m[lang] || m.zh) : c; }
   // 单文件预览版会把全部数据内联到 window.__WORKS__；部署版走 /api
   var LOCAL = Array.isArray(window.__WORKS__) ? window.__WORKS__ : null;
   var state = { q:'', cat:'全部', sort:'likes', showVideo:false, repo:false, page:1, totalPages:1, total:0, loading:false, acc:[] };
@@ -246,9 +360,9 @@
     return 'play';
   }
   function kindLabel(k){ return k === 'showcase' ? 'SHOWCASE' : (k === 'source' ? 'SOURCE' : 'PLAY'); }
-  function titleOf(w){ return lang === 'en' && w.name_en ? w.name_en : w.name; }
+  function titleOf(w){ return lang !== 'zh' && w.name_en ? w.name_en : w.name; }
   function subOf(w){
-    var sub = (lang === 'en') ? (w.name !== w.name_en ? w.name : '') : (w.name_en && w.name_en !== w.name ? w.name_en : '');
+    var sub = (lang !== 'zh') ? (w.name !== w.name_en ? w.name : '') : (w.name_en && w.name_en !== w.name ? w.name_en : '');
     return sub ? String(sub) : '';
   }
 
@@ -642,7 +756,7 @@
 
   /* ---------- 语言切换 ---------- */
   function applyLang(){
-    document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+    document.documentElement.lang = lang === 'en' ? 'en' : (lang === 'zh' ? 'zh-CN' : lang);
     document.title = t('title');
     var i, list;
     list = document.querySelectorAll('[data-i18n]');
@@ -656,12 +770,17 @@
     var note = document.getElementById('langNote');
     if (note){ note.hidden = !t('note'); note.textContent = t('note') || ''; }
     var lb = document.getElementById('langBtn');
-    if (lb){ lb.textContent = lang === 'zh' ? 'EN' : '中'; lb.setAttribute('aria-label', t('langAria')); }
+    if (lb){
+      // 显示下一个可切换的语言，循环切换
+      var next = LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length];
+      lb.textContent = LANG_NAME[next] || next;
+      lb.setAttribute('aria-label', t('langAria'));
+    }
     if (lastStats) renderStats(lastStats);
     paintTheme();
   }
   function switchLang(){
-    lang = (lang === 'zh') ? 'en' : 'zh';
+    lang = LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length];
     try { localStorage.setItem(LANG_KEY, lang); } catch(e){}
     applyLang();
     renderFeatured();
