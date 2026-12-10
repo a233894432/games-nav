@@ -29,8 +29,9 @@
   d.setAttribute("data-theme",dark?"dark":"light");d.setAttribute("data-theme-mode",m);
   d.style.colorScheme=dark?"dark":"light";
   var lg=localStorage.getItem("nav-lang");
+  var sl=d.getAttribute("data-lang"); /* Worker 按 Accept-Language 注入 */
   if("zh en ja ko es".split(" ").indexOf(lg)<0){
-    var nal=(navigator.language||"zh").toLowerCase();
+    var nal=(sl||navigator.language||"zh").toLowerCase();
     lg=nal.indexOf("zh")===0?"zh":nal.indexOf("ja")===0?"ja":nal.indexOf("ko")===0?"ko":nal.indexOf("es")===0?"es":"en";
   }
   d.lang=lg==="en"?"en":lg==="zh"?"zh-CN":lg;
@@ -159,14 +160,20 @@
     '仅视频': { zh:'仅视频', en:'Video only', ja:'動画のみ', ko:'동영상만', es:'Solo video' }
   };
   var LANG_KEY = 'nav-lang', THEME_KEY = 'nav-theme';
-  function readLang(){
-    try { var v = localStorage.getItem(LANG_KEY); if (LANGS.indexOf(v) > -1) return v; } catch(e){}
-    var nal = (navigator.language || 'zh').toLowerCase();
-    if (nal.indexOf('zh') === 0) return 'zh';
-    if (nal.indexOf('ja') === 0) return 'ja';
-    if (nal.indexOf('ko') === 0) return 'ko';
-    if (nal.indexOf('es') === 0) return 'es';
+  function pickLang(pref){
+    pref = String(pref || '').toLowerCase();
+    if (pref.indexOf('zh') === 0) return 'zh';
+    if (pref.indexOf('ja') === 0) return 'ja';
+    if (pref.indexOf('ko') === 0) return 'ko';
+    if (pref.indexOf('es') === 0) return 'es';
     return 'en';
+  }
+  function readLang(){
+    // 1) 用户手动选过 → 2) 服务端按 Accept-Language 注入的 data-lang → 3) 浏览器语言
+    try { var v = localStorage.getItem(LANG_KEY); if (LANGS.indexOf(v) > -1) return v; } catch(e){}
+    var serverLang = document.documentElement.getAttribute('data-lang');
+    if (serverLang) return pickLang(serverLang);
+    return pickLang(navigator.language || 'zh');
   }
   var lang = readLang();
   var DICT = {
@@ -782,6 +789,11 @@
   function switchLang(){
     lang = LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length];
     try { localStorage.setItem(LANG_KEY, lang); } catch(e){}
+    // 记住 ?lang=，刷新后服务端仍能按指定语言返回
+    try {
+      var u = new URL(location.href), cur = u.searchParams.get('lang');
+      if (cur !== lang){ u.searchParams.set('lang', lang); history.replaceState(null, '', u); }
+    } catch(e){}
     applyLang();
     renderFeatured();
     paintChips();

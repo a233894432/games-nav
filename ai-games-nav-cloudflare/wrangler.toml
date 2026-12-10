@@ -9,6 +9,10 @@ directory = "./public"
 binding = "ASSETS"
 not_found_handling = "none"
 
+# 让 HTML 请求先经过 Worker（否则命中已有文件的请求会被资源层直接返回，
+# Worker 里的语言协商就不会生效）。其余静态资源仍然走资源层，不受影响。
+run_worker_first = ["/*.html", "/", "/models", "/admin"]
+
 # D1：`wrangler d1 create ai_games_nav` 之后把 database_id 填进来
 [[d1_databases]]
 binding = "DB"

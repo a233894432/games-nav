@@ -13,9 +13,10 @@ AI 游戏导航站：Cloudflare Workers + D1 + 静态资源。数据来自开源
 ```bash
 npm run dev              # 本地开发 :8788（wrangler dev）
 npm run dev:scheduled    # 带 --test-scheduled，可手动触发 cron
-npm test                 # = test:api + test:sync（全部接口与同步逻辑测试）
+npm test                 # = test:api + test:sync + test:route（全部测试）
 npm run test:api         # 只跑接口层测试
 npm run test:sync        # 只跑同步逻辑测试
+npm run test:route       # 只跑路由/多语言协商测试
 npm run data             # 从 data/raw_works.json 重新生成 data/works.json
 npm run seed             # 生成 seed.sql 并导入本地 D1
 npm run seed:remote      # 同上，导入远程 D1
