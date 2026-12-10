@@ -35,3 +35,24 @@ CREATE INDEX idx_works_pub_cat  ON works(published, category);
 CREATE INDEX idx_works_likes    ON works(published, likes DESC);
 CREATE INDEX idx_works_created  ON works(published, created_at DESC);
 CREATE INDEX idx_works_source   ON works(source_id);
+
+-- 公益 Model 站（后台手工维护，无上游同步）
+DROP TABLE IF EXISTS model_sites;
+
+CREATE TABLE model_sites (
+  id          INTEGER PRIMARY KEY AUTOINCREMENT,
+  name        TEXT    NOT NULL,
+  url         TEXT    NOT NULL DEFAULT '',      -- 邀请链接
+  home_url    TEXT    DEFAULT '',               -- 站点主页（可选）
+  provider    TEXT    DEFAULT '',               -- 运营方/社区
+  desc        TEXT    DEFAULT '',
+  tags        TEXT    DEFAULT '',               -- 逗号分隔，前台拆开显示
+  note        TEXT    DEFAULT '',               -- 邀请说明/额度提示
+  clicks      INTEGER NOT NULL DEFAULT 0,
+  sort_order  INTEGER NOT NULL DEFAULT 0,       -- 越小越靠前
+  published   INTEGER NOT NULL DEFAULT 1,
+  created_at  TEXT    NOT NULL DEFAULT (datetime('now')),
+  updated_at  TEXT    DEFAULT ''
+);
+
+CREATE INDEX idx_model_sites_pub ON model_sites(published, sort_order, id);

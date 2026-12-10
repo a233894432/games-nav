@@ -11,6 +11,8 @@ const workId = await import('../src/api/work-id.js');
 const login = await import('../src/api/login.js');
 const stats = await import('../src/api/stats.js');
 const click = await import('../src/api/click.js');
+const modelSites = await import('../src/api/model-sites.js');
+const modelSiteId = await import('../src/api/model-site-id.js');
 
 const results = [];
 async function check(name, fn) {
@@ -185,6 +187,99 @@ await check('sort=hot 按点击总量降序', async () => {
 await check('stats 汇总总点击', async () => {
   const d = await body(await stats.onRequestGet({ env }));
   assert.ok(d.clicks >= 2);
+});
+
+// ---------- 公益 Model 站 ----------
+const mGet = (qs = '') => modelSites.onRequestGet({ request: new Request(base + '/api/model-sites' + qs), env });
+const mGetAs = (qs, tk) => modelSites.onRequestGet({ request: new Request(base + '/api/model-sites' + qs, { headers: { Authorization: 'Bearer ' + tk } }), env });
+const mPost = (payload, tk) => modelSites.onRequestPost({
+  request: new Request(base + '/api/model-sites', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', ...(tk ? { Authorization: 'Bearer ' + tk } : {}) },
+    body: JSON.stringify(payload),
+  }),
+  env,
+});
+const mPut = (id, payload, tk) => modelSiteId.onRequestPut({
+  request: new Request(base + '/api/model-sites/' + id, {
+    method: 'PUT',
+    headers: { 'content-type': 'application/json', ...(tk ? { Authorization: 'Bearer ' + tk } : {}) },
+    body: JSON.stringify(payload),
+  }),
+  env, params: { id: String(id) },
+});
+const mDel = (id, tk) => modelSiteId.onRequestDelete({
+  request: new Request(base + '/api/model-sites/' + id, { method: 'DELETE', headers: tk ? { Authorization: 'Bearer ' + tk } : {} }),
+  env, params: { id: String(id) },
+});
+const mClick = (id) => modelSiteId.onClickPost({ env, params: { id: String(id) } });
+
+let siteId = 0;
+await check('model-sites 初始为空', async () => {
+  assert.equal((await body(await mGet())).total, 0);
+});
+await check('model-sites 未登录新增 → 401', async () => {
+  const r = await mPost({ name: 'X', url: 'https://example.com/i/1' });
+  assert.equal(r.status, 401);
+});
+await check('model-sites 缺邀请链接 → 400', async () => {
+  const r = await mPost({ name: 'X' }, token);
+  assert.equal(r.status, 400);
+});
+await check('model-sites 非法链接 → 400', async () => {
+  const r = await mPost({ name: 'X', url: 'javascript:alert(1)' }, token);
+  assert.equal(r.status, 400);
+});
+await check('model-sites 新增 → 201', async () => {
+  const r = await mPost({ name: '公益测试站', url: 'https://example.com/invite/abc', provider: 'tester', tags: '免费,GPT', desc: '测试描述', note: '注册送额度', sort_order: 5 }, token);
+  assert.equal(r.status, 201);
+  const d = await body(r);
+  assert.ok(d.id > 0);
+  siteId = d.id;
+});
+await check('model-sites 列表字段正确', async () => {
+  const d = await body(await mGet());
+  assert.equal(d.total, 1);
+  const m = d.items[0];
+  assert.equal(m.name, '公益测试站');
+  assert.equal(m.provider, 'tester');
+  assert.equal(m.tags, '免费,GPT');
+  assert.equal(m.published, 1);
+  assert.equal(m.clicks, 0);
+});
+await check('model-sites 搜索命中标签', async () => {
+  assert.equal((await body(await mGet('?q=' + encodeURIComponent('免费')))).total, 1);
+  assert.equal((await body(await mGet('?q=nope'))).total, 0);
+});
+await check('model-sites 点击 → clicks +1', async () => {
+  const r = await mClick(siteId);
+  assert.equal(r.status, 200);
+  assert.equal((await body(await mGet())).items[0].clicks, 1);
+});
+await check('model-sites 下架后公开不可见、all=1 可见', async () => {
+  await mPut(siteId, { published: 0 }, token);
+  assert.equal((await body(await mGet())).total, 0);
+  const all = await body(await mGetAs('?all=1', token));
+  assert.equal(all.total, 1);
+  assert.equal(all.items[0].published, 0);
+});
+await check('model-sites 下架点击 → 404', async () => {
+  assert.equal((await mClick(siteId)).status, 404);
+});
+await check('model-sites 更新名称并重新上架', async () => {
+  const r = await mPut(siteId, { name: '改名后的站点', published: 1 }, token);
+  assert.equal(r.status, 200);
+  const m = (await body(await mGet())).items[0];
+  assert.equal(m.name, '改名后的站点');
+  assert.equal(m.clicks, 1, '点击量不应被更新覆盖');
+});
+await check('model-sites PUT 不存在 → 404', async () => {
+  assert.equal((await mPut(999999, { name: 'X' }, token)).status, 404);
+});
+await check('model-sites 删除', async () => {
+  assert.equal((await mDel(siteId, token)).status, 200);
+  assert.equal((await body(await mGet())).total, 0);
+  assert.equal((await mDel(siteId, token)).status, 404);
 });
 
 // ---------- 鉴权 ----------

@@ -5,6 +5,8 @@ import * as login from './api/login.js';
 import * as stats from './api/stats.js';
 import * as sync from './api/sync.js';
 import * as click from './api/click.js';
+import * as modelSites from './api/model-sites.js';
+import * as modelSiteId from './api/model-site-id.js';
 import { syncWorks, fetchWorks, DEFAULT_SOURCES } from './lib/sync.js';
 
 const CORS = {
@@ -42,6 +44,20 @@ async function route(request, env) {
       const row = await env.DB.prepare('SELECT * FROM works WHERE id = ?').bind(Number(m[1])).first();
       return row ? json(row) : json({ error: '没找到' }, 404);
     }
+    return json({ error: '方法不允许' }, 405);
+  }
+  if (path === '/api/model-sites') {
+    if (method === 'GET') return modelSites.onRequestGet({ request, env });
+    if (method === 'POST') return modelSites.onRequestPost({ request, env });
+    return json({ error: '方法不允许' }, 405);
+  }
+  const mc = path.match(/^\/api\/model-sites\/(\d+)\/click$/);
+  if (mc && method === 'POST') return modelSiteId.onClickPost({ env, params: { id: mc[1] } });
+  const ms = path.match(/^\/api\/model-sites\/(\d+)$/);
+  if (ms) {
+    const params = { id: ms[1] };
+    if (method === 'PUT') return modelSiteId.onRequestPut({ request, env, params });
+    if (method === 'DELETE') return modelSiteId.onRequestDelete({ request, env, params });
     return json({ error: '方法不允许' }, 405);
   }
   if (path === '/api/login' && method === 'POST') return login.onRequestPost({ request, env });

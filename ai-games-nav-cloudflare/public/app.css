@@ -294,3 +294,44 @@
     #langBtn{min-width:42px}
   }
 
+  /* ---------- 顶部主导航 ---------- */
+  .topnav{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-top:22px}
+  .topnav a{height:34px;padding:0 14px;border-radius:10px;font-size:13px;font-weight:600;color:var(--tx3);
+    display:inline-flex;align-items:center;gap:6px;border:1px solid transparent;transition:.16s;letter-spacing:.01em}
+  .topnav a:hover{color:var(--tx);background:rgba(255,255,255,.05)}
+  .topnav a.active{color:#cfc4ff;background:rgba(124,92,255,.14);border-color:rgba(124,92,255,.35)}
+  .topnav + header{padding-top:34px}
+  html[data-theme="light"] .topnav a:hover{background:rgba(17,22,45,.05)}
+  html[data-theme="light"] .topnav a.active{color:#553fc0;background:rgba(124,92,255,.11);border-color:rgba(124,92,255,.3)}
+
+  /* ---------- 公益 Model 站卡片 ---------- */
+  .model-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;align-items:stretch}
+  .mcard{padding:18px 18px 15px}
+  .mhead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+  .mavatar{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;flex:0 0 auto;
+    font-weight:800;font-size:18px;color:#fff;background:linear-gradient(135deg,#8a6bff,#6d4cf0);
+    box-shadow:0 8px 20px -12px rgba(124,92,255,.9)}
+  .mavatar.alt{background:linear-gradient(135deg,#ff9a7d,#ff6b52);box-shadow:0 8px 20px -12px rgba(255,122,89,.9)}
+  .mavatar.alt2{background:linear-gradient(135deg,#3ecf9a,#22a37a);box-shadow:0 8px 20px -12px rgba(55,211,155,.9)}
+  .mtitles{min-width:0}
+  .mname{margin:0;font-size:16px;font-weight:650;letter-spacing:-.01em;line-height:1.35;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mprov{font-size:12px;color:var(--tx3);font-family:var(--mono);
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mdesc{margin:0 0 12px;font-size:13.2px;line-height:1.68;color:var(--tx2);
+    display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .mtags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+  .mmeta{display:flex;align-items:center;gap:12px;font-size:11.5px;color:var(--tx3);margin-bottom:12px}
+  .mmeta a{color:var(--tx3);border-bottom:1px solid var(--line2)}
+  .mmeta a:hover{color:var(--tx)}
+  .mnote{font-size:12.2px;line-height:1.6;color:var(--tx2);background:rgba(255,255,255,.035);
+    border:1px solid var(--line);border-radius:9px;padding:8px 10px;margin-bottom:12px}
+  .mactions{display:grid;grid-template-columns:1fr auto;gap:7px;margin-top:auto}
+  html[data-theme="light"] .mnote{background:rgba(17,22,45,.03)}
+  @media (max-width:700px){
+    .model-grid{grid-template-columns:1fr;gap:12px}
+    .mcard{padding:16px 15px 13px}
+    .topnav{padding-top:14px}
+    .topnav + header{padding-top:26px}
+  }
+

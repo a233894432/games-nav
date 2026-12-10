@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>公益 Model 站 · AI 游戏导航</title>
+<meta name="description" content="收录公益 / 免费 AI 模型站的邀请链接、额度说明与使用提示，点开即可注册。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c5cff'/%3E%3Cpath d='M9 22V10l7 8 7-8v12' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>/* 主题在 CSS 之前定好，避免闪白 */
+(function(){var d=document.documentElement;try{
+  var m=localStorage.getItem("nav-theme")||"auto";
+  var dark=m==="dark"||(m==="auto"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);
+  d.setAttribute("data-theme",dark?"dark":"light");d.setAttribute("data-theme-mode",m);
+  d.style.colorScheme=dark?"dark":"light";
+}catch(e){d.setAttribute("data-theme","dark");}})();</script>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="topnav" aria-label="主导航">
+    <a href="index.html">游戏作品</a>
+    <a href="models.html" class="active" aria-current="page">公益 Model 站</a>
+  </nav>
+  <header>
+    <div class="eyebrow"><i></i> 邀请链接 · 持续收录</div>
+    <h1>公益 <span class="g">Model 站</span></h1>
+    <p class="lede">
+      整理愿意公开分享额度的 AI 模型站点，<b>点开邀请链接即可注册</b>。
+      各站规则、额度和可用模型以站点实际说明为准。
+    </p>
+    <div class="stats">
+      <div class="stat"><div class="n" id="s-sites">—</div><div class="l">收录站点</div></div>
+      <div class="stat"><div class="n" id="s-clicks">—</div><div class="l">累计访问</div></div>
+      <div class="stat"><div class="n" id="s-providers">—</div><div class="l">运营方</div></div>
+    </div>
+  </header>
+</div>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="tb-row">
+      <div class="search" id="searchBox">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="搜站点、运营方或标签…" autocomplete="off" spellcheck="false" aria-label="搜索站点">
+        <kbd>/</kbd>
+        <button class="clr" id="clr" aria-label="清空搜索">×</button>
+      </div>
+      <div class="sel">
+        <select id="sort" aria-label="排序">
+          <option value="new">推荐顺序</option>
+          <option value="clicks">访问最多</option>
+          <option value="name">按名称</option>
+        </select>
+      </div>
+      <div class="prefs">
+        <button class="pbtn" id="themeBtn" type="button" aria-label="切换主题"><span id="themeIco"></span><span id="themeLbl">自动</span></button>
+      </div>
+    </div>
+    <div class="tb-meta">
+      <div>已收录 <b id="count">0</b> 个站点</div>
+      <span>邀请注册后请遵守各站使用条款</span>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="model-grid" id="grid"></div>
+  <div id="empty" class="empty" hidden>
+    <div class="big">🔗</div>
+    <h3>还没有匹配的站点</h3>
+    <p>换个关键词看看，或者去后台添加新的邀请链接</p>
+    <a href="models-admin.html" style="display:inline-flex;align-items:center;height:38px;padding:0 18px;margin-top:18px;border-radius:10px;background:rgba(124,92,255,.16);border:1px solid rgba(124,92,255,.5);color:#cfc4ff;font-weight:600">进入管理</a>
+  </div>
+</main>
+
+<div class="wrap">
+  <footer>
+    <div class="src">邀请链接由站点运营者或社区提供；本站仅作整理展示，不对第三方服务作担保。注册与使用请遵守各站规则。</div>
+    <div><a href="models-admin.html">管理站点</a> · <a href="index.html">返回作品集</a></div>
+  </footer>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var THEME_KEY = 'nav-theme';
+  var items = [], state = { q: '', sort: 'new' };
+  var grid = document.getElementById('grid'), empty = document.getElementById('empty');
+  var countEl = document.getElementById('count'), searchBox = document.getElementById('searchBox');
+  var qEl = document.getElementById('q'), toastEl = document.getElementById('toast'), toastTimer;
+
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function fmt(n){ n = Number(n) || 0; return n >= 1000 ? (n/1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/,'') + 'k' : String(n); }
+  function toast(msg){ toastEl.textContent = msg; toastEl.classList.add('show');
+    clearTimeout(toastTimer); toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1700); }
+  function copy(text){
+    if (!text) return;
+    var done = function(){ toast('已复制邀请链接'); };
+    if (navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.cssText = 'position:fixed;top:-1000px;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ toast('复制失败，请手动选择'); }
+      ta.remove();
+    }
+  }
+
+  function tagsHTML(tags){
+    var list = String(tags || '').split(/[,，\s]+/).filter(Boolean).slice(0, 6);
+    if (!list.length) return '';
+    return '<div class="mtags">' + list.map(function(tag){
+      return '<span class="tag ghost">' + esc(tag) + '</span>';
+    }).join('') + '</div>';
+  }
+
+  function cardHTML(m){
+    var initial = String(m.name || '?').trim().slice(0, 1) || '?';
+    var tone = m.id % 3 === 1 ? ' alt' : (m.id % 3 === 2 ? ' alt2' : '');
+    return '<article class="card mcard" data-id="' + esc(m.id) + '">'
+      + '<div class="mhead"><div class="mavatar' + tone + '">' + esc(initial) + '</div>'
+      + '<div class="mtitles"><h2 class="mname">' + esc(m.name) + '</h2>'
+      + '<div class="mprov">' + esc(m.provider || '社区分享') + '</div></div></div>'
+      + '<p class="mdesc">' + esc(m.desc || '暂无介绍') + '</p>'
+      + tagsHTML(m.tags)
+      + '<div class="mmeta"><span>🔥 ' + fmt(m.clicks) + ' 次访问</span>'
+      + (m.home_url ? '<a href="' + esc(m.home_url) + '" target="_blank" rel="noopener noreferrer">站点主页 ↗</a>' : '')
+      + '</div>'
+      + (m.note ? '<div class="mnote">' + esc(m.note) + '</div>' : '')
+      + '<div class="mactions">'
+      + '<a class="btn btn-play" data-invite="' + esc(m.id) + '" href="' + esc(m.url) + '" target="_blank" rel="noopener noreferrer">'
+      + '<svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>'
+      + '访问邀请链接</a>'
+      + '<button class="btn btn-icon" data-copy="' + esc(m.url) + '" aria-label="复制邀请链接" title="复制邀请链接">'
+      + '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg>'
+      + '</button></div></article>';
+  }
+
+  function filtered(){
+    var q = state.q.trim().toLowerCase();
+    var list = items.filter(function(m){
+      if (!q) return true;
+      return [m.name, m.provider, m.desc, m.tags].some(function(v){
+        return v && String(v).toLowerCase().indexOf(q) > -1;
+      });
+    });
+    if (state.sort === 'clicks') list.sort(function(x, y){ return (y.clicks || 0) - (x.clicks || 0) || (x.id - y.id); });
+    else if (state.sort === 'name') list.sort(function(x, y){ return String(x.name).localeCompare(String(y.name), 'zh'); });
+    else list.sort(function(x, y){ return (x.sort_order || 0) - (y.sort_order || 0) || (y.id - x.id); });
+    return list;
+  }
+
+  function render(){
+    var list = filtered();
+    countEl.textContent = list.length;
+    empty.hidden = list.length > 0;
+    grid.innerHTML = list.map(cardHTML).join('');
+  }
+
+  function renderStats(){
+    document.getElementById('s-sites').textContent = items.length;
+    document.getElementById('s-clicks').textContent = fmt(items.reduce(function(n, m){ return n + (Number(m.clicks) || 0); }, 0));
+    var providers = {};
+    items.forEach(function(m){ var p = (m.provider || '').trim(); if (p) providers[p.toLowerCase()] = 1; });
+    document.getElementById('s-providers').textContent = Object.keys(providers).length;
+  }
+
+  function load(){
+    fetch('/api/model-sites?pageSize=500', { headers: { accept: 'application/json' } })
+      .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function(d){ items = d.items || []; renderStats(); render(); })
+      .catch(function(e){
+        grid.innerHTML = '<div class="empty" style="grid-column:1/-1"><h3>加载失败</h3><p>请确认 D1 已创建并执行迁移（' + esc(e.message) + '）</p></div>';
+      });
+  }
+
+  // 邀请链接点击：sendBeacon 不阻塞新窗口打开；同页同站点只报一次
+  var sent = {};
+  grid.addEventListener('click', function(e){
+    var invite = e.target.closest('a[data-invite]');
+    if (invite){
+      var id = Number(invite.getAttribute('data-invite'));
+      if (id && !sent[id]){
+        sent[id] = 1;
+        var i, m;
+        for (i = 0; i < items.length; i++) if (items[i].id === id){ items[i].clicks = (items[i].clicks || 0) + 1; }
+        renderStats();
+        if (navigator.sendBeacon) navigator.sendBeacon('/api/model-sites/' + id + '/click');
+        else fetch('/api/model-sites/' + id + '/click', { method: 'POST', keepalive: true }).catch(function(){});
+      }
+      return;
+    }
+    var b = e.target.closest('[data-copy]');
+    if (b){ copy(b.getAttribute('data-copy')); b.classList.add('done'); setTimeout(function(){ b.classList.remove('done'); }, 1200); }
+  });
+
+  qEl.addEventListener('input', function(){
+    searchBox.classList.toggle('has', qEl.value.length > 0);
+    state.q = qEl.value; render();
+  });
+  document.getElementById('clr').addEventListener('click', function(){
+    qEl.value = ''; state.q = ''; searchBox.classList.remove('has'); render(); qEl.focus();
+  });
+  document.getElementById('sort').addEventListener('change', function(e){ state.sort = e.target.value; render(); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === '/' && document.activeElement !== qEl){ e.preventDefault(); qEl.focus(); qEl.select(); }
+    if (e.key === 'Escape' && document.activeElement === qEl){ qEl.value = ''; state.q = ''; searchBox.classList.remove('has'); render(); }
+  });
+
+  /* ---------- 主题切换 ---------- */
+  var ICON_AUTO = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg>';
+  var ICON_SUN = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>';
+  var ICON_MOON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8z"/></svg>';
+  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  function themeMode(){ try { return localStorage.getItem(THEME_KEY) || 'auto'; } catch(e){ return 'auto'; } }
+  function paintTheme(){
+    var m = themeMode();
+    var r = m === 'dark' ? 'dark' : (m === 'light' ? 'light' : ((mq && mq.matches) ? 'dark' : 'light'));
+    var el = document.documentElement;
+    el.setAttribute('data-theme', r);
+    el.setAttribute('data-theme-mode', m);
+    el.style.colorScheme = r;
+    document.getElementById('themeLbl').textContent = m === 'auto' ? '自动' : (m === 'light' ? '浅色' : '深色');
+    document.getElementById('themeIco').innerHTML = m === 'auto' ? ICON_AUTO : (m === 'light' ? ICON_SUN : ICON_MOON);
+  }
+  document.getElementById('themeBtn').addEventListener('click', function(){
+    var order = ['auto', 'light', 'dark'], m = themeMode();
+    var next = order[(order.indexOf(m) + 1) % order.length];
+    try { localStorage.setItem(THEME_KEY, next); } catch(e){}
+    paintTheme();
+  });
+
+  paintTheme();
+  load();
+})();
+</script>
+</body>
+</html>

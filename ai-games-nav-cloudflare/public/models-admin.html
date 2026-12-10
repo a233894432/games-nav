@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公益 Model 站管理 · AI 游戏导航</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c5cff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div class="wrap">
+  <!-- 登录 -->
+  <div id="login" hidden>
+    <div class="card">
+      <h1>后台登录</h1>
+      <p class="sub">输入 ADMIN_PASSWORD（环境变量里配的那个）</p>
+      <div class="field">
+        <label for="pw">密码</label>
+        <input id="pw" type="password" autocomplete="current-password" placeholder="••••••••">
+      </div>
+      <button class="btn" id="loginBtn" style="width:100%">进入</button>
+      <div class="err" id="loginErr"></div>
+    </div>
+  </div>
+
+  <!-- 主体 -->
+  <div id="app" hidden>
+    <div class="bar">
+      <div style="flex:1">
+        <h1>公益 Model 站管理</h1>
+        <p class="sub" id="stat">共 — 个站点</p>
+      </div>
+      <button class="btn ghost sm" id="logout">退出</button>
+      <a class="btn ghost sm" href="admin.html" style="height:30px;display:inline-flex;align-items:center">作品后台</a>
+      <a class="btn ghost sm" href="models.html" style="height:30px;display:inline-flex;align-items:center">看前台 →</a>
+    </div>
+
+    <!-- 新增/编辑 -->
+    <div class="card">
+      <div class="bar" style="margin-bottom:12px">
+        <strong id="formTitle" style="font-size:14.5px">新增站点</strong>
+        <span id="editingId" style="color:var(--tx3);font-size:12px"></span>
+        <button class="btn ghost sm" id="cancelEdit" hidden style="margin-left:auto">取消编辑</button>
+      </div>
+      <div class="row">
+        <div class="field"><label>站点名称 *</label><input id="f-name" type="text" placeholder="例：某某公益 API"></div>
+        <div class="field"><label>运营方 / 社区</label><input id="f-provider" type="text" placeholder="个人或团队名，可留空"></div>
+      </div>
+      <div class="row">
+        <div class="field"><label>邀请链接 *</label><input id="f-url" type="url" placeholder="https://.../invite/xxx"></div>
+        <div class="field"><label>站点主页（可选）</label><input id="f-home_url" type="url" placeholder="https://..."></div>
+      </div>
+      <div class="field"><label>介绍</label><textarea id="f-desc" placeholder="提供哪些模型、额度或使用方式"></textarea></div>
+      <div class="row3">
+        <div class="field"><label>标签（逗号分隔）</label><input id="f-tags" type="text" placeholder="免费, GPT, Claude"></div>
+        <div class="field"><label>排序（越小越靠前）</label><input id="f-sort_order" type="number" value="0"></div>
+        <div class="field"><label>状态</label>
+          <label style="display:flex;align-items:center;gap:8px;height:40px;margin:0;color:var(--tx2);font-weight:500">
+            <input id="f-published" type="checkbox" checked style="width:auto;height:auto"> 上架展示
+          </label>
+        </div>
+      </div>
+      <div class="field"><label>邀请说明 / 注意事项</label><textarea id="f-note" placeholder="例：注册后需实名；邀请码有时效；每人限领一次"></textarea></div>
+      <div class="bar" style="margin:4px 0 0">
+        <button class="btn" id="saveBtn" style="margin-left:auto">保存</button>
+      </div>
+      <div class="err" id="formErr"></div>
+    </div>
+
+    <!-- 列表 -->
+    <div class="card">
+      <div class="bar">
+        <input id="search" type="text" placeholder="搜名称 / 运营方 / 标签…" style="max-width:280px">
+        <select id="sortSel" style="max-width:130px" title="排序">
+          <option value="new">推荐顺序</option>
+          <option value="clicks">访问最多</option>
+          <option value="name">按名称</option>
+        </select>
+        <button class="btn ghost sm" id="reload">刷新</button>
+      </div>
+      <div style="overflow-x:auto">
+        <table>
+          <thead><tr><th>ID</th><th>名称</th><th class="hide-m">邀请链接</th><th>访问</th><th class="hide-m">排序</th><th>状态</th><th></th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <div class="pager">
+        <button class="btn ghost sm" id="prev">上一页</button>
+        <span id="pageInfo">1 / 1</span>
+        <button class="btn ghost sm" id="next">下一页</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+  var TOKEN_KEY = 'nav_admin_token';
+  var token = sessionStorage.getItem(TOKEN_KEY) || '';
+  var page = 1, pageSize = 20, totalPages = 1, editing = null;
+  var $ = function(id){ return document.getElementById(id); };
+  var loginEl = $('login'), appEl = $('app'), toastEl = $('toast'), toastTimer;
+
+  function toast(m){ toastEl.textContent = m; toastEl.classList.add('show');
+    clearTimeout(toastTimer); toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800); }
+  function authHeaders(extra){
+    var h = Object.assign({ 'content-type': 'application/json' }, extra || {});
+    if (token) h['Authorization'] = 'Bearer ' + token;
+    return h;
+  }
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function showLogin(err){
+    loginEl.hidden = false; appEl.hidden = true;
+    $('loginErr').textContent = err || '';
+    setTimeout(function(){ $('pw').focus(); }, 50);
+  }
+  function showApp(){ loginEl.hidden = true; appEl.hidden = false; load(); }
+
+  /* ---- 登录 ---- */
+  $('loginBtn').addEventListener('click', doLogin);
+  $('pw').addEventListener('keydown', function(e){ if (e.key === 'Enter') doLogin(); });
+  async function doLogin(){
+    $('loginErr').textContent = '';
+    var pw = $('pw').value;
+    if (!pw) return ($('loginErr').textContent = '请输入密码');
+    try {
+      var r = await fetch('/api/login', { method:'POST', headers:{ 'content-type':'application/json' }, body: JSON.stringify({ password: pw }) });
+      var d = await r.json().catch(function(){ return {}; });
+      if (!r.ok) throw new Error(d.error || ('HTTP ' + r.status));
+      token = d.token; sessionStorage.setItem(TOKEN_KEY, token);
+      $('pw').value = ''; showApp();
+    } catch (e) { $('loginErr').textContent = e.message; }
+  }
+  $('logout').addEventListener('click', function(){
+    token = ''; sessionStorage.removeItem(TOKEN_KEY); showLogin('已退出');
+  });
+
+  /* ---- 列表 ---- */
+  async function load(){
+    var p = new URLSearchParams({ all: '1', page: page, pageSize: pageSize, sort: $('sortSel').value });
+    if ($('search').value.trim()) p.set('q', $('search').value.trim());
+    try {
+      var r = await fetch('/api/model-sites?' + p, { headers: authHeaders() });
+      if (r.status === 401) { token = ''; sessionStorage.removeItem(TOKEN_KEY); return showLogin('登录已过期，请重新输入密码'); }
+      var d = await r.json();
+      totalPages = d.totalPages || 1;
+      $('stat').textContent = '共 ' + d.total + ' 个站点 · 第 ' + d.page + '/' + d.totalPages + ' 页';
+      $('pageInfo').textContent = d.page + ' / ' + d.totalPages;
+      $('rows').innerHTML = (d.items || []).map(function(m){
+        return '<tr data-id="' + m.id + '">'
+          + '<td style="color:var(--tx3);font-family:ui-monospace,monospace;font-size:12px">' + m.id + '</td>'
+          + '<td class="name">' + esc(m.name) + (m.provider ? '<small>' + esc(m.provider) + '</small>' : '') + '</td>'
+          + '<td class="url hide-m" title="' + esc(m.url) + '"><a href="' + esc(m.url) + '" target="_blank" rel="noopener noreferrer">' + esc(m.url) + '</a></td>'
+          + '<td style="color:var(--tx2);font-variant-numeric:tabular-nums">' + (m.clicks || 0) + '</td>'
+          + '<td class="hide-m" style="color:var(--tx2);font-variant-numeric:tabular-nums">' + (m.sort_order || 0) + '</td>'
+          + '<td>' + (m.published ? '<span class="pill">上架</span>' : '<span class="pill off">下架</span>') + '</td>'
+          + '<td><div class="acts">'
+          + '<button class="btn ghost sm" data-edit="' + m.id + '">编辑</button>'
+          + '<button class="btn danger sm" data-del="' + m.id + '">删</button>'
+          + '</div></td></tr>';
+      }).join('') || '<tr><td colspan="7" class="empty">还没有站点，先在上面新增一个</td></tr>';
+      window.__cache = (d.items || []).reduce(function(map, m){ map[m.id] = m; return map; }, {});
+    } catch (e) { toast('加载失败：' + e.message); }
+  }
+
+  $('search').addEventListener('input', debounce(function(){ page = 1; load(); }, 250));
+  $('sortSel').addEventListener('change', function(){ page = 1; load(); });
+  $('reload').addEventListener('click', load);
+  $('prev').addEventListener('click', function(){ if (page > 1){ page--; load(); } });
+  $('next').addEventListener('click', function(){ if (page < totalPages){ page++; load(); } });
+  function debounce(fn, ms){ var t; return function(){ clearTimeout(t); t = setTimeout(fn, ms); }; }
+
+  /* ---- 表单 ---- */
+  $('rows').addEventListener('click', async function(e){
+    var editBtn = e.target.closest('[data-edit]'), delBtn = e.target.closest('[data-del]');
+    if (editBtn) {
+      var m = window.__cache[Number(editBtn.dataset.edit)];
+      if (!m) return;
+      editing = m.id;
+      $('formTitle').textContent = '编辑站点'; $('editingId').textContent = '#' + m.id;
+      $('cancelEdit').hidden = false;
+      $('f-name').value = m.name || ''; $('f-provider').value = m.provider || '';
+      $('f-url').value = m.url || ''; $('f-home_url').value = m.home_url || '';
+      $('f-desc').value = m.desc || ''; $('f-tags').value = m.tags || '';
+      $('f-note').value = m.note || ''; $('f-sort_order').value = m.sort_order || 0;
+      $('f-published').checked = !!m.published;
+      $('formErr').textContent = '';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    if (delBtn) {
+      var id = delBtn.dataset.del;
+      var name = (window.__cache[Number(id)] || {}).name || ('#' + id);
+      if (!confirm('确定删除「' + name + '」？删了不能恢复')) return;
+      var r = await fetch('/api/model-sites/' + id, { method: 'DELETE', headers: authHeaders() });
+      var d = await r.json().catch(function(){ return {}; });
+      if (!r.ok) return toast(d.error || ('删除失败 ' + r.status));
+      toast('已删除 #' + id); load();
+    }
+  });
+
+  function resetForm(){
+    editing = null;
+    $('formTitle').textContent = '新增站点'; $('editingId').textContent = '';
+    $('cancelEdit').hidden = true; $('formErr').textContent = '';
+    ['f-name', 'f-provider', 'f-url', 'f-home_url', 'f-desc', 'f-tags', 'f-note'].forEach(function(id){ $(id).value = ''; });
+    $('f-sort_order').value = 0; $('f-published').checked = true;
+  }
+  $('cancelEdit').addEventListener('click', resetForm);
+
+  $('saveBtn').addEventListener('click', async function(){
+    var payload = {
+      name: $('f-name').value.trim(),
+      provider: $('f-provider').value.trim(),
+      url: $('f-url').value.trim(),
+      home_url: $('f-home_url').value.trim(),
+      desc: $('f-desc').value.trim(),
+      tags: $('f-tags').value.trim(),
+      note: $('f-note').value.trim(),
+      sort_order: Number($('f-sort_order').value) || 0,
+      published: $('f-published').checked
+    };
+    if (!payload.name) return ($('formErr').textContent = '站点名称必填');
+    if (!payload.url) return ($('formErr').textContent = '邀请链接必填');
+    if (!/^https?:\/\//i.test(payload.url)) return ($('formErr').textContent = '邀请链接必须是 http(s) 地址');
+    if (payload.home_url && !/^https?:\/\//i.test(payload.home_url)) return ($('formErr').textContent = '站点主页必须是 http(s) 地址');
+    $('formErr').textContent = '';
+    var url = editing ? '/api/model-sites/' + editing : '/api/model-sites';
+    var r = await fetch(url, { method: editing ? 'PUT' : 'POST', headers: authHeaders(), body: JSON.stringify(payload) });
+    var d = await r.json().catch(function(){ return {}; });
+    if (!r.ok) return ($('formErr').textContent = d.error || ('保存失败 ' + r.status));
+    toast(editing ? '已保存 #' + editing : '已新增 #' + d.id);
+    resetForm(); page = 1; load();
+  });
+
+  if (token) showApp(); else showLogin();
+})();
+</script>
+</body>
+</html>

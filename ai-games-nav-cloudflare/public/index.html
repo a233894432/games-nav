@@ -20,11 +20,15 @@
 </head>
 <body>
 <div class="wrap">
+  <nav class="topnav" aria-label="主导航">
+    <a href="index.html" class="active" data-i18n="navGames">游戏作品</a>
+    <a href="models.html" data-i18n="navModels">公益 Model 站</a>
+  </nav>
   <header>
     <div class="eyebrow"><i></i> <span data-i18n="verified">链接实测</span> · <span id="checked">2026-12-09</span></div>
     <h1 data-i18n-html="h1">AI 游戏<span class="g">导航站</span></h1>
     <p class="lede" data-i18n-html="lede">
-      用 Claude Fable 5.2 做出来、<b>点开就能玩</b>的东西：网页游戏、3D 世界、网页工具和动画短片。
+      用 Claude Fable 5.2 / GPT ai 做出来、<b>点开就能玩</b>的东西：网页游戏、3D 世界、网页工具和动画短片。
       共 <b id="h-live">—</b> 个可打开作品，另有 <b id="h-video">—</b> 个只有视频演示，每条都标了作者和源码地址。
     </p>
     <p class="lang-note" id="langNote" hidden></p>
@@ -118,6 +122,7 @@
       stLive: '可试玩作品', stGames: '网页游戏', stRepo: '公开源码', stAuthors: '位作者',
       searchPh: '搜名称、描述或作者…', searchAria: '搜索作品', clearAria: '清空搜索',
       sortAria: '排序', sortLikes: '按热度', sortHot: '按点击', sortName: '按名称', sortNew: '最新添加',
+      navGames: '游戏作品', navModels: '公益 Model 站',
       chipsAria: '分区筛选',
       loaded: '已加载', unit: ' 款', showVideo: '含仅视频演示',
       emptyTitle: '没有匹配的作品', emptyText: '换个关键词，或者切回「全部」看看', reset: '重置筛选',
@@ -141,6 +146,7 @@
       stLive: 'playable works', stGames: 'web games', stRepo: 'open source', stAuthors: 'authors',
       searchPh: 'Search name, description or author…', searchAria: 'Search works', clearAria: 'Clear search',
       sortAria: 'Sort', sortLikes: 'Most liked', sortHot: 'Most clicked', sortName: 'Name', sortNew: 'Newest',
+      navGames: 'Games', navModels: 'Free Model Sites',
       chipsAria: 'Filter by category',
       loaded: 'Showing', unit: '', showVideo: 'Include video-only entries',
       emptyTitle: 'Nothing matched', emptyText: 'Try another keyword, or switch back to All', reset: 'Reset filters',
