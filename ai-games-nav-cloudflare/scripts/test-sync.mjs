@@ -30,6 +30,9 @@ await check('字段落库正确（含媒体与 source_id）', async () => {
   const row = await db.prepare('SELECT * FROM works WHERE source_id = 6').first();
   assert.equal(row.name, 'Portals 无尽传送门世界');
   assert.equal(row.author, 'emollick');
+  assert.ok(row.desc, '中文描述应落库');
+  assert.ok(row.desc_en, '英文描述应落库');
+  assert.notEqual(row.desc, row.desc_en, '中英描述应分别存储');
   assert.equal(row.category, '游戏');
   assert.match(row.preview_gif, /assets\/gifs\/006\.gif$/);
   assert.match(row.thumb_url, /^\/thumbs\/006\.webp$/);

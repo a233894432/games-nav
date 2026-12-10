@@ -8,7 +8,7 @@ const SORTS = {
 };
 
 export const WRITABLE = [
-  'source_id', 'name', 'name_en', 'desc', 'play_url', 'repo_url', 'post_url', 'author',
+  'source_id', 'name', 'name_en', 'desc', 'desc_en', 'play_url', 'repo_url', 'post_url', 'author',
   'category', 'video_only', 'likes', 'preview_gif', 'thumb_url', 'video_url', 'video_duration_s',
   'published', 'manual_override',
 ];
@@ -45,6 +45,7 @@ export function normalizeField(field, value) {
     case 'category':
       return CATEGORIES.includes(String(value)) ? String(value) : '游戏';
     case 'desc':
+    case 'desc_en':
       return str(value, 1000);
     case 'name':
       return str(value, 200);

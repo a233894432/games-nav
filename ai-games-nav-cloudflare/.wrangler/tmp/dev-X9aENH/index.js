@@ -75,6 +75,7 @@ var WRITABLE = [
   "name",
   "name_en",
   "desc",
+  "desc_en",
   "play_url",
   "repo_url",
   "post_url",
@@ -123,6 +124,7 @@ function normalizeField(field, value) {
     case "category":
       return CATEGORIES.includes(String(value)) ? String(value) : "\u6E38\u620F";
     case "desc":
+    case "desc_en":
       return str(value, 1e3);
     case "name":
       return str(value, 200);
@@ -344,6 +346,7 @@ function normalizeWork(raw, opts = {}) {
     name: String(raw.title_zh ?? raw.title ?? "").trim(),
     name_en: String(raw.title ?? "").trim(),
     desc: String(raw.description_zh ?? raw.description ?? "").trim(),
+    desc_en: String(raw.description ?? "").trim(),
     author: String(raw.author ?? "").trim(),
     category: SECTION_MAP[raw.section] ?? "\u6E38\u620F",
     play_url: playUrl,
@@ -363,6 +366,7 @@ var SYNC_FIELDS = [
   "name",
   "name_en",
   "desc",
+  "desc_en",
   "author",
   "category",
   "play_url",
@@ -411,9 +415,9 @@ async function syncWorks(db, rawWorks, opts = {}) {
   const report = { remote: remote.length, inserted: 0, updated: 0, skipped: 0, manualProtected: 0, unpublished: 0, dryRun, at: nowIso };
   const stmts = [];
   const insertSql = `INSERT INTO works
-    (source_id, name, name_en, desc, author, category, play_url, repo_url, post_url, likes,
+    (source_id, name, name_en, desc, desc_en, author, category, play_url, repo_url, post_url, likes,
      video_only, preview_gif, thumb_url, video_url, video_duration_s, added_at, published, manual_override, synced_at, created_at)
-    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,1,0,?,?)`;
+    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,1,0,?,?)`;
   for (const w of remote) {
     const row = w.source_id != null ? existingById.get(w.source_id) : void 0;
     if (!row) {
@@ -425,6 +429,7 @@ async function syncWorks(db, rawWorks, opts = {}) {
             w.name,
             w.name_en,
             w.desc,
+            w.desc_en,
             w.author,
             w.category,
             w.play_url,

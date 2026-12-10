@@ -372,6 +372,11 @@
     var sub = (lang !== 'zh') ? (w.name !== w.name_en ? w.name : '') : (w.name_en && w.name_en !== w.name ? w.name_en : '');
     return sub ? String(sub) : '';
   }
+  // 上游只有中英双语描述：中文用户看中文，其余语言优先英文，缺失时回退中文
+  function descOf(w){
+    if (lang === 'zh') return w.desc || w.desc_en || '';
+    return w.desc_en || w.desc || '';
+  }
 
   function thumbHTML(w, eager){
     var idx = w.source_id || w.id || '';
@@ -391,7 +396,7 @@
       + ph + img + gif
       + '<span class="thumb-idx">#' + esc(idx) + '</span>'
       + '<span class="kind-badge ' + kind + '">' + kindLabel(kind) + '</span>'
-      + (w.desc ? '<p class="thumb-desc">' + esc(w.desc) + '</p>' : '')
+      + (descOf(w) ? '<p class="thumb-desc">' + esc(descOf(w)) + '</p>' : '')
       + '<div class="thumb-shade">'
       + '<div class="thumb-kicker"><span class="tag cat-' + esc(w.category).replace(/\s/g, '') + '">' + esc(catLabel(w.category)) + '</span>'
       + '<span class="thumb-likes">♥ ' + fmtLikes(w.likes) + '</span></div>'
@@ -406,7 +411,7 @@
     var label = w.video_only ? t('watchVideo') : (isRepo ? t('viewSource') : t('play'));
     return '<article class="card work-card' + (featured ? ' fcard' : '') + '" data-id="' + esc(w.id) + '" style="--i:' + (i || 0) + '">'
       + thumbHTML(w, !!featured)
-      + (featured && w.desc ? '<p class="fdesc">' + esc(w.desc) + '</p>' : '')
+      + (featured && descOf(w) ? '<p class="fdesc">' + esc(descOf(w)) + '</p>' : '')
       + '<div class="card-foot">'
       + '<span class="c-author">@<span class="at">' + esc(w.author || '未知') + '</span></span>'
       + '<div class="c-actions">'
@@ -431,7 +436,7 @@
       if (state.repo && !w.repo_url) return false;
       if (state.cat !== '全部' && w.category !== state.cat) return false;
       if (!q) return true;
-      return [w.name, w.name_en, w.desc, w.author].some(function(v){
+      return [w.name, w.name_en, w.desc, w.desc_en, w.author].some(function(v){
         return v && String(v).toLowerCase().indexOf(q) > -1;
       });
     });

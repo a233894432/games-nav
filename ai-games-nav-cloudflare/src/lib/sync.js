@@ -48,9 +48,9 @@ export async function syncWorks(db, rawWorks, opts = {}) {
   const stmts = [];
 
   const insertSql = `INSERT INTO works
-    (source_id, name, name_en, desc, author, category, play_url, repo_url, post_url, likes,
+    (source_id, name, name_en, desc, desc_en, author, category, play_url, repo_url, post_url, likes,
      video_only, preview_gif, thumb_url, video_url, video_duration_s, added_at, published, manual_override, synced_at, created_at)
-    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,1,0,?,?)`;
+    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,1,0,?,?)`;
 
   for (const w of remote) {
     const row = w.source_id != null ? existingById.get(w.source_id) : undefined;
@@ -60,7 +60,7 @@ export async function syncWorks(db, rawWorks, opts = {}) {
       if (!dryRun) {
         stmts.push(
           db.prepare(insertSql).bind(
-            w.source_id, w.name, w.name_en, w.desc, w.author, w.category, w.play_url, w.repo_url, w.post_url,
+            w.source_id, w.name, w.name_en, w.desc, w.desc_en, w.author, w.category, w.play_url, w.repo_url, w.post_url,
             w.likes, w.video_only, w.preview_gif, w.thumb_url, w.video_url, w.video_duration_s, w.added_at, nowIso, nowIso
           )
         );

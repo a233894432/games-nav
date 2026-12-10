@@ -24,6 +24,7 @@ npm run db:clicks        # 已有库补点击统计列（本地）
 npm run db:clicks:remote # 同上（远程）
 npm run db:models        # 已有库补公益 Model 站表（本地）
 npm run db:models:remote # 同上（远程）
+npx wrangler d1 execute ai_games_nav --local --file=./migrate-desc-en.sql  # 补英文描述列（再加 --remote 跑线上）
 npm run deploy           # wrangler deploy
 ```
 

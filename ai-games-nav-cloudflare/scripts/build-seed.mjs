@@ -8,7 +8,7 @@ const BATCH = 50;
 
 const works = JSON.parse(readFileSync(FILE, 'utf8'));
 const COLS = [
-  'source_id', 'name', 'name_en', 'desc', 'author', 'category', 'play_url', 'repo_url', 'post_url',
+  'source_id', 'name', 'name_en', 'desc', 'desc_en', 'author', 'category', 'play_url', 'repo_url', 'post_url',
   'likes', 'video_only', 'preview_gif', 'thumb_url', 'video_url', 'video_duration_s', 'added_at', 'published',
 ];
 const q = (v) => (v === null || v === undefined || v === '' ? "''" : `'${String(v).replace(/'/g, "''")}'`);
@@ -29,7 +29,7 @@ for (let i = 0; i < works.length; i += BATCH) {
   const chunk = works.slice(i, i + BATCH);
   const values = chunk
     .map((w) => '(' + [
-      n(w.source_id), q(w.name), q(w.name_en), q(w.desc), q(w.author), q(w.category),
+      n(w.source_id), q(w.name), q(w.name_en), q(w.desc), q(w.desc_en), q(w.author), q(w.category),
       q(w.play_url), q(w.repo_url), q(w.post_url), n(w.likes), n(w.video_only),
       q(w.preview_gif), q(w.thumb_url), q(w.video_url), n(w.video_duration_s), q(w.added_at), 1,
     ].join(',') + ')')

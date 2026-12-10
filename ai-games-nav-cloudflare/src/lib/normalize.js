@@ -40,6 +40,7 @@ export function normalizeWork(raw, opts = {}) {
     name: String(raw.title_zh ?? raw.title ?? '').trim(),
     name_en: String(raw.title ?? '').trim(),
     desc: String(raw.description_zh ?? raw.description ?? '').trim(),
+    desc_en: String(raw.description ?? '').trim(),
     author: String(raw.author ?? '').trim(),
     category: SECTION_MAP[raw.section] ?? '游戏',
     play_url: playUrl,
@@ -56,7 +57,7 @@ export function normalizeWork(raw, opts = {}) {
 }
 
 export const SYNC_FIELDS = [
-  'name', 'name_en', 'desc', 'author', 'category',
+  'name', 'name_en', 'desc', 'desc_en', 'author', 'category',
   'play_url', 'repo_url', 'post_url',
   'preview_gif', 'thumb_url', 'video_url', 'video_duration_s',
 ];

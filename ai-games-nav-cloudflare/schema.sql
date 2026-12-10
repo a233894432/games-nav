@@ -6,7 +6,8 @@ CREATE TABLE works (
   source_id         INTEGER UNIQUE,              -- 源仓库 works.json 里的 id，同步的唯一键
   name              TEXT    NOT NULL,
   name_en           TEXT    DEFAULT '',
-  desc              TEXT    DEFAULT '',
+  desc              TEXT    DEFAULT '',         -- 中文描述（description_zh）
+  desc_en           TEXT    DEFAULT '',         -- 英文描述（description）
   play_url          TEXT    DEFAULT '',
   repo_url          TEXT    DEFAULT '',
   post_url          TEXT    DEFAULT '',
