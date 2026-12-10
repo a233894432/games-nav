@@ -10,6 +10,7 @@ const works = await import('../src/api/works.js');
 const workId = await import('../src/api/work-id.js');
 const login = await import('../src/api/login.js');
 const stats = await import('../src/api/stats.js');
+const click = await import('../src/api/click.js');
 
 const results = [];
 async function check(name, fn) {
@@ -128,6 +129,62 @@ await check('统计：304/175/479/73 位作者口径一致', async () => {
   assert.equal(d.byCategory['游戏'], 148);
   assert.equal(d.byCategory['仅视频'], 175);
   assert.equal(d.authors, 287);
+});
+
+// ---------- 点击统计 ----------
+const track = (payload) => click.onRequestPost({
+  request: new Request(base + '/api/click', { method: 'POST', body: JSON.stringify(payload) }),
+  env,
+});
+let clickId = 0, clickBase = {};
+await check('取一条已上架作品用于点击测试', async () => {
+  const d = await body(await get('?pageSize=1'));
+  clickId = d.items[0].id;
+  clickBase = await env.DB.prepare('SELECT clicks_play, clicks_repo, published FROM works WHERE id = ?').bind(clickId).first();
+  assert.ok(clickId > 0);
+  assert.equal(clickBase.published, 1);
+});
+await check('play 上报 → clicks_play +1', async () => {
+  const r = await track({ id: clickId, kind: 'play' });
+  assert.equal(r.status, 200);
+  const row = await env.DB.prepare('SELECT clicks_play FROM works WHERE id = ?').bind(clickId).first();
+  assert.equal(row.clicks_play, clickBase.clicks_play + 1);
+});
+await check('repo 上报只加 clicks_repo', async () => {
+  await track({ id: clickId, kind: 'repo' });
+  const row = await env.DB.prepare('SELECT clicks_play, clicks_repo FROM works WHERE id = ?').bind(clickId).first();
+  assert.equal(row.clicks_repo, clickBase.clicks_repo + 1);
+  assert.equal(row.clicks_play, clickBase.clicks_play + 1);
+});
+await check('非法 kind → 400', async () => {
+  const r = await track({ id: clickId, kind: 'hack' });
+  assert.equal(r.status, 400);
+});
+await check('id 不合法 → 400', async () => {
+  const r = await track({ id: 'abc', kind: 'play' });
+  assert.equal(r.status, 400);
+});
+await check('不存在的 id → 404', async () => {
+  const r = await track({ id: 999999, kind: 'play' });
+  assert.equal(r.status, 404);
+});
+await check('下架作品不计数', async () => {
+  await env.DB.prepare('UPDATE works SET published = 0 WHERE id = ?').bind(clickId).run();
+  const r = await track({ id: clickId, kind: 'play' });
+  assert.equal(r.status, 404);
+  const row = await env.DB.prepare('SELECT clicks_play FROM works WHERE id = ?').bind(clickId).first();
+  assert.equal(row.clicks_play, clickBase.clicks_play + 1, '下架的也不该计数');
+  await env.DB.prepare('UPDATE works SET published = 1 WHERE id = ?').bind(clickId).run();
+});
+await check('sort=hot 按点击总量降序', async () => {
+  const d = await body(await get('?sort=hot&pageSize=5'));
+  const hot = d.items.map((i) => (i.clicks_play || 0) + (i.clicks_repo || 0) + (i.clicks_post || 0));
+  assert.ok(hot[0] >= hot[hot.length - 1]);
+  assert.ok(hot[0] >= 2);
+});
+await check('stats 汇总总点击', async () => {
+  const d = await body(await stats.onRequestGet({ env }));
+  assert.ok(d.clicks >= 2);
 });
 
 // ---------- 鉴权 ----------

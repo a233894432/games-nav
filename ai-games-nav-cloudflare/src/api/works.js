@@ -4,6 +4,7 @@ const SORTS = {
   likes: 'likes DESC, id ASC',
   name: 'name ASC',
   new: 'created_at DESC, id DESC',
+  hot: '(clicks_play + clicks_repo + clicks_post) DESC, likes DESC, id ASC',
 };
 
 export const WRITABLE = [

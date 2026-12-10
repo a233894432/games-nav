@@ -19,6 +19,10 @@ CREATE TABLE works (
   thumb_url         TEXT    DEFAULT '',          -- 静态首帧（构建时从 GIF 抽的 webp）
   video_url         TEXT    DEFAULT '',          -- works.json 的 videos[0].url
   video_duration_s  REAL    NOT NULL DEFAULT 0,  -- videos[0].duration_s
+  -- 点击统计（前台上报，同步任务不覆盖）
+  clicks_play       INTEGER NOT NULL DEFAULT 0,  -- 试玩/观看按钮
+  clicks_repo       INTEGER NOT NULL DEFAULT 0,  -- 源码按钮
+  clicks_post       INTEGER NOT NULL DEFAULT 0,  -- 原帖按钮
   -- 状态
   published         INTEGER NOT NULL DEFAULT 1,
   manual_override   INTEGER NOT NULL DEFAULT 0,  -- 1 = 手工改过，同步时不覆盖正文

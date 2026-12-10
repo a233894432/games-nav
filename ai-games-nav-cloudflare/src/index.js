@@ -4,6 +4,7 @@ import * as workId from './api/work-id.js';
 import * as login from './api/login.js';
 import * as stats from './api/stats.js';
 import * as sync from './api/sync.js';
+import * as click from './api/click.js';
 import { syncWorks, fetchWorks, DEFAULT_SOURCES } from './lib/sync.js';
 
 const CORS = {
@@ -46,6 +47,7 @@ async function route(request, env) {
   if (path === '/api/login' && method === 'POST') return login.onRequestPost({ request, env });
   if (path === '/api/stats' && method === 'GET') return stats.onRequestGet({ request, env });
   if (path === '/api/sync' && method === 'POST') return sync.onRequestPost({ request, env });
+  if (path === '/api/click' && method === 'POST') return click.onRequestPost({ request, env });
   if (path === '/api/health') return json({ ok: true, at: new Date().toISOString() });
 
   return json({ error: '接口不存在', path }, 404);

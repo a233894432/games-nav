@@ -141,12 +141,17 @@
         <select id="catFilter" style="max-width:150px">
           <option value="">全部分区</option><option>游戏</option><option>3D 世界</option><option>网页工具</option><option>动画</option><option>仅视频</option>
         </select>
+        <select id="sortSel" style="max-width:130px" title="排序">
+          <option value="new">最新收录</option>
+          <option value="likes">点赞最多</option>
+          <option value="hot">点击最多</option>
+        </select>
         <button class="btn ghost sm" id="reload">刷新</button>
         <button class="btn ghost sm" id="syncBtn" title="从 GitHub 源仓库拉一次 works.json 并合并">立即同步源仓库</button>
       </div>
       <div style="overflow-x:auto">
         <table>
-          <thead><tr><th>ID</th><th class="hide-m">图</th><th>名称</th><th class="hide-m">作者</th><th class="hide-m">分区</th><th class="hide-m">热度</th><th>状态</th><th></th></tr></thead>
+          <thead><tr><th>ID</th><th class="hide-m">图</th><th>名称</th><th class="hide-m">作者</th><th class="hide-m">分区</th><th class="hide-m">热度</th><th class="hide-m">点击</th><th>状态</th><th></th></tr></thead>
           <tbody id="rows"></tbody>
         </table>
       </div>
@@ -204,16 +209,20 @@
 
   /* ---- 列表 ---- */
   async function load(){
-    var p = new URLSearchParams({ all: '1', page: page, pageSize: pageSize, sort: 'new' });
+    var p = new URLSearchParams({ all: '1', page: page, pageSize: pageSize, sort: $('sortSel').value });
     if ($('search').value.trim()) p.set('q', $('search').value.trim());
     if ($('catFilter').value) p.set('cat', $('catFilter').value);
     p.set('video', '1');
     try {
-      var r = await fetch('/api/works?' + p, { headers: authHeaders() });
+      var pair = await Promise.all([
+        fetch('/api/works?' + p, { headers: authHeaders() }),
+        fetch('/api/stats').then(function(x){ return x.ok ? x.json() : null; }).catch(function(){ return null; })
+      ]);
+      var r = pair[0], stat = pair[1];
       if (r.status === 401) { token = ''; sessionStorage.removeItem(TOKEN_KEY); return showLogin('登录已过期，请重新输入密码'); }
       var d = await r.json();
       totalPages = d.totalPages || 1;
-      $('stat').textContent = '共 ' + d.total + ' 条 · 第 ' + d.page + '/' + d.totalPages + ' 页';
+      $('stat').textContent = '共 ' + d.total + ' 条 · 总点击 ' + ((stat && stat.clicks) || 0) + ' · 第 ' + d.page + '/' + d.totalPages + ' 页';
       $('pageInfo').textContent = d.page + ' / ' + d.totalPages;
       $('rows').innerHTML = (d.items || []).map(function(w){
         return '<tr data-id="' + w.id + '">'
@@ -223,14 +232,17 @@
           + '<td class="hide-m" style="color:var(--tx2)">' + esc(w.author || '—') + '</td>'
           + '<td class="hide-m"><span class="pill">' + esc(w.category) + '</span></td>'
           + '<td class="hide-m" style="color:var(--tx2);font-variant-numeric:tabular-nums">' + w.likes + '</td>'
+          + '<td class="hide-m" style="color:var(--tx2);font-variant-numeric:tabular-nums"'
+          + ' title="试玩 ' + (w.clicks_play||0) + ' · 源码 ' + (w.clicks_repo||0) + ' · 原帖 ' + (w.clicks_post||0) + '">'
+          + ((w.clicks_play||0) + (w.clicks_repo||0) + (w.clicks_post||0)) + '</td>'
           + '<td>' + (w.published ? '<span class="pill">上架</span>' : '<span class="pill off">下架</span>')
           + (w.video_only ? ' <span class="pill vid">视频</span>' : '') + '</td>'
           + '<td><div class="acts">'
           + '<button class="btn ghost sm" data-edit="' + w.id + '">编辑</button>'
           + '<button class="btn danger sm" data-del="' + w.id + '">删</button>'
           + '</div></td></tr>';
-      }).join('') || '<tr><td colspan="7" class="empty">没有数据，先在上面新增一条</td></tr>';
-      if (!(d.items || []).length) $('rows').innerHTML = '<tr><td colspan="7" class="empty">没有数据</td></tr>';
+      }).join('') || '<tr><td colspan="9" class="empty">没有数据，先在上面新增一条</td></tr>';
+      if (!(d.items || []).length) $('rows').innerHTML = '<tr><td colspan="9" class="empty">没有数据</td></tr>';
       window.__cache = (d.items || []).reduce(function(m, w){ m[w.id] = w; return m; }, {});
     } catch (e) { toast('加载失败：' + e.message); }
   }
@@ -239,6 +251,7 @@
 
   $('search').addEventListener('input', debounce(function(){ page = 1; load(); }, 250));
   $('catFilter').addEventListener('change', function(){ page = 1; load(); });
+  $('sortSel').addEventListener('change', function(){ page = 1; load(); });
   $('reload').addEventListener('click', load);
   $('syncBtn').addEventListener('click', async function(){
     var btn = $('syncBtn');

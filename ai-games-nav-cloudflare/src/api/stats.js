@@ -11,7 +11,8 @@ export async function onRequestGet({ env }) {
                 SUM(CASE WHEN video_only = 1 THEN 1 ELSE 0 END) AS video,
                 SUM(CASE WHEN repo_url <> '' THEN 1 ELSE 0 END) AS with_repo,
                 COUNT(DISTINCT LOWER(author)) AS authors,
-                SUM(CASE WHEN published = 1 THEN 1 ELSE 0 END) AS published
+                SUM(CASE WHEN published = 1 THEN 1 ELSE 0 END) AS published,
+                SUM(clicks_play + clicks_repo + clicks_post) AS clicks
          FROM works`
       ).first(),
     ]);
@@ -23,6 +24,7 @@ export async function onRequestGet({ env }) {
       withRepo: agg?.with_repo ?? 0,
       authors: agg?.authors ?? 0,
       published: agg?.published ?? 0,
+      clicks: agg?.clicks ?? 0,
     });
   } catch (e) {
     return json({ error: '统计失败：' + e.message }, 500);

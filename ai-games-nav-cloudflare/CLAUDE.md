@@ -1,0 +1,58 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## 项目概览
+
+AI 游戏导航站：Cloudflare Workers + D1 + 静态资源。数据来自开源清单 [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) 的 `works.json`，通过定时 Cron 同步进 D1，前端 `/` 展示、`/admin.html` 后台管理。纯原生 JS，无框架、无构建步骤。
+
+## 常用命令
+
+所有命令在 `ai-games-nav-cloudflare/` 目录下执行（Node ≥ 22，测试用 `node:sqlite`）。
+
+```bash
+npm run dev              # 本地开发 :8788（wrangler dev）
+npm run dev:scheduled    # 带 --test-scheduled，可手动触发 cron
+npm test                 # = test:api + test:sync（全部接口与同步逻辑测试）
+npm run test:api         # 只跑接口层测试
+npm run test:sync        # 只跑同步逻辑测试
+npm run data             # 从 data/raw_works.json 重新生成 data/works.json
+npm run seed             # 生成 seed.sql 并导入本地 D1
+npm run seed:remote      # 同上，导入远程 D1
+npm run db:clicks        # 已有库补点击统计列（本地）
+npm run db:clicks:remote # 同上（远程）
+npm run deploy           # wrangler deploy
+```
+
+本地环境变量（`ADMIN_PASSWORD`）放在 `.dev.vars`（参考 `.dev.vars.example`）；线上用 `npx wrangler secret put ADMIN_PASSWORD`。
+
+## 架构与数据流
+
+```
+raw_works.json ──build-data.mjs──▶ data/works.json ──build-seed.mjs──▶ seed.sql ──▶ D1
+上游 GitHub works.json ──Cron(每天 04:00 UTC)/POST /api/sync──▶ lib/sync.js ──▶ D1
+```
+
+- **入口** [src/index.js](src/index.js)：手写路由（非 Pages Functions）。`/api/*` 走 `route()` 并统一加 CORS，其余请求交给 `ASSETS` 静态资源绑定。`scheduled()` 是 Cron 入口，与 `/api/sync` 共用 `lib/sync.js`。
+- **API 处理函数** 在 [src/api/](src/api/)，每个文件导出 `onRequestGet/Post/Put/Delete({ request, env, params })`，签名刻意对齐 Cloudflare Pages Functions 风格。新增路由需同时改 `src/index.js` 的 `route()`。
+- **鉴权** [src/lib/auth.js](src/lib/auth.js)：无状态 HMAC-SHA256 token，密钥就是 `ADMIN_PASSWORD`（改密码即吊销全部 token）；`requireAuth(request, env)` 校验 `Authorization: Bearer`。
+- **字段归一化** [src/lib/normalize.js](src/lib/normalize.js) 是构建脚本和线上同步共用的唯一口径（分区映射、只取首个 URL、GIF→webp 缩略图路径）。改字段规则只改这里，构建与同步自动一致。
+- **前端** [public/index.html](public/index.html) 双模式：若存在 `window.__WORKS__`（单文件预览版）就用内联数据，否则 `fetch('/api/works')` 分页拉取；[public/admin.html](public/admin.html) 用 `sessionStorage` 存 token 调管理接口。
+- **点击统计** [src/api/click.js](src/api/click.js)：无鉴权的 `POST /api/click`（`{id, kind: play|repo|post}`）直接给 `works` 的 `clicks_*` 列 +1，仅统计上架作品。前端用 `sendBeacon` 上报并按「作品+类型」同页去重；`sort=hot` 按点击总量排序。计数列不在同步字段内，定时任务不会覆盖。
+
+## 同步语义（改 `lib/sync.js` 前必读）
+
+以 `source_id` 为唯一键的幂等合并，规则见 [src/lib/sync.js](src/lib/sync.js) 顶部注释：
+1. 不存在则插入；已存在只在字段有差异时 UPDATE（二次同步应为 0 改动）。
+2. `manual_override=1`（后台改过的行）只同步 `METRIC_FIELDS`（热度/媒体），正文类字段不动；手工新增（`source_id IS NULL`）的行完全不动。
+3. 源里消失的行 → `published=0` 下架，**绝不物理删除**；回归后自动重新上架。
+4. D1 无事务 API，写入用 `db.batch()`（每 100 条一批）保证原子性。
+
+## 注意
+
+- `schema.sql` 以 `DROP TABLE IF EXISTS works` 开头——`npm run db:schema` 会清空表，慎用于远程。已有库的结构变更走单独迁移文件（如 `migrate-clicks.sql`），不要重跑 schema。
+- `data/works.json`、`seed.sql`、`public/thumbs/*.webp` 是生成产物；数据或归一化规则变更后需重跑 `npm run data && npm run seed`。
+- `npm test` 断言了基于当前 seed 的精确条数（如 total=479 / live=304）；改动 `data/works.json` 后这些断言需同步更新。
+- `scripts/d1-shim.mjs` 用 `node:sqlite` 模拟 D1 的最小 API，测试不依赖 wrangler 或 Miniflare。
+- `scripts/build-preview.mjs` 生成离线单文件 HTML，依赖系统 `convert`（ImageMagick）转缩略图。
+- `package.json` 里的 `sync:remote` 脚本指向的 `scripts/sync-remote.mjs` 当前不存在。

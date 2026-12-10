@@ -49,6 +49,7 @@
       <div class="sel">
         <select id="sort" aria-label="排序" data-i18n-aria="sortAria">
           <option value="likes" data-i18n="sortLikes">按热度</option>
+          <option value="hot" data-i18n="sortHot">按点击</option>
           <option value="name" data-i18n="sortName">按名称</option>
           <option value="new" data-i18n="sortNew">最新添加</option>
         </select>
@@ -116,7 +117,7 @@
       note: '',
       stLive: '可试玩作品', stGames: '网页游戏', stRepo: '公开源码', stAuthors: '位作者',
       searchPh: '搜名称、描述或作者…', searchAria: '搜索作品', clearAria: '清空搜索',
-      sortAria: '排序', sortLikes: '按热度', sortName: '按名称', sortNew: '最新添加',
+      sortAria: '排序', sortLikes: '按热度', sortHot: '按点击', sortName: '按名称', sortNew: '最新添加',
       chipsAria: '分区筛选',
       loaded: '已加载', unit: ' 款', showVideo: '含仅视频演示',
       emptyTitle: '没有匹配的作品', emptyText: '换个关键词，或者切回「全部」看看', reset: '重置筛选',
@@ -139,7 +140,7 @@
       note: 'Titles use the English name where the source list has one; descriptions stay in their original language.',
       stLive: 'playable works', stGames: 'web games', stRepo: 'open source', stAuthors: 'authors',
       searchPh: 'Search name, description or author…', searchAria: 'Search works', clearAria: 'Clear search',
-      sortAria: 'Sort', sortLikes: 'Most liked', sortName: 'Name', sortNew: 'Newest',
+      sortAria: 'Sort', sortLikes: 'Most liked', sortHot: 'Most clicked', sortName: 'Name', sortNew: 'Newest',
       chipsAria: 'Filter by category',
       loaded: 'Showing', unit: '', showVideo: 'Include video-only entries',
       emptyTitle: 'Nothing matched', emptyText: 'Try another keyword, or switch back to All', reset: 'Reset filters',
@@ -245,10 +246,10 @@
       + '<div class="c-author">@<span class="at">' + esc(w.author || '未知') + '</span></div>'
       + '<div class="c-actions">'
       + (playHref
-          ? '<a class="btn btn-play' + (isRepo ? ' is-repo' : '') + '" href="' + esc(playHref) + '" target="_blank" rel="noopener noreferrer">' + playIcon + playLabel + '</a>'
+          ? '<a class="btn btn-play' + (isRepo ? ' is-repo' : '') + '" data-track="play" data-id="' + esc(w.id) + '" href="' + esc(playHref) + '" target="_blank" rel="noopener noreferrer">' + playIcon + playLabel + '</a>'
           : '<span class="btn btn-ghost" style="opacity:.55">' + esc(t('noEntry')) + '</span>')
       + (w.repo_url && !isRepo
-          ? '<a class="btn btn-ghost" href="' + esc(w.repo_url) + '" target="_blank" rel="noopener noreferrer">' + esc(t('src')) + '</a>'
+          ? '<a class="btn btn-ghost" data-track="repo" data-id="' + esc(w.id) + '" href="' + esc(w.repo_url) + '" target="_blank" rel="noopener noreferrer">' + esc(t('src')) + '</a>'
           : '')
       + '<button class="btn btn-icon" data-copy="' + esc(playHref || w.repo_url || '') + '" aria-label="' + esc(t('copyLink')) + '" title="' + esc(t('copyLink')) + '">'
       + '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg>'
@@ -269,8 +270,10 @@
   }
   function localSort(arr){
     var a = arr.slice();
+    var hot = function(w){ return (w.clicks_play||0) + (w.clicks_repo||0) + (w.clicks_post||0); };
     if (state.sort === 'name') a.sort(function(x,y){ return String(x.name).localeCompare(String(y.name),'zh'); });
     else if (state.sort === 'new') a.sort(function(x,y){ return String(y.added_at||'').localeCompare(String(x.added_at||'')) || (y.id - x.id); });
+    else if (state.sort === 'hot') a.sort(function(x,y){ return (hot(y) - hot(x)) || (y.likes - x.likes) || (x.id - y.id); });
     else a.sort(function(x,y){ return (y.likes - x.likes) || (x.id - y.id); });
     return a;
   }
@@ -378,6 +381,24 @@
     copy(b.getAttribute('data-copy'));
     b.classList.add('done'); setTimeout(function(){ b.classList.remove('done'); }, 1200);
   });
+  // 点击统计：只用 sendBeacon，target=_blank 跳转也不会丢请求；同页同作品同类型只报一次
+  var trackSent = {};
+  function trackClick(a){
+    if (LOCAL || !a) return;
+    var kind = a.getAttribute('data-track'), id = Number(a.getAttribute('data-id'));
+    if (!kind || !id) return;
+    var key = id + ':' + kind;
+    if (trackSent[key]) return;
+    trackSent[key] = 1;
+    var payload = JSON.stringify({ id: id, kind: kind });
+    if (navigator.sendBeacon){
+      navigator.sendBeacon('/api/click', new Blob([payload], { type: 'application/json' }));
+    } else {
+      fetch('/api/click', { method: 'POST', headers: { 'content-type': 'application/json' }, body: payload, keepalive: true }).catch(function(){});
+    }
+  }
+  grid.addEventListener('click', function(e){ trackClick(e.target.closest('a[data-track]')); });
+  grid.addEventListener('auxclick', function(e){ if (e.button === 1) trackClick(e.target.closest('a[data-track]')); });
   grid.addEventListener('keydown', function(e){
     var t = e.target.closest && e.target.closest('.thumb[data-anim]');
     if (t && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); t.classList.contains('on') ? stopGif(t) : playGif(t); }
