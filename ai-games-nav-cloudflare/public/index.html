@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI 游戏导航 · Fable 5.2 作品集</title>
+<meta name="description" content="304 款可立即打开的 AI 生成游戏、3D 世界与网页工具，附试玩与源码链接。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c5cff'/%3E%3Cpath d='M11 9l13 7-13 7z' fill='%23fff'/%3E%3C/svg%3E">
+<script>/* 主题与语言在 CSS 之前定好，避免闪白 */
+(function(){var d=document.documentElement;try{
+  var m=localStorage.getItem("nav-theme")||"auto";
+  var dark=m==="dark"||(m==="auto"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);
+  d.setAttribute("data-theme",dark?"dark":"light");d.setAttribute("data-theme-mode",m);
+  d.style.colorScheme=dark?"dark":"light";
+  var lg=localStorage.getItem("nav-lang");
+  if(lg!=="zh"&&lg!=="en"){lg=/^zh/i.test(navigator.language||"zh")?"zh":"en";}
+  d.lang=lg==="en"?"en":"zh-CN";
+}catch(e){d.setAttribute("data-theme","dark");}})();</script>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow"><i></i> <span data-i18n="verified">链接实测</span> · <span id="checked">2026-12-09</span></div>
+    <h1 data-i18n-html="h1">AI 游戏<span class="g">导航站</span></h1>
+    <p class="lede" data-i18n-html="lede">
+      用 Claude Fable 5.2 做出来、<b>点开就能玩</b>的东西：网页游戏、3D 世界、网页工具和动画短片。
+      共 <b id="h-live">—</b> 个可打开作品，另有 <b id="h-video">—</b> 个只有视频演示，每条都标了作者和源码地址。
+    </p>
+    <p class="lang-note" id="langNote" hidden></p>
+    <div class="stats">
+      <div class="stat"><div class="n" id="s-live">—</div><div class="l" data-i18n="stLive">可试玩作品</div></div>
+      <div class="stat"><div class="n" id="s-games">—</div><div class="l" data-i18n="stGames">网页游戏</div></div>
+      <div class="stat"><div class="n" id="s-repo">—</div><div class="l" data-i18n="stRepo">公开源码</div></div>
+      <div class="stat"><div class="n" id="s-authors">—</div><div class="l" data-i18n="stAuthors">位作者</div></div>
+    </div>
+  </header>
+</div>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="tb-row">
+      <div class="search" id="searchBox">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="搜名称、描述或作者…" data-i18n-ph="searchPh" autocomplete="off" spellcheck="false" aria-label="搜索作品" data-i18n-aria="searchAria">
+        <kbd>/</kbd>
+        <button class="clr" id="clr" aria-label="清空搜索" data-i18n-aria="clearAria">×</button>
+      </div>
+      <div class="sel">
+        <select id="sort" aria-label="排序" data-i18n-aria="sortAria">
+          <option value="likes" data-i18n="sortLikes">按热度</option>
+          <option value="name" data-i18n="sortName">按名称</option>
+          <option value="new" data-i18n="sortNew">最新添加</option>
+        </select>
+      </div>
+      <div class="prefs">
+        <button class="pbtn" id="themeBtn" type="button" aria-label="切换主题"><span id="themeIco"></span><span id="themeLbl">自动</span></button>
+        <button class="pbtn" id="langBtn" type="button" aria-label="切换语言">EN</button>
+      </div>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="分区筛选" data-i18n-aria="chipsAria"></div>
+    <div class="tb-meta">
+      <div><span data-i18n="loaded">已加载</span> <b id="count">0</b><span data-i18n="unit"> 款</span><span id="ofTotal"></span></div>
+      <label class="toggle"><input type="checkbox" id="showVideo"> <span data-i18n="showVideo">含仅视频演示</span></label>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="grid" id="grid"></div>
+  <div id="empty" class="empty" hidden>
+    <div class="big">🔍</div>
+    <h3 data-i18n="emptyTitle">没有匹配的作品</h3>
+    <p data-i18n="emptyText">换个关键词，或者切回「全部」看看</p>
+    <button id="reset" data-i18n="reset">重置筛选</button>
+  </div>
+  <div class="loading" id="loading" hidden><i></i><i></i><i></i></div>
+  <div class="sentinel" id="sentinel"></div>
+  <div style="text-align:center;padding:26px 0 0">
+    <button class="btn btn-ghost" id="more" hidden style="height:42px;padding:0 26px" data-i18n="more">加载更多</button>
+  </div>
+</main>
+
+<div class="wrap">
+  <footer>
+    <div class="src" id="footSrc" data-i18n-html="footerSrc">
+      数据来自 GitHub 开源清单
+      <a href="https://github.com/fengyiqicoder/awesome-fable-5.2" target="_blank" rel="noopener">fengyiqicoder/awesome-fable-5.2</a>
+      （CC0-1.0），链接由原清单实测。作品版权归各作者所有。
+    </div>
+    <div><span data-i18n="total">共</span> <span id="f-total">—</span><span data-i18n="records"> 条记录</span> · <a href="admin.html" data-i18n="admin">后台</a></div>
+  </footer>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var PAGE = 48;
+  var CATS = ['全部','游戏','3D 世界','网页工具','动画','仅视频'];
+  var CAT_EN = {'全部':'All','游戏':'Games','3D 世界':'3D Worlds','网页工具':'Web Tools','动画':'Animations','仅视频':'Video only'};
+  var LANG_KEY = 'nav-lang', THEME_KEY = 'nav-theme';
+  function readLang(){
+    try { var v = localStorage.getItem(LANG_KEY); if (v === 'zh' || v === 'en') return v; } catch(e){}
+    return /^zh/i.test(navigator.language || 'zh') ? 'zh' : 'en';
+  }
+  var lang = readLang();
+  var DICT = {
+    zh: {
+      title: 'AI 游戏导航 · Fable 5.2 作品集',
+      h1: 'AI 游戏<span class="g">导航站</span>',
+      admin: '后台',
+      verified: '链接实测',
+      lede: '用 Claude Fable 5.2 做出来、<b>点开就能玩</b>的东西：网页游戏、3D 世界、网页工具和动画短片。共 <b id="h-live">—</b> 个可打开作品，另有 <b id="h-video">—</b> 个只有视频演示，每条都标了作者和源码地址。',
+      note: '',
+      stLive: '可试玩作品', stGames: '网页游戏', stRepo: '公开源码', stAuthors: '位作者',
+      searchPh: '搜名称、描述或作者…', searchAria: '搜索作品', clearAria: '清空搜索',
+      sortAria: '排序', sortLikes: '按热度', sortName: '按名称', sortNew: '最新添加',
+      chipsAria: '分区筛选',
+      loaded: '已加载', unit: ' 款', showVideo: '含仅视频演示',
+      emptyTitle: '没有匹配的作品', emptyText: '换个关键词，或者切回「全部」看看', reset: '重置筛选',
+      more: '加载更多',
+      play: '试玩', viewSource: '看源码', watchVideo: '看视频', src: '源码', copyLink: '复制链接', noEntry: '无入口',
+      playGif: '播放动图', badgeVideo: '▶ 视频',
+      descVideo: '只有视频演示，没有可打开的页面', descNone: '原清单未写描述',
+      copied: '链接已复制：', copyFail: '复制失败，请手动选择',
+      loadFail: '加载失败：', apiDown: '接口没连上', apiDownText: '确认 D1 已建表并导入数据（见部署说明）',
+      footerSrc: '数据来自 GitHub 开源清单 <a href="https://github.com/fengyiqicoder/awesome-fable-5.2" target="_blank" rel="noopener">fengyiqicoder/awesome-fable-5.2</a>（CC0-1.0），链接由原清单实测。作品版权归各作者所有。',
+      total: '共', records: ' 条记录',
+      themeAuto: '自动', themeLight: '亮色', themeDark: '暗色', themeAria: '切换主题', langAria: '切换到英文'
+    },
+    en: {
+      title: 'AI Game Directory · Fable 5.2 works',
+      h1: 'AI <span class="g">Game Directory</span>',
+      admin: 'Admin',
+      verified: 'links verified',
+      lede: 'Made with Claude Fable 5.2, <b>click and play</b>: browser games, 3D worlds, web tools and animated shorts. <b id="h-live">—</b> openable works plus <b id="h-video">—</b> with a video demo only, each credited to its author with source links.',
+      note: 'Titles use the English name where the source list has one; descriptions stay in their original language.',
+      stLive: 'playable works', stGames: 'web games', stRepo: 'open source', stAuthors: 'authors',
+      searchPh: 'Search name, description or author…', searchAria: 'Search works', clearAria: 'Clear search',
+      sortAria: 'Sort', sortLikes: 'Most liked', sortName: 'Name', sortNew: 'Newest',
+      chipsAria: 'Filter by category',
+      loaded: 'Showing', unit: '', showVideo: 'Include video-only entries',
+      emptyTitle: 'Nothing matched', emptyText: 'Try another keyword, or switch back to All', reset: 'Reset filters',
+      more: 'Load more',
+      play: 'Play', viewSource: 'View source', watchVideo: 'Watch video', src: 'Source', copyLink: 'Copy link', noEntry: 'No link',
+      playGif: 'Play animation', badgeVideo: '▶ Video',
+      descVideo: 'Video demo only, no playable build', descNone: 'No description in the source list',
+      copied: 'Link copied: ', copyFail: 'Copy failed, select it manually',
+      loadFail: 'Failed to load: ', apiDown: 'API not reachable', apiDownText: 'Check that D1 is created and seeded (see the deployment notes)',
+      footerSrc: 'Data from the open-source list <a href="https://github.com/fengyiqicoder/awesome-fable-5.2" target="_blank" rel="noopener">fengyiqicoder/awesome-fable-5.2</a> (CC0-1.0); links verified against the original list. Each work belongs to its author.',
+      total: '', records: ' records',
+      themeAuto: 'Auto', themeLight: 'Light', themeDark: 'Dark', themeAria: 'Switch theme', langAria: 'Switch to Chinese'
+    }
+  };
+  function t(k){ var d = DICT[lang] || DICT.zh; return d[k] != null ? d[k] : (DICT.zh[k] != null ? DICT.zh[k] : k); }
+  function catLabel(c){ return lang === 'en' ? (CAT_EN[c] || c) : c; }
+  // 单文件预览版会把全部数据内联到 window.__WORKS__；部署版走 /api
+  var LOCAL = Array.isArray(window.__WORKS__) ? window.__WORKS__ : null;
+  var state = { q:'', cat:'全部', sort:'likes', showVideo:false, page:1, totalPages:1, total:0, loading:false, acc:[] };
+
+  var grid = document.getElementById('grid');
+  var empty = document.getElementById('empty');
+  var loadingEl = document.getElementById('loading');
+  var sentinel = document.getElementById('sentinel');
+  var countEl = document.getElementById('count');
+  var moreBtn = document.getElementById('more');
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+
+  function esc(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  function fmtLikes(n){
+    n = Number(n) || 0;
+    if (n >= 1000) return (n/1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/,'') + 'k';
+    return String(n);
+  }
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1700);
+  }
+  function copy(text){
+    if (!text) return;
+    var done = function(){ toast(t('copied') + (text.length > 48 ? text.slice(0,48)+'…' : text)); };
+    if (navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly','');
+      ta.style.cssText = 'position:fixed;top:-1000px;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ toast(t('copyFail')); }
+      document.body.removeChild(ta);
+    }
+  }
+
+  /* ---------- 卡片 ---------- */
+  function thumbHTML(w){
+    var idx = w.source_id || w.id || '';
+    var ph = '<div class="thumb-ph"><b>#' + esc(idx) + '</b></div>';
+    var img = w.thumb_url
+      ? '<img class="thumb-still" data-src="' + esc(w.thumb_url) + '" alt="" decoding="async">'
+      : '';
+    var gif = w.preview_gif
+      ? '<img class="thumb-gif" data-gif="' + esc(w.preview_gif) + '" alt="" decoding="async">'
+      : '';
+    var badge = w.video_only ? '<span class="badge vid">' + esc(t('badgeVideo')) + '</span>'
+      : (w.preview_gif ? '<span class="badge gif">GIF</span>' : '');
+    return '<div class="thumb' + (w.thumb_url ? '' : ' is-ph') + '"'
+      + (w.preview_gif ? ' data-anim="1" role="button" tabindex="0" aria-label="' + esc(t('playGif')) + '"' : '')
+      + '>' + ph + img + gif + badge + '</div>';
+  }
+
+  function cardHTML(w){
+    var isRepo = w.video_only ? false : /github\.com/.test(w.play_url||'');
+    var playLabel = w.video_only ? t('watchVideo') : (isRepo ? t('viewSource') : t('play'));
+    var playHref = w.play_url || w.post_url || '';
+    var playIcon = w.video_only
+      ? '<svg viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20" fill="currentColor" stroke="none"/></svg>'
+      : '<svg viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7"/></svg>';
+    var tags = '<span class="tag cat-' + esc(w.category).replace(/\s/g,'') + '">' + esc(catLabel(w.category)) + '</span>';
+    if (w.repo_url && !isRepo) tags += '<span class="tag ghost">' + esc(t('src')) + '</span>';
+    tags += '<span class="tag like">♥ <b>' + fmtLikes(w.likes) + '</b></span>';
+    var desc = w.desc
+      ? '<p class="c-desc">' + esc(w.desc) + '</p>'
+      : '<p class="c-desc empty">' + (w.video_only ? t('descVideo') : t('descNone')) + '</p>';
+    return '<article class="card" data-id="' + esc(w.id) + '">'
+      + thumbHTML(w)
+      + '<div class="c-top"><span class="idx">#' + esc(w.source_id || w.id) + '</span>'
+      + '<div style="flex:1 1 auto;min-width:0"><h2 class="c-title">' + esc(lang === 'en' && w.name_en ? w.name_en : w.name) + '</h2>'
+      + ((function(){
+          var sub = (lang === 'en') ? (w.name !== w.name_en ? w.name : '') : (w.name_en && w.name_en !== w.name ? w.name_en : '');
+          return sub ? '<p class="c-en">' + esc(sub) + '</p>' : '';
+        })())
+      + '</div></div>'
+      + desc
+      + '<div class="c-tags">' + tags + '</div>'
+      + '<div class="c-author">@<span class="at">' + esc(w.author || '未知') + '</span></div>'
+      + '<div class="c-actions">'
+      + (playHref
+          ? '<a class="btn btn-play' + (isRepo ? ' is-repo' : '') + '" href="' + esc(playHref) + '" target="_blank" rel="noopener noreferrer">' + playIcon + playLabel + '</a>'
+          : '<span class="btn btn-ghost" style="opacity:.55">' + esc(t('noEntry')) + '</span>')
+      + (w.repo_url && !isRepo
+          ? '<a class="btn btn-ghost" href="' + esc(w.repo_url) + '" target="_blank" rel="noopener noreferrer">' + esc(t('src')) + '</a>'
+          : '')
+      + '<button class="btn btn-icon" data-copy="' + esc(playHref || w.repo_url || '') + '" aria-label="' + esc(t('copyLink')) + '" title="' + esc(t('copyLink')) + '">'
+      + '<svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg>'
+      + '</button></div></article>';
+  }
+
+  /* ---------- 数据源：本地内联 or 服务端 API ---------- */
+  function localFilter(){
+    var q = state.q.trim().toLowerCase();
+    return LOCAL.filter(function(w){
+      if (!state.showVideo && w.video_only) return false;
+      if (state.cat !== '全部' && w.category !== state.cat) return false;
+      if (!q) return true;
+      return [w.name, w.name_en, w.desc, w.author].some(function(v){
+        return v && String(v).toLowerCase().indexOf(q) > -1;
+      });
+    });
+  }
+  function localSort(arr){
+    var a = arr.slice();
+    if (state.sort === 'name') a.sort(function(x,y){ return String(x.name).localeCompare(String(y.name),'zh'); });
+    else if (state.sort === 'new') a.sort(function(x,y){ return String(y.added_at||'').localeCompare(String(x.added_at||'')) || (y.id - x.id); });
+    else a.sort(function(x,y){ return (y.likes - x.likes) || (x.id - y.id); });
+    return a;
+  }
+  async function fetchPage(page){
+    if (LOCAL){
+      var all = localSort(localFilter());
+      var start = (page - 1) * PAGE;
+      return { items: all.slice(start, start + PAGE), total: all.length, totalPages: Math.max(1, Math.ceil(all.length / PAGE)) };
+    }
+    var p = new URLSearchParams();
+    if (state.q) p.set('q', state.q);
+    if (state.cat !== '全部') p.set('cat', state.cat);
+    if (state.sort !== 'likes') p.set('sort', state.sort);
+    if (state.showVideo) p.set('video', '1');
+    p.set('page', page);
+    p.set('pageSize', PAGE);
+    var r = await fetch('/api/works?' + p.toString(), { headers: { accept: 'application/json' } });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }
+  async function statsData(){
+    if (LOCAL){
+      var by = {}, live = 0, video = 0, repo = 0, authors = {};
+      LOCAL.forEach(function(w){
+        if (w.published === 0) return;
+        by[w.category] = (by[w.category] || 0) + 1;
+        if (w.video_only) video++; else live++;
+        if (w.repo_url) repo++;
+        if (w.author) authors[String(w.author).toLowerCase()] = 1;
+      });
+      return { byCategory: by, total: live + video, live: live, video: video, withRepo: repo, authors: Object.keys(authors).length };
+    }
+    var r = await fetch('/api/stats');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }
+
+  async function load(reset){
+    if (state.loading) return;
+    state.loading = true;
+    loadingEl.hidden = false;
+    if (reset){ state.page = 1; state.acc = []; grid.innerHTML = ''; }
+    try {
+      var d = await fetchPage(state.page);
+      state.total = d.total; state.totalPages = d.totalPages;
+      state.acc = state.acc.concat(d.items || []);
+      grid.insertAdjacentHTML('beforeend', (d.items || []).map(cardHTML).join(''));
+      countEl.textContent = state.acc.length;
+      document.getElementById('ofTotal').textContent = ' / ' + d.total;
+      empty.hidden = d.total !== 0;
+      moreBtn.hidden = state.page >= state.totalPages;
+      observeThumbs();
+    } catch (e) {
+      toast(t('loadFail') + e.message);
+      if (!state.acc.length) grid.insertAdjacentHTML('beforeend',
+        '<div class="empty" style="grid-column:1/-1"><div class="big">⚠️</div><h3>' + esc(t('apiDown')) + '</h3><p>' + esc(t('apiDownText')) + '</p></div>');
+    } finally {
+      state.loading = false;
+      loadingEl.hidden = true;
+    }
+  }
+
+  /* ---------- 缩略图懒加载 ---------- */
+  var thumbIO = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (!en.isIntersecting) return;
+      var img = en.target;
+      thumbIO.unobserve(img);
+      var src = img.getAttribute('data-src');
+      if (src) img.src = src;
+    });
+  }, { rootMargin: '600px 0px' }) : null;
+
+  function observeThumbs(){
+    var imgs = grid.querySelectorAll('img.thumb-still[data-src]');
+    for (var i = 0; i < imgs.length; i++){
+      if (thumbIO) thumbIO.observe(imgs[i]);
+      else { imgs[i].src = imgs[i].getAttribute('data-src'); }
+    }
+  }
+
+  function playGif(thumb){
+    var gif = thumb.querySelector('.thumb-gif');
+    if (!gif) return;
+    if (!gif.getAttribute('src') && gif.getAttribute('data-gif')) gif.src = gif.getAttribute('data-gif');
+    thumb.classList.add('on');
+  }
+  function stopGif(thumb){ thumb.classList.remove('on'); }
+
+  grid.addEventListener('mouseover', function(e){
+    var t = e.target.closest('.thumb[data-anim]'); if (t) playGif(t);
+  });
+  grid.addEventListener('mouseout', function(e){
+    var t = e.target.closest('.thumb[data-anim]'); if (!t) return;
+    if (t.contains(e.relatedTarget)) return;
+    stopGif(t);
+  });
+  grid.addEventListener('click', function(e){
+    var t = e.target.closest('.thumb[data-anim]');
+    if (t && !e.target.closest('[data-copy]')){
+      if (t.classList.contains('on')) stopGif(t); else playGif(t);
+      return;
+    }
+    var b = e.target.closest('[data-copy]'); if (!b) return;
+    copy(b.getAttribute('data-copy'));
+    b.classList.add('done'); setTimeout(function(){ b.classList.remove('done'); }, 1200);
+  });
+  grid.addEventListener('keydown', function(e){
+    var t = e.target.closest && e.target.closest('.thumb[data-anim]');
+    if (t && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); t.classList.contains('on') ? stopGif(t) : playGif(t); }
+  });
+  // 静态首帧加载失败 → 退化成占位块，不出破图
+  grid.addEventListener('error', function(e){
+    var img = e.target;
+    if (img.classList && img.classList.contains('thumb-still')){
+      var t = img.closest('.thumb'); if (t) t.classList.add('is-ph');
+    }
+  }, true);
+
+  /* ---------- 统计 / chips ---------- */
+  var lastStats = null;
+  function renderStats(s){
+    lastStats = s;
+    document.getElementById('s-live').textContent = s.live;
+    document.getElementById('h-live').textContent = s.live;
+    document.getElementById('h-video').textContent = s.video;
+    document.getElementById('s-games').textContent = (s.byCategory && s.byCategory['游戏']) || 0;
+    document.getElementById('s-repo').textContent = s.withRepo;
+    document.getElementById('s-authors').textContent = s.authors;
+    document.getElementById('f-total').textContent = s.total;
+  }
+  var chipsEl = document.getElementById('chips');
+  var counts = {}, grandTotal = 0;
+  function paintChips(){
+    chipsEl.innerHTML = CATS.map(function(c){
+      var n = c === '全部' ? grandTotal : (counts[c] || 0);
+      return '<button class="chip" data-cat="' + c + '" aria-pressed="' + (c === state.cat) + '">' + esc(catLabel(c)) + ' <span class="c">' + n + '</span></button>';
+    }).join('');
+  }
+  chipsEl.addEventListener('click', function(e){
+    var b = e.target.closest('.chip'); if (!b) return;
+    state.cat = b.dataset.cat;
+    [].forEach.call(chipsEl.children, function(c){ c.setAttribute('aria-pressed', String(c === b)); });
+    syncURL(); load(true); window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var qEl = document.getElementById('q'), searchBox = document.getElementById('searchBox'), dTimer;
+  qEl.addEventListener('input', function(){
+    searchBox.classList.toggle('has', qEl.value.length > 0);
+    clearTimeout(dTimer);
+    dTimer = setTimeout(function(){ state.q = qEl.value; syncURL(); load(true); }, 180);
+  });
+  document.getElementById('clr').addEventListener('click', function(){
+    qEl.value=''; state.q=''; searchBox.classList.remove('has'); syncURL(); load(true); qEl.focus();
+  });
+  document.getElementById('sort').addEventListener('change', function(e){ state.sort = e.target.value; syncURL(); load(true); });
+  document.getElementById('showVideo').addEventListener('change', function(e){ state.showVideo = e.target.checked; syncURL(); load(true); });
+  document.getElementById('reset').addEventListener('click', function(){
+    state.q=''; state.cat='全部'; state.sort='likes'; state.showVideo=false;
+    qEl.value=''; searchBox.classList.remove('has');
+    document.getElementById('sort').value='likes'; document.getElementById('showVideo').checked=false;
+    [].forEach.call(chipsEl.children, function(c){ c.setAttribute('aria-pressed', String(c.dataset.cat === '全部')); });
+    syncURL(); load(true);
+  });
+  moreBtn.addEventListener('click', function(){ state.page++; load(false); });
+
+  var io = new IntersectionObserver(function(en){
+    if (!en[0].isIntersecting || state.loading) return;
+    if (state.page < state.totalPages){ state.page++; load(false); }
+  }, { rootMargin: '800px 0px' });
+  io.observe(sentinel);
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === '/' && document.activeElement !== qEl){ e.preventDefault(); qEl.focus(); qEl.select(); }
+    if (e.key === 'Escape' && document.activeElement === qEl){ qEl.value=''; state.q=''; searchBox.classList.remove('has'); load(true); }
+  });
+
+  function syncURL(){
+    var p = new URLSearchParams();
+    if (state.q) p.set('q', state.q);
+    if (state.cat !== '全部') p.set('cat', state.cat);
+    if (state.sort !== 'likes') p.set('sort', state.sort);
+    if (state.showVideo) p.set('video','1');
+    var s = p.toString();
+    if (LOCAL) return; // 单文件版不改地址栏
+    history.replaceState(null, '', s ? '?' + s : location.pathname);
+  }
+  function fromURL(){
+    if (LOCAL) return;
+    var p = new URLSearchParams(location.search);
+    if (p.get('q')){ state.q = p.get('q'); qEl.value = state.q; searchBox.classList.add('has'); }
+    if (p.get('cat') && CATS.indexOf(p.get('cat')) > -1) state.cat = p.get('cat');
+    if (p.get('sort')){ state.sort = p.get('sort'); document.getElementById('sort').value = state.sort; }
+    if (p.get('video') === '1'){ state.showVideo = true; document.getElementById('showVideo').checked = true; }
+  }
+
+  /* ---------- 主题切换 ---------- */
+  var ICON_AUTO = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg>';
+  var ICON_SUN = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>';
+  var ICON_MOON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.2 14.6A8.6 8.6 0 0 1 9.4 3.8a8.6 8.6 0 1 0 10.8 10.8z"/></svg>';
+  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+  function themeMode(){ try { return localStorage.getItem(THEME_KEY) || 'auto'; } catch(e){ return 'auto'; } }
+  function resolveTheme(m){
+    if (m === 'dark') return 'dark';
+    if (m === 'light') return 'light';
+    return (mq && mq.matches) ? 'dark' : 'light';
+  }
+  function paintTheme(){
+    var m = themeMode(), r = resolveTheme(m), el = document.documentElement;
+    el.setAttribute('data-theme', r);
+    el.setAttribute('data-theme-mode', m);
+    el.style.colorScheme = r;
+    var lbl = document.getElementById('themeLbl');
+    var name = m === 'auto' ? t('themeAuto') : (m === 'light' ? t('themeLight') : t('themeDark'));
+    if (lbl) lbl.textContent = name;
+    var ico = document.getElementById('themeIco');
+    if (ico) ico.innerHTML = m === 'auto' ? ICON_AUTO : (m === 'light' ? ICON_SUN : ICON_MOON);
+    var btn = document.getElementById('themeBtn');
+    if (btn) btn.setAttribute('aria-label', t('themeAria') + ': ' + name);
+  }
+  function cycleTheme(){
+    var order = ['auto','light','dark'], m = themeMode();
+    var next = order[(order.indexOf(m) + 1) % order.length];
+    try { localStorage.setItem(THEME_KEY, next); } catch(e){}
+    paintTheme();
+  }
+
+  /* ---------- 语言切换 ---------- */
+  function applyLang(){
+    document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+    document.title = t('title');
+    var i, list;
+    list = document.querySelectorAll('[data-i18n]');
+    for (i = 0; i < list.length; i++) list[i].textContent = t(list[i].getAttribute('data-i18n'));
+    list = document.querySelectorAll('[data-i18n-html]');
+    for (i = 0; i < list.length; i++) list[i].innerHTML = t(list[i].getAttribute('data-i18n-html'));
+    list = document.querySelectorAll('[data-i18n-ph]');
+    for (i = 0; i < list.length; i++) list[i].setAttribute('placeholder', t(list[i].getAttribute('data-i18n-ph')));
+    list = document.querySelectorAll('[data-i18n-aria]');
+    for (i = 0; i < list.length; i++) list[i].setAttribute('aria-label', t(list[i].getAttribute('data-i18n-aria')));
+    var note = document.getElementById('langNote');
+    if (note){ note.hidden = !t('note'); note.textContent = t('note') || ''; }
+    var lb = document.getElementById('langBtn');
+    if (lb){ lb.textContent = lang === 'zh' ? 'EN' : '中'; lb.setAttribute('aria-label', t('langAria')); }
+    if (lastStats) renderStats(lastStats);
+    paintTheme();
+  }
+  function switchLang(){
+    lang = (lang === 'zh') ? 'en' : 'zh';
+    try { localStorage.setItem(LANG_KEY, lang); } catch(e){}
+    applyLang();
+    paintChips();
+    load(true);
+  }
+
+  document.getElementById('themeBtn').addEventListener('click', cycleTheme);
+  document.getElementById('langBtn').addEventListener('click', switchLang);
+  if (mq){
+    var onScheme = function(){ if (themeMode() === 'auto') paintTheme(); };
+    if (mq.addEventListener) mq.addEventListener('change', onScheme);
+    else if (mq.addListener) mq.addListener(onScheme);
+  }
+
+  applyLang();
+  fromURL();
+  statsData().then(function(s){ counts = s.byCategory || {}; grandTotal = s.total || 0; renderStats(s); })
+    .catch(function(){ counts = {}; grandTotal = 0; })
+    .then(function(){ paintChips(); return load(true); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "ai-games-nav"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# 静态资源（public/index.html、admin.html、app.css、thumbs/*.webp）
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "none"
+
+# D1：`wrangler d1 create ai_games_nav` 之后把 database_id 填进来
+[[d1_databases]]
+binding = "DB"
+database_name = "ai_games_nav"
+database_id = "74a2c3db-997d-41b7-ba35-47953b14dbb4"
+
+# 每天 04:00 UTC = 12:00 北京时间跑一次同步
+[triggers]
+crons = ["0 4 * * *"]
+
+[vars]
+# 预览图（GIF）的公共前缀，用于把 works.json 里的相对路径补全
+GIF_BASE = "https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/"
+
+# ADMIN_PASSWORD 不要写在这里（会进 git），用：
+#   npx wrangler secret put ADMIN_PASSWORD
+# 本地开发放 .dev.vars

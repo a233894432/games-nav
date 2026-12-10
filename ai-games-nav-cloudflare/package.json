@@ -1,0 +1,24 @@
+{
+  "name": "ai-games-nav",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8788",
+    "dev:scheduled": "wrangler dev --port 8788 --test-scheduled",
+    "db:create": "wrangler d1 create ai_games_nav",
+    "db:schema": "wrangler d1 execute ai_games_nav --local --file=./schema.sql",
+    "db:schema:remote": "wrangler d1 execute ai_games_nav --remote --file=./schema.sql",
+    "data": "node scripts/build-data.mjs",
+    "seed": "node scripts/build-seed.mjs && wrangler d1 execute ai_games_nav --local --file=./seed.sql",
+    "seed:remote": "node scripts/build-seed.mjs && wrangler d1 execute ai_games_nav --remote --file=./seed.sql",
+    "test": "node scripts/test-api.mjs && node scripts/test-sync.mjs",
+    "test:api": "node scripts/test-api.mjs",
+    "test:sync": "node scripts/test-sync.mjs",
+    "sync:remote": "node scripts/sync-remote.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
