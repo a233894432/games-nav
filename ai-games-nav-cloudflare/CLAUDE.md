@@ -26,6 +26,9 @@ npm run db:models        # 已有库补公益 Model 站表（本地）
 npm run db:models:remote # 同上（远程）
 npx wrangler d1 execute ai_games_nav --local --file=./migrate-desc-en.sql  # 补英文描述列（再加 --remote 跑线上）
 npm run deploy           # wrangler deploy
+
+# 图片上传用的 R2 桶（只需建一次）
+npx wrangler r2 bucket create ai-games-nav-media
 ```
 
 本地环境变量（`ADMIN_PASSWORD`）放在 `.dev.vars`（参考 `.dev.vars.example`）；线上用 `npx wrangler secret put ADMIN_PASSWORD`。
@@ -43,6 +46,7 @@ raw_works.json ──build-data.mjs──▶ data/works.json ──build-seed.mj
 - **字段归一化** [src/lib/normalize.js](src/lib/normalize.js) 是构建脚本和线上同步共用的唯一口径（分区映射、只取首个 URL、GIF→webp 缩略图路径）。改字段规则只改这里，构建与同步自动一致。
 - **前端** [public/index.html](public/index.html) 双模式：若存在 `window.__WORKS__`（单文件预览版）就用内联数据，否则 `fetch('/api/works')` 分页拉取；[public/admin.html](public/admin.html) 用 `sessionStorage` 存 token 调管理接口。
 - **点击统计** [src/api/click.js](src/api/click.js)：无鉴权的 `POST /api/click`（`{id, kind: play|repo|post}`）直接给 `works` 的 `clicks_*` 列 +1，仅统计上架作品。前端用 `sendBeacon` 上报并按「作品+类型」同页去重；`sort=hot` 按点击总量排序。计数列不在同步字段内，定时任务不会覆盖。
+- **本地图片上传** [src/api/upload.js](src/api/upload.js)：admin 专用 `POST /api/upload`（Bearer token，multipart `file`）写入 R2 绑定 `MEDIA`，服务端按 magic bytes 判定类型、限 5MB、key 用 `works/<uuid>.<ext>`。对外地址由 `MEDIA_BASE_URL` 决定，未配置时走 Worker 的 `GET /media/<key>` 代理。后台 [public/admin.html](public/admin.html) 缩略图字段旁有「上传图片」按钮，上传后把 URL 填进 `thumb_url`。
 - **公益 Model 站** 独立于作品同步体系，纯后台手工维护：表 `model_sites`（邀请链接、运营方、标签、说明、排序、点击数），接口 [src/api/model-sites.js](src/api/model-sites.js) 与 [src/api/model-site-id.js](src/api/model-site-id.js)，前台 [public/models.html](public/models.html)、管理页 [public/models-admin.html](public/models-admin.html)。两个后台页共用 [public/admin.css](public/admin.css) 和同一个 `sessionStorage` token 键 `nav_admin_token`，登录状态互通。
 
 ## 同步语义（改 `lib/sync.js` 前必读）

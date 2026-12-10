@@ -62,7 +62,14 @@
       </div>
       <div class="row">
         <div class="field"><label>动图（GIF 地址）</label><input id="f-preview_gif" type="url" placeholder="https://.../assets/gifs/006.gif"></div>
-        <div class="field"><label>静态首帧（缩略图）</label><input id="f-thumb_url" type="text" placeholder="/thumbs/006.webp 或 https://..."></div>
+        <div class="field"><label>静态首帧（缩略图）</label>
+          <div style="display:flex;gap:8px;align-items:center">
+            <input id="f-thumb_url" type="text" placeholder="/thumbs/006.webp 或 https://..." style="flex:1">
+            <button class="btn ghost sm" id="uploadThumb" type="button" title="上传本地图片到 R2" style="white-space:nowrap">上传图片</button>
+            <input id="thumbFile" type="file" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+            <img id="thumbPreview" alt="" style="width:64px;height:36px;object-fit:cover;border-radius:5px;border:1px solid var(--line);display:none">
+          </div>
+        </div>
       </div>
       <div class="row">
         <div class="field"><label>视频地址</label><input id="f-video_url" type="url" placeholder="https://video.twimg.com/...mp4"></div>
@@ -238,6 +245,7 @@
       $('f-category').value = w.category || '游戏'; $('f-likes').value = w.likes || 0;
       $('f-video_only').checked = !!w.video_only; $('f-published').checked = !!w.published;
       $('f-preview_gif').value = w.preview_gif || ''; $('f-thumb_url').value = w.thumb_url || '';
+      previewThumb(w.thumb_url || '');
       $('f-video_url').value = w.video_url || ''; $('f-video_duration_s').value = w.video_duration_s || 0;
       $('f-manual_override').checked = !!w.manual_override;
       $('formErr').textContent = '';
@@ -261,8 +269,40 @@
     ['f-name','f-name_en','f-desc','f-play_url','f-repo_url','f-author','f-preview_gif','f-thumb_url','f-video_url'].forEach(function(id){ $(id).value = ''; });
     $('f-category').value = '游戏'; $('f-likes').value = 0; $('f-video_duration_s').value = 0;
     $('f-video_only').checked = false; $('f-published').checked = true; $('f-manual_override').checked = false;
+    previewThumb('');
   }
   $('cancelEdit').addEventListener('click', resetForm);
+
+  /* ---- 本地图片上传 ---- */
+  function previewThumb(url){
+    var img = $('thumbPreview');
+    if (url) { img.src = url; img.style.display = 'block'; }
+    else { img.removeAttribute('src'); img.style.display = 'none'; }
+  }
+  $('f-thumb_url').addEventListener('input', function(){ previewThumb($('f-thumb_url').value.trim()); });
+  $('uploadThumb').addEventListener('click', function(){ $('thumbFile').click(); });
+  $('thumbFile').addEventListener('change', async function(){
+    var file = this.files && this.files[0];
+    this.value = '';
+    if (!file) return;
+    if (file.size > 5 * 1024 * 1024) return toast('图片不能超过 5MB');
+    var btn = $('uploadThumb');
+    btn.disabled = true; btn.textContent = '上传中…';
+    try {
+      var fd = new FormData(); fd.append('file', file);
+      var r = await fetch('/api/upload', { method: 'POST', headers: { Authorization: 'Bearer ' + token }, body: fd });
+      var d = await r.json().catch(function(){ return {}; });
+      if (r.status === 401) { token = ''; sessionStorage.removeItem(TOKEN_KEY); return showLogin('登录已过期'); }
+      if (!r.ok) throw new Error(d.error || ('HTTP ' + r.status));
+      $('f-thumb_url').value = d.url;
+      previewThumb(d.url);
+      toast('已上传');
+    } catch (e) {
+      toast('上传失败：' + e.message);
+    } finally {
+      btn.disabled = false; btn.textContent = '上传图片';
+    }
+  });
 
   $('saveBtn').addEventListener('click', async function(){
     var payload = {

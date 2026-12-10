@@ -7,6 +7,7 @@ import * as sync from './api/sync.js';
 import * as click from './api/click.js';
 import * as modelSites from './api/model-sites.js';
 import * as modelSiteId from './api/model-site-id.js';
+import * as upload from './api/upload.js';
 import { syncWorks, fetchWorks, DEFAULT_SOURCES } from './lib/sync.js';
 
 const CORS = {
@@ -60,6 +61,7 @@ async function route(request, env) {
     if (method === 'DELETE') return modelSiteId.onRequestDelete({ request, env, params });
     return json({ error: '方法不允许' }, 405);
   }
+  if (path === '/api/upload' && method === 'POST') return upload.onRequestPost({ request, env });
   if (path === '/api/login' && method === 'POST') return login.onRequestPost({ request, env });
   if (path === '/api/stats' && method === 'GET') return stats.onRequestGet({ request, env });
   if (path === '/api/sync' && method === 'POST') return sync.onRequestPost({ request, env });
@@ -127,6 +129,10 @@ export default {
       } catch (e) {
         return withCors(json({ error: '服务端异常：' + e.message }, 500));
       }
+    }
+    // 本地图片：未绑自定义域名时由 Worker 代理 R2（GET /media/<key>）
+    if (url.pathname.startsWith('/media/') && request.method === 'GET') {
+      return upload.onRequestMediaGet({ request, env, params: { key: url.pathname.slice('/media/'.length) } });
     }
     // 静态资源交给 assets
     const res = await env.ASSETS.fetch(request);

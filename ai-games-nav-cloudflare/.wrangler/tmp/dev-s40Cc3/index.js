@@ -717,6 +717,75 @@ async function onClickPost({ env, params }) {
 }
 __name(onClickPost, "onClickPost");
 
+// src/api/upload.js
+var ALLOWED = {
+  "image/png": "png",
+  "image/jpeg": "jpg",
+  "image/webp": "webp",
+  "image/gif": "gif"
+};
+var MAX_BYTES = 5 * 1024 * 1024;
+function sniffType(bytes) {
+  const b = bytes;
+  if (b.length >= 8 && b[0] === 137 && b[1] === 80 && b[2] === 78 && b[3] === 71 && b[4] === 13 && b[5] === 10 && b[6] === 26 && b[7] === 10) return "image/png";
+  if (b.length >= 3 && b[0] === 255 && b[1] === 216 && b[2] === 255) return "image/jpeg";
+  if (b.length >= 6 && b[0] === 71 && b[1] === 73 && b[2] === 70 && b[3] === 56) return "image/gif";
+  if (b.length >= 12 && b[0] === 82 && b[1] === 73 && b[2] === 70 && b[3] === 70 && b[8] === 87 && b[9] === 69 && b[10] === 66 && b[11] === 80) return "image/webp";
+  return "";
+}
+__name(sniffType, "sniffType");
+function publicUrl(env, key) {
+  const base = String(env.MEDIA_BASE_URL || "").replace(/\/+$/, "");
+  return base ? `${base}/${key}` : `/media/${key}`;
+}
+__name(publicUrl, "publicUrl");
+async function onRequestPost6({ request, env }) {
+  if (!await requireAuth(request, env)) return json({ error: "\u9700\u8981\u767B\u5F55" }, 401);
+  if (!env.MEDIA) return json({ error: "\u672A\u914D\u7F6E\u56FE\u7247\u5B58\u50A8\uFF08R2 \u7ED1\u5B9A MEDIA\uFF09" }, 500);
+  let file;
+  try {
+    const form = await request.formData();
+    file = form.get("file");
+  } catch {
+    return json({ error: "\u8BF7\u6C42\u4F53\u5FC5\u987B\u662F multipart/form-data" }, 400);
+  }
+  if (!file || typeof file.arrayBuffer !== "function") return json({ error: "\u7F3A\u5C11\u6587\u4EF6\u5B57\u6BB5 file" }, 400);
+  if (file.size > MAX_BYTES) return json({ error: `\u56FE\u7247\u4E0D\u80FD\u8D85\u8FC7 ${MAX_BYTES / 1024 / 1024}MB` }, 413);
+  const buf = new Uint8Array(await file.arrayBuffer());
+  const type = sniffType(buf);
+  if (!ALLOWED[type]) return json({ error: "\u53EA\u652F\u6301 PNG / JPEG / WEBP / GIF \u56FE\u7247" }, 415);
+  const ext = ALLOWED[type];
+  const key = `works/${crypto.randomUUID()}.${ext}`;
+  try {
+    await env.MEDIA.put(key, buf, {
+      httpMetadata: { contentType: type, cacheControl: "public, max-age=31536000, immutable" }
+    });
+  } catch (e) {
+    return json({ error: "\u4E0A\u4F20\u5931\u8D25\uFF1A" + e.message }, 500);
+  }
+  return json({ ok: true, key, url: publicUrl(env, key), size: buf.length, type }, 201);
+}
+__name(onRequestPost6, "onRequestPost");
+async function onRequestMediaGet({ request, env, params }) {
+  if (!env.MEDIA) return new Response("not found", { status: 404 });
+  const key = String(params?.key || "");
+  if (!key || key.includes("..") || key.startsWith("/")) return new Response("bad key", { status: 400 });
+  const obj = await env.MEDIA.get(key);
+  if (!obj) return new Response("not found", { status: 404 });
+  const etag = obj.httpEtag;
+  if (etag && request.headers.get("if-none-match") === etag) {
+    return new Response(null, { status: 304, headers: { etag } });
+  }
+  const headers = {
+    "content-type": obj.httpMetadata?.contentType || "application/octet-stream",
+    "cache-control": obj.httpMetadata?.cacheControl || "public, max-age=31536000, immutable",
+    "access-control-allow-origin": "*"
+  };
+  if (etag) headers.etag = etag;
+  return new Response(obj.body, { headers });
+}
+__name(onRequestMediaGet, "onRequestMediaGet");
+
 // src/index.js
 var CORS = {
   "access-control-allow-origin": "*",
@@ -766,6 +835,7 @@ async function route(request, env) {
     if (method === "DELETE") return onRequestDelete2({ request, env, params });
     return json({ error: "\u65B9\u6CD5\u4E0D\u5141\u8BB8" }, 405);
   }
+  if (path === "/api/upload" && method === "POST") return onRequestPost6({ request, env });
   if (path === "/api/login" && method === "POST") return onRequestPost2({ request, env });
   if (path === "/api/stats" && method === "GET") return onRequestGet2({ request, env });
   if (path === "/api/sync" && method === "POST") return onRequestPost3({ request, env });
@@ -825,6 +895,9 @@ var src_default = {
       } catch (e) {
         return withCors(json({ error: "\u670D\u52A1\u7AEF\u5F02\u5E38\uFF1A" + e.message }, 500));
       }
+    }
+    if (url.pathname.startsWith("/media/") && request.method === "GET") {
+      return onRequestMediaGet({ request, env, params: { key: url.pathname.slice("/media/".length) } });
     }
     const res = await env.ASSETS.fetch(request);
     const ctype = res.headers.get("content-type") || "";
@@ -905,7 +978,7 @@ var jsonError = /* @__PURE__ */ __name(async (request, env, _ctx, middlewareCtx)
 }, "jsonError");
 var middleware_miniflare3_json_error_default = jsonError;
 
-// .wrangler/tmp/bundle-mKMPcS/middleware-insertion-facade.js
+// .wrangler/tmp/bundle-vVVqK0/middleware-insertion-facade.js
 var __INTERNAL_WRANGLER_MIDDLEWARE__ = [
   middleware_ensure_req_body_drained_default,
   middleware_miniflare3_json_error_default
@@ -937,7 +1010,7 @@ function __facade_invoke__(request, env, ctx, dispatch, finalMiddleware) {
 }
 __name(__facade_invoke__, "__facade_invoke__");
 
-// .wrangler/tmp/bundle-mKMPcS/middleware-loader.entry.ts
+// .wrangler/tmp/bundle-vVVqK0/middleware-loader.entry.ts
 var __Facade_ScheduledController__ = class ___Facade_ScheduledController__ {
   constructor(scheduledTime, cron, noRetry) {
     this.scheduledTime = scheduledTime;

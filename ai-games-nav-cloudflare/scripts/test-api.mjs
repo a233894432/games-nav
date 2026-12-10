@@ -374,6 +374,59 @@ await check('删除后总数回到 479', async () => {
   assert.equal(d.total, 479);
 });
 
+// ---------- 图片上传（admin 专用，R2 用内存桶模拟） ----------
+const upload = await import('../src/api/upload.js');
+function makeMedia() {
+  const store = new Map();
+  return {
+    store,
+    async put(key, buf, opts) { store.set(key, { buf, opts }); },
+    async get(key) {
+      const it = store.get(key);
+      if (!it) return null;
+      return { body: it.buf, httpMetadata: it.opts?.httpMetadata, httpEtag: '"e-' + key + '"' };
+    },
+  };
+}
+const uploadEnv = { ...env, MEDIA: makeMedia() };
+const PNG = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0, 0, 0, 0]);
+async function uploadFile(bytes, name, token) {
+  const fd = new FormData();
+  fd.append('file', new File([bytes], name, { type: 'image/png' }));
+  return upload.onRequestPost({
+    request: new Request(base + '/api/upload', { method: 'POST', headers: token ? { Authorization: 'Bearer ' + token } : {}, body: fd }),
+    env: uploadEnv,
+  });
+}
+
+await check('上传：未登录 → 401', async () => {
+  const r = await uploadFile(PNG, 'a.png');
+  assert.equal(r.status, 401);
+});
+await check('上传：非图片内容 → 415', async () => {
+  const r = await uploadFile(new Uint8Array([1, 2, 3, 4]), 'a.txt', token);
+  assert.equal(r.status, 415);
+});
+let uploadedKey = '';
+await check('上传：合法 PNG → 201 且返回 /media/ URL', async () => {
+  const r = await uploadFile(PNG, 'a.png', token);
+  assert.equal(r.status, 201);
+  const d = await body(r);
+  assert.match(d.key, /^works\/[0-9a-f-]+\.png$/);
+  assert.equal(d.url, '/media/' + d.key);
+  assert.equal(d.type, 'image/png');
+  uploadedKey = d.key;
+});
+await check('媒体读取：GET /media/<key> 返回图片', async () => {
+  const r = await upload.onRequestMediaGet({ request: new Request(base + '/media/' + uploadedKey), env: uploadEnv, params: { key: uploadedKey } });
+  assert.equal(r.status, 200);
+  assert.equal(r.headers.get('content-type'), 'image/png');
+});
+await check('媒体读取：不存在的 key → 404', async () => {
+  const r = await upload.onRequestMediaGet({ request: new Request(base + '/media/works/none.png'), env: uploadEnv, params: { key: 'works/none.png' } });
+  assert.equal(r.status, 404);
+});
+
 // ---------- 输出 ----------
 const fail = results.filter((r) => r[0] === 'FAIL');
 for (const [s, n] of results) console.log(`${s === 'PASS' ? '✅' : '❌'} ${n}`);
