@@ -14,6 +14,7 @@
     "db:models": "wrangler d1 execute ai_games_nav --local --file=./migrate-models.sql",
     "db:models:remote": "wrangler d1 execute ai_games_nav --remote --file=./migrate-models.sql",
     "data": "node scripts/build-data.mjs",
+    "cheatsheet": "node scripts/build-cheatsheet.mjs",
     "seed": "node scripts/build-seed.mjs && wrangler d1 execute ai_games_nav --local --file=./seed.sql",
     "seed:remote": "node scripts/build-seed.mjs && wrangler d1 execute ai_games_nav --remote --file=./seed.sql",
     "test": "node scripts/test-api.mjs && node scripts/test-sync.mjs && node scripts/test-route.mjs",
