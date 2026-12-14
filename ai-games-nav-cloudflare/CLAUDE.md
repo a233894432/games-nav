@@ -19,6 +19,7 @@ npm run test:sync        # 只跑同步逻辑测试
 npm run test:route       # 只跑路由/多语言协商测试
 npm run data             # 从 data/raw_works.json 重新生成 data/works.json
 npm run cheatsheet       # 生成 public/cheatsheet.html（术语速查页，含 39 张 SVG 示意图）
+npm run seo              # 生成 public/sitemap.xml、llms.txt、llms-full.txt（收录基建，数据变更后重跑）
 npm run seed             # 生成 seed.sql 并导入本地 D1
 npm run seed:remote      # 同上，导入远程 D1
 npm run db:clicks        # 已有库补点击统计列（本地）
@@ -50,6 +51,7 @@ raw_works.json ──build-data.mjs──▶ data/works.json ──build-seed.mj
 - **本地图片上传** [src/api/upload.js](src/api/upload.js)：admin 专用 `POST /api/upload`（Bearer token，multipart `file`）写入 R2 绑定 `MEDIA`，服务端按 magic bytes 判定类型、限 5MB、key 用 `works/<uuid>.<ext>`。对外地址由 `MEDIA_BASE_URL` 决定，未配置时走 Worker 的 `GET /media/<key>` 代理。后台 [public/admin.html](public/admin.html) 缩略图字段旁有「上传图片」按钮，上传后把 URL 填进 `thumb_url`。
 - **游戏开发术语速查** [public/cheatsheet.html](public/cheatsheet.html)：纯静态页，39 个游戏开发概念分 7 章做成中文索引卡片，每张卡片配一张手绘 SVG 示意图，支持搜索与章节筛选（`#feel` 这类 hash 记录状态），卡片直接外链 gamedev-cheatsheet.com 原站看动画与 prompt。本站不转载其动画和 prompt 原文，无接口、无数据表。页面由 [scripts/build-cheatsheet.mjs](scripts/build-cheatsheet.mjs) 生成：概念文案、章节、39 张缩略图都在这个脚本里，改完跑 `npm run cheatsheet`，不要直接手改 HTML。
 - **公益 Model 站** 独立于作品同步体系，纯后台手工维护：表 `model_sites`（邀请链接、运营方、标签、说明、排序、点击数），接口 [src/api/model-sites.js](src/api/model-sites.js) 与 [src/api/model-site-id.js](src/api/model-site-id.js)，前台 [public/models.html](public/models.html)、管理页 [public/models-admin.html](public/models-admin.html)。两个后台页共用 [public/admin.css](public/admin.css) 和同一个 `sessionStorage` token 键 `nav_admin_token`，登录状态互通。
+- **SEO / AI 收录** [public/robots.txt](public/robots.txt)（允许全部 AI 爬虫，禁 admin/api/media）+ [scripts/build-seo.mjs](scripts/build-seo.mjs)：从 `data/works.json` 生成 `public/sitemap.xml`、`public/llms.txt`（AI 导读）与 `public/llms-full.txt`（全量作品清单，AI 引用的主要数据源）。数字口径与 [docs/promo.md](docs/promo.md) 一致（479/304/73/287）。数据变更后随 `npm run data` 自动重跑；脚本会校验 robots.txt 的 Sitemap 行与站点地址一致。
 
 ## 同步语义（改 `lib/sync.js` 前必读）
 

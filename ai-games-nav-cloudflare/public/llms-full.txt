@@ -1,0 +1,1921 @@
+# PLAYMORA 全量作品清单 / Full works list
+
+> 479 部 AI 生成作品，抓取于 2026-12-11。完整浏览：https://games.playmora.app/
+> 字段：名称（中/英）｜分区｜作者｜描述（中/英）｜试玩｜源码｜收录日期
+
+## 1. Saltline 第一人称射击 (Saltline — first-person shooter)
+- 分区: 游戏  作者: felixrieseberg  收录: 2026-11-10
+- 简介: Anthropic 工程师；一次性提示、无人工反馈跑 8 小时，约 $550；模型、音效、贴图全部代码生成 / By an Anthropic engineer. One-shot prompts, no human feedback, 8 hours, ~$550. Models, sounds and textures all generated in code.
+- 链接: 试玩: https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp | 介绍: https://x.com/felixrieseberg/status/2119925633564463609
+## 2. Three Games 合集页（Saltline / 钟表匠之心 / Tidewright） (Three Games (Saltline · The Clockmaker's Heart · Tidewright))
+- 分区: 游戏  作者: felixrieseberg  收录: 2026-11-10
+- 简介: 页面署名 Felix Rieseberg，写明三款都是 Fable 5.2 无人工反馈的初稿；被转发最多的链接（视频来自转发者 @vineerpasam） / Signed by Felix Rieseberg: "All games made with Claude Fable 5.2. First drafts, no human feedback." The most-shared link of launch day.
+- 链接: 试玩: https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin | 介绍: https://x.com/vineerpasam/status/2119955306096857145
+## 3. Mirror Earth 镜像地球 (Mirror Earth)
+- 分区: 游戏  作者: mattshumer_  收录: 2026-11-10
+- 简介: 整个地球可去可破坏，天气等与真实地球实时同步 / The whole planet as a destructible game world, with weather that matches the real Earth in real time.
+- 链接: 试玩: https://www.spawn.co/@mattshumer/earth?room=local | 介绍: https://x.com/mattshumer_/status/2119877065701036047
+## 4. 体素引擎 (Voxel Engine)
+- 分区: 游戏  作者: mattshumer_  收录: 2026-11-10
+- 简介: 一条提示词生成，要开声音 / Built from a single prompt. Sound on.
+- 链接: 试玩: https://www.spawn.co/@mattshumer/voxel-engine | 介绍: https://x.com/mattshumer_/status/2119870965106483384
+## 5. Hogwarts Royale（哈利·波特 × 堡垒之夜） (Hogwarts Royale)
+- 分区: 游戏  作者: mattshumer_  收录: 2026-11-10
+- 简介: 大逃杀玩法 / "Create a mashup of Harry Potter and Fortnite" — a playable battle royale.
+- 链接: 试玩: https://www.spawn.co/@mattshumer/hogwarts-royale | 介绍: https://x.com/mattshumer_/status/2119872098306810226
+## 6. Portals 无尽传送门世界 (Portals: Endless Worlds)
+- 分区: 游戏  作者: emollick  收录: 2026-11-10
+- 简介: 2.5 万个 Agent 做出 450 多个代码 3D 世界，传送门相连自动漫游 / 25,000 agents built 450+ code-only 3D worlds inspired by books, art and places, linked by portals you drift through.
+- 链接: 试玩: https://portals-endless-worlds.netlify.app/ | 源码: https://github.com/emollick/ai-portals | 介绍: https://x.com/emollick/status/2119918307457577163
+## 7. 反向史酷比：吓跑多管闲事的孩子 (I Would Have Gotten Away With It)
+- 分区: 游戏  作者: emollick  收录: 2026-11-10
+- 简介: 预告片的音乐音效也是它做的 / A reverse Scooby-Doo: you are the villain scaring off meddling kids. Fable also made the trailer, music and sound.
+- 链接: 试玩: https://i-would-have-gotten-away-with-it.netlify.app/ | 介绍: https://x.com/emollick/status/2119876449494540554
+## 8. Turbo Tails 3D 卡丁车 (Turbo Tails)
+- 分区: 游戏  作者: petergyang  收录: 2026-11-10
+- 简介: 6 名车手、漂移、道具，单人和多人 / 3D kart racer: 6 racers, drifting, ramps, items, single and multiplayer.
+- 链接: 试玩: https://turbo-tails.vercel.app | 介绍: https://x.com/petergyang/status/2119901658394358005
+## 9. 童年地毯赛车 (Childhood Rug Racer)
+- 分区: 游戏  作者: noclipepe  收录: 2026-11-10
+- 简介: 同题对比 GPT-6.2 Sol；作者写的是路由到的「Fable 5.5」 / A racing game on your childhood play rug, same prompt as GPT-6.2 Sol. The author calls the model "Fable 5.5 (routing)".
+- 链接: 试玩: https://noclipepe.pages.dev/rug/ | 介绍: https://x.com/noclipepe/status/2119728047754547326
+## 10. Chrome 恐龙变兰博 (Rambo Dino)
+- 分区: 游戏  作者: noclipepe  收录: 2026-11-10
+- 简介: 老 T-Rex 测试，对比 Opus / Gemini / GPT / The Chrome T-Rex game, rebuilt. Compared against Opus 5.5, Gemini 4 Carbon and GPT-6 Astra.
+- 链接: 试玩: https://noclipepe.pages.dev/dino | 介绍: https://x.com/noclipepe/status/2119927838321328577
+## 11. Frontline 类 COD 死斗 (Frontline Warfare Deathmatch)
+- 分区: 游戏  作者: alightinastorm  收录: 2026-11-10
+- 简介: 浏览器里的使命召唤式射击 / A Call of Duty-style shooter in the browser.
+- 链接: 试玩: https://spawn.co/@robot/frontline-warfare-deathmatch | 介绍: https://x.com/alightinastorm/status/2120020469487440210
+## 12. Feed the Backrooms：你当怪物 (Feed the Backrooms)
+- 分区: 游戏  作者: LexnLin  收录: 2026-11-10
+- 简介: 后室反转玩法，你负责抓人 / The Backrooms, reversed: you are the monster and your job is to catch people.
+- 链接: 试玩: https://feed-backrooms.vercel.app | 介绍: https://x.com/LexnLin/status/2119966127149429093
+## 13. 云端特技 3D (Cloud Stunt 3D)
+- 分区: 游戏  作者: jev_chat  收录: 2026-11-10
+- 简介: 30 分钟生成 / Generated in 30 minutes; an optimized "golden" version is linked too.
+- 链接: 试玩: https://finderchangchang.github.io/cloud-stunt-3d/ | 介绍: https://x.com/jev_chat/status/2120015641151426838
+## 14. Worm Rider 沙虫骑士 (Worm Rider)
+- 分区: 游戏  作者: AmirMushich  收录: 2026-11-10
+- 简介: 开源；220KB、3400 行、10 条提示词，模型全部代码建 / Open source. 220 KB, 3,400 lines, 10 prompts, every model built from scratch in Claude Code.
+- 链接: 试玩: https://github.com/amirmushichge/worm-rider | 源码: https://github.com/amirmushichge/worm-rider | 介绍: https://x.com/AmirMushich/status/2119937977426338283
+## 15. Roost 3D 越野摩托 (Roost)
+- 分区: 游戏  作者: tejas3732  收录: 2026-11-10
+- 简介: 5 条提示词 15 分钟；3 条赛道、AI 对手、氮气 / 3D dirt-bike racing in one chat: 5 prompts, 15 minutes, 3 tracks, AI rivals, nitro, handlebar cam.
+- 链接: 试玩: https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ | 介绍: https://x.com/tejas3732/status/2120091513657139549
+## 16. 流浪猫游戏 (Stray Cat)
+- 分区: 游戏  作者: aimikoda  收录: 2026-11-10
+- 简介: 救小猫、冲狗哈气、和老公猫对嚎，声音全部合成 / Rescue kittens, hiss at dogs, yowl at an old tomcat. Every sound is synthesized.
+- 链接: 试玩: https://claude.ai/artifact/4nPXUKJjQWNsZEHVNmXXCt | 介绍: https://x.com/aimikoda/status/2120120133712593118
+## 17. 木头滚珠迷宫 (Tilt Labyrinth)
+- 分区: 游戏  作者: mylifcc  收录: 2026-11-10
+- 简介: three.js 2000 行，它自己把单帧从 55ms 优化到 9ms / A wooden ball maze in 2,000 lines of three.js. Fable profiled it from 55 ms to 9 ms per frame on its own.
+- 链接: 试玩: https://blog.silencestar.com/posts/tilt-labyrinth/play/ | 介绍: https://x.com/mylifcc/status/2120054646282870910
+## 18. Silicon Seduction
+- 分区: 游戏  作者: ZryMiller  收录: 2026-11-10
+- 简介: 逃出去别被诱惑 / Can you make it out without being seduced?
+- 链接: 试玩: https://silicon-seduction.vercel.app/ | 介绍: https://x.com/ZryMiller/status/2119918766691954691
+## 19. Vippi 类 COD 射击 (Vippi)
+- 分区: 游戏  作者: Shrit1401  收录: 2026-11-10
+- 简介:  / A COD-style shooter. The author's creepy-game benchmark is linked too.
+- 链接: 试玩: https://vippi.vercel.app/ | 介绍: https://x.com/Shrit1401/status/2120060593763926314
+## 20. 格斗游戏（ElevenLabs 配音） (Four-character fighting game)
+- 分区: 游戏  作者: promodenstudio  收录: 2026-11-10
+- 简介: Fable 5.2 + ElevenLabs MCP，桌面键盘玩 / Fable 5.2 + ElevenLabs MCP for 39 voice and sound clips, including an announcer it designed. Desktop + keyboard.
+- 链接: 试玩: https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo | 介绍: https://x.com/promodenstudio/status/2120085977079107788
+## 21. VOWLORN 纯代码暗黑 RPG (VOWLORN)
+- 分区: 游戏  作者: higgsfield_ai  收录: 2026-11-10
+- 简介: 配音也是代码生成，经 Higgsfield MCP 发布；链接是带试玩入口的博客页 / A dark RPG where even the voices are code, deployed through Higgsfield MCP. Links go to the play pages with full workflows.
+- 链接: 试玩: https://higgsfield.ai/@higgsfield.studio/blogs/fable-5-2-built-this-rpg-from-pure-code-here-s-every-step | 介绍: https://x.com/higgsfield_ai/status/2119997122896601269
+## 22. Blender 房间里的「Claude App」网页 (Claude App on a Blender laptop)
+- 分区: 3D 世界  作者: rileybrown  收录: 2026-11-10
+- 简介: 一条提示词建整个房间并渲 4K；链接是笔记本屏幕上那个仿 Claude App 的网页 / One prompt built the whole room in Blender and rendered it in 4K. This is the web page shown on the laptop screen.
+- 链接: 试玩: https://claude.ai/artifact/QGWUAjRrzRzZWGcQzSMLfa | 介绍: https://x.com/rileybrown/status/2119902109709537708
+## 23. 印度班加罗尔 Indiranagar 1 平方公里 (1 km² of Indiranagar)
+- 分区: 3D 世界  作者: anshu4321  收录: 2026-11-10
+- 简介: 用他们的地图数据 + 一条提示词 / A live 3D slice of Bengaluru from map data and one prompt.
+- 链接: 试玩: https://indiranagar-live.vercel.app | 介绍: https://x.com/anshu4321/status/2119938067758772403
+## 24. 海盗船航行 (Pirate Ship)
+- 分区: 3D 世界  作者: notjazii  收录: 2026-11-10
+- 简介: 一次生成，1.5 小时、约 $34 / One shot, ~1.5 hours, ~35M tokens (~$34).
+- 链接: 试玩: https://tests.jazii.dev/ | 介绍: https://x.com/notjazii/status/2119905661505122575
+## 25. 3D 帆船 (3D Sailing Ship)
+- 分区: 3D 世界  作者: marcthecreatorr  收录: 2026-11-10
+- 简介: 纯 Three.js，约 38 分钟 $17 / Pure Three.js, no Blender or external assets. ~38 minutes, ~$17.
+- 链接: 试玩: https://claude.ai/artifact/7ge282etTXSS4edGFTFa85 | 介绍: https://x.com/marcthecreatorr/status/2119890973560054072
+## 26. 瓶中体素世界 (Voxel World in a Bottle)
+- 分区: 3D 世界  作者: vib3coded  收录: 2026-11-10
+- 简介: 30 分钟 $12.81 / 30 minutes, $12.81.
+- 链接: 试玩: https://claude.ai/artifact/9EgZpErM17kH2a9Q3WXW6f | 介绍: https://x.com/vib3coded/status/2120104517282775514
+## 27. 果冻虎鲸材质研究 (Orca Jelly)
+- 分区: 3D 世界  作者: vib3coded  收录: 2026-11-10
+- 简介: 软体果冻虎鲸，Fable 对 Opus / A soft-body gummy orca material study. Opus 5.5's version is linked for comparison.
+- 链接: 试玩: https://claude.ai/artifact/2PBXuQAnWDS2NpiPXHNLfL | 介绍: https://x.com/vib3coded/status/2119951060752375827
+## 28. 体素罗马斗兽场 (Voxel Colosseum)
+- 分区: 3D 世界  作者: aGim_asf  收录: 2026-11-10
+- 简介: 可以走进废墟内环 / Walk around the ruined inner ring. Opus 5.5's diorama version is linked for comparison.
+- 链接: 试玩: https://claude.ai/artifact/7nmzhxeamcunJbKVK32ptz | 介绍: https://x.com/aGim_asf/status/2119918363799376270
+## 29. 骑巨蜗牛的村庄 (A Hamlet on a Giant Snail)
+- 分区: 3D 世界  作者: L34342Lin  收录: 2026-11-10
+- 简介: 手写 WebGL2，无库无素材，昼夜循环、约 5500 棵树 / "Bring a 3D castle to life in an HTML file." Hand-written WebGL2, no libraries, ~5,500 trees, day/night cycle.
+- 链接: 试玩: https://claude.ai/artifact/BCDCNHRTq3y9W4Px3xc4DN | 介绍: https://x.com/L34342Lin/status/2120030246108066195
+## 30. 五层木塔变身斗笠女侠 (Wooden Pagoda Transformation)
+- 分区: 3D 世界  作者: acupofai  收录: 2026-11-10
+- 简介: 3357 个构件，配乐代码现算，可拖拽、点击变身 / 3,357 parts assemble a five-storey pagoda that turns into a swordswoman. Music computed in code.
+- 链接: 试玩: https://claude.ai/artifact/UqU4w7jSr6pzF2McsbyQjJ | 介绍: https://x.com/acupofai/status/2120119243043995748
+## 31. 温哥华鸟瞰 (Vancouver From Above)
+- 分区: 3D 世界  作者: tokifyi  收录: 2026-11-10
+- 简介: Three.js 重建城市 / The city rebuilt in three.js.
+- 链接: 试玩: https://vancouver.webly.site | 介绍: https://x.com/tokifyi/status/2120020272153764172
+## 32. 单程太空旅行个人站 (One-way Trip to a Black Hole)
+- 分区: 3D 世界  作者: ZondarkAI  收录: 2026-11-10
+- 简介: 从地球滑到黑洞 / A personal site rebuilt as a scroll journey from Earth to a black hole.
+- 链接: 试玩: https://zondark.com | 介绍: https://x.com/ZondarkAI/status/2120106341423571097
+## 33. 小行星带压力测试 (Belt Stress Test)
+- 分区: 3D 世界  作者: fadihares95  收录: 2026-11-10
+- 简介: 约 2 万颗小行星环绕，不断加岩石直到设备掉到 30 帧 / ~20,000 orbiting asteroids; it keeps adding rocks until your device drops below 30 fps.
+- 链接: 试玩: https://claude.ai/artifact/FETrKoitcqxPQjbQvZd79C | 介绍: https://x.com/fadihares95/status/2119885634814857500
+## 34. Typed 打字机 (Typed)
+- 分区: 网页工具  作者: clairevo  收录: 2026-11-10
+- 简介: 能打字、计时、涂改液、自动更正的完整打字机 / A fully working typewriter: type or click keys, writing timers, whiteout, autocorrect.
+- 链接: 试玩: https://typed.page/ | 介绍: https://x.com/clairevo/status/2119905651359142132
+## 35. 印度维生素该买哪些 (Which Vitamins to Buy in India)
+- 分区: 网页工具  作者: itspsneha  收录: 2026-11-10
+- 简介: 读了 109 批检测报告做成的指南页 / Built after reading lab reports for 109 tested batches.
+- 链接: 试玩: https://itspsneha.com/supplements | 介绍: https://x.com/itspsneha/status/2120048494761451974
+## 36. Claudia Gallery
+- 分区: 网页工具  作者: anabology  收录: 2026-11-10
+- 简介: 让它做「梦想中的视频」，9 小时两轮 / "Make the video of your dreams" — two shots, 9 hours.
+- 链接: 试玩: https://claudia.gallery | 介绍: https://x.com/anabology/status/2120010995309457643
+## 37. 写作史（交互片） (The History of Writing)
+- 分区: 网页工具  作者: rileybrown  收录: 2026-11-10
+- 简介: 一条提示词 / An interactive film from one prompt; prompt and files shared.
+- 链接: 试玩: https://v2.video/riley/the-history-of-writing/v1 | 介绍: https://x.com/rileybrown/status/2119946022767980985
+## 38. 鼓组网站 (Bay Drum Kit)
+- 分区: 网页工具  作者: BretKerr  收录: 2026-11-10
+- 简介: 每次敲击海湾都有混响 / Every hit reverberates across the bay.
+- 链接: 试玩: https://claude.ai/artifact/9yQkezie4jY3oz2YDLFDiq | 介绍: https://x.com/BretKerr/status/2119995870854988177
+## 39. Dub Techno 曲子 + 可视化 (Dub Techno Track + Visualizer)
+- 分区: 网页工具  作者: bartdecrem  收录: 2026-11-10
+- 简介: 一次生成 / One shot.
+- 链接: 试玩: https://claude.ai/artifact/Pk6rHPyRwfShT37kiU1sT6 | 介绍: https://x.com/bartdecrem/status/2119926997422133417
+## 40. Demoscene 浏览器演示 (Demoscene Demo)
+- 分区: 网页工具  作者: ndril  收录: 2026-11-10
+- 简介: 按 demoscene 传统炫技 / "Make a demo in the demoscene tradition that runs in the browser."
+- 链接: 试玩: https://claude.ai/artifact/4aEy6FtUi7jrm9U7uYgp8K | 介绍: https://x.com/ndril/status/2119899340642894235
+## 41. 112 种冥想图解 (112 Forms of Meditation)
+- 分区: 网页工具  作者: RishabJ108  收录: 2026-11-10
+- 简介: 给技术人看的可视化 / Visualized for techies.
+- 链接: 试玩: https://claude.ai/artifact/H8E7AonW2KFrzdRimaLeXb | 介绍: https://x.com/RishabJ108/status/2120042407484084558
+## 42. 《罗摩衍那》男主的宝莱坞家谱 (Ramayana Family Tree)
+- 分区: 网页工具  作者: chhavsz  收录: 2026-11-10
+- 简介: 血缘婚姻牵出 65 位明星 / The lead actor's ties by blood and marriage to 65 Bollywood stars.
+- 链接: 试玩: https://claude.ai/artifact/5ufHvxgvXTf5YgQeTR8TbG | 介绍: https://x.com/chhavsz/status/2119942973958078785
+## 43. 独栋住宅设计提案书 (House Design Proposal)
+- 分区: 网页工具  作者: pnumech  收录: 2026-11-10
+- 简介: 韩文，一天做完 / A detached-house design proposal (Korean), made in a day.
+- 链接: 试玩: https://claude.ai/artifact/TiymxxFXzMo7xhWUaecbzk | 介绍: https://x.com/pnumech/status/2120117665041940807
+## 44. JWT 落地页 20 种改版 (20 Landing Page Redesigns)
+- 分区: 网页工具  作者: Tmeister  收录: 2026-11-10
+- 简介: 一条简单提示词出 20 版 / 20 alternatives to a JWT plugin's landing page from one simple prompt.
+- 链接: 试玩: https://jwt-designs-preview.noone-697.workers.dev/ | 介绍: https://x.com/Tmeister/status/2119983842841018482
+## 45. Ribbon Hero 首屏 (Ribbon Hero)
+- 分区: 网页工具  作者: viktoroddy  收录: 2026-11-10
+- 简介: Fable 5.2 + GPT Image 2.6 / A hero section made with Fable 5.2 + GPT Image 2.6.
+- 链接: 试玩: https://motionsites.ai/?prompt=vante-ribbon-hero | 介绍: https://x.com/viktoroddy/status/2119985044542705916
+## 46. nikechan 个人站改版 (nikechan.com redesign)
+- 分区: 网页工具  作者: tegnike  收录: 2026-11-10
+- 简介: 日本开发者让它重做整站设计 / A personal site redesigned end to end.
+- 链接: 试玩: https://nikechan.com/ | 介绍: https://x.com/tegnike/status/2120110145841578173
+## 47. 76 个单文件 HTML 视觉作品集 (76 single-file HTML pieces)
+- 分区: 网页工具  作者: MiaAI_lab  收录: 2026-11-10
+- 简介: 每个都附原始提示词 / Generative art, physics, type and UI, each with its original prompt.
+- 链接: 试玩: https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/ | 介绍: https://x.com/MiaAI_lab/status/2119930229661503893
+## 48. One Sweep 78 秒动漫打斗 (One Sweep)
+- 分区: 动画  作者: anstapnever  收录: 2026-11-10
+- 简介: 纯 Three.js 代码，6 组 Agent 并行；作者写的是「Fable 5.5」 / A 78-second anime fight in pure Three.js, six agent teams in parallel. Author says "Fable 5.5".
+- 链接: 试玩: https://github.com/anstapnever/one-sweep | 源码: https://github.com/anstapnever/one-sweep | 介绍: https://x.com/anstapnever/status/2119772039037014524
+## 49. Blackout 79 秒动漫 (Blackout)
+- 分区: 动画  作者: anstapnever  收录: 2026-11-10
+- 简介:  / A 79-second anime short, all code.
+- 链接: 试玩: https://github.com/anstapnever/blackout | 源码: https://github.com/anstapnever/blackout | 介绍: https://x.com/anstapnever/status/2119915123070644263
+## 50. Kagami 84 秒动漫 (Kagami)
+- 分区: 动画  作者: flxrnc  收录: 2026-11-10
+- 简介: 每一帧都是代码；作者写的是「Fable 5.5」 / 84 seconds of anime where every frame is code. Author says "Fable 5.5".
+- 链接: 试玩: https://github.com/Florencvv/kagami | 源码: https://github.com/Florencvv/kagami | 介绍: https://x.com/flxrnc/status/2119767052021903831
+## 51. Ryu 山化龙 (Ryu)
+- 分区: 动画  作者: seeconvm  收录: 2026-11-10
+- 简介: 无生图无视频模型，5 组 Agent；作者写的是「Fable 5.5」 / A mountain wakes up as a dragon. No image or video models. Author says "Fable 5.5".
+- 链接: 试玩: https://github.com/seeconever/ryu | 源码: https://github.com/seeconever/ryu | 介绍: https://x.com/seeconvm/status/2119777169542938662
+## 52. 哥斯拉之夜 (Godzilla Nights)
+- 分区: 动画  作者: chetaslua  收录: 2026-11-10
+- 简介: 纯代码画图加动画 / Images drawn in pure code, lightly animated.
+- 链接: 试玩: https://github.com/ChetasLua/godzilla-nights | 源码: https://github.com/ChetasLua/godzilla-nights | 介绍: https://x.com/chetaslua/status/2119981510199808368
+## 53. 圆珠笔微距 ASMR (Ballpoint)
+- 分区: 动画  作者: camperaigg  收录: 2026-11-10
+- 简介: 开源证明不是视频模型生成 / Macro ASMR of a ballpoint pen, open-sourced to prove it is code, not a video model.
+- 链接: 试玩: https://github.com/crossps/ballpoint | 源码: https://github.com/crossps/ballpoint | 介绍: https://x.com/camperaigg/status/2119777467074580741
+## 54. 机器手指走螺旋楼梯 (Robot Hand on a Spiral Staircase)
+- 分区: 动画  作者: Luckyballa  收录: 2026-11-10
+- 简介: Fable 5.2 + Steel 物理引擎 / Fable 5.2 + the Steel physics engine: a hand walking on its fingers.
+- 链接: 试玩: https://github.com/skild-ai/steel-webgpu/pull/7 | 源码: https://github.com/skild-ai/steel-webgpu/pull/7 | 介绍: https://x.com/Luckyballa/status/2119915557663506720
+## 55. Kumiko 宣传片 (Kumiko Launch Film)
+- 分区: 动画  作者: sudoaptaj  收录: 2026-11-10
+- 简介: 只给了音乐和网站，一次出片 / Given only the music and the website, one shot. The plugin used is linked.
+- 链接: 试玩: https://usekumiko.app/ | 源码: https://github.com/atuljha23/claude-motion-skill | 介绍: https://x.com/sudoaptaj/status/2119937909373460990
+## 56. 官方：预发布测试期间的各领域项目合集 (Anthropic: pre-release projects)
+- 分区: 仅视频/仅视频  作者: claudeai  收录: 2026-11-10
+- 简介:  / What Fable 5.2 and Mythos 5.2 built across fields during testing.
+- 链接: 介绍: https://x.com/claudeai/status/2119899459761131615
+## 57. 达·芬奇 500 年前笔记本里的发明做成可交互 (Da Vinci's notebooks, interactive)
+- 分区: 仅视频/仅视频  作者: alexalbert__  收录: 2026-11-10
+- 简介:  / A 500-year-old notebook PDF turned into inventions you can play with.
+- 链接: 介绍: https://x.com/alexalbert__/status/2119916954337349737
+## 58. Fishslop 测试，76 分钟 $42 (Fishslop run)
+- 分区: 仅视频/仅视频  作者: theo  收录: 2026-11-10
+- 简介:  / 76 minutes, ~$42.
+- 链接: 介绍: https://x.com/theo/status/2119926277801144695
+## 59. 带传送门的竞技场 FPS，办公室里对战 (Arena FPS with portals)
+- 分区: 仅视频/仅视频  作者: _sholtodouglas  收录: 2026-11-10
+- 简介:  / Playtested in the office.
+- 链接: 介绍: https://x.com/_sholtodouglas/status/2119935331499925557
+## 60. 高速运镜 3D 场景，30 分钟 + Opus 子 Agent (Fast-camera 3D scene)
+- 分区: 仅视频/仅视频  作者: LexnLin  收录: 2026-11-10
+- 简介:  / 30 minutes with a few Opus 5.5 subagents.
+- 链接: 介绍: https://x.com/LexnLin/status/2119880654858977333
+## 61. 给剪辑师的「抢饭碗」宣言视频 (A message to video editors)
+- 分区: 仅视频/仅视频  作者: ChrisGPT  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/ChrisGPT/status/2119998815856218494
+## 62. 官方演示：从空文件夹造操作系统（转述） (An operating system from an empty folder)
+- 分区: 仅视频/仅视频  作者: chetaslua  收录: 2026-11-10
+- 简介:  / Anthropic's demo of 1,000+ coordinated agents.
+- 链接: 介绍: https://x.com/chetaslua/status/2119870650722763052
+## 63. 上瘾的音量滑块，10 分钟 $8.43 (Addictive volume slider)
+- 分区: 仅视频/仅视频  作者: vib3coded  收录: 2026-11-10
+- 简介:  / 10 minutes, $8.43.
+- 链接: 介绍: https://x.com/vib3coded/status/2119876781700505627
+## 64. 玻璃泳池，Fable 对 Opus (Glass Pool (Fable vs Opus))
+- 分区: 仅视频/仅视频  作者: MrTacticalX  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/MrTacticalX/status/2119955647542542439
+## 65. 一条提示词的 GTA 6 (One-prompt GTA 6)
+- 分区: 仅视频/仅视频  作者: ericmaskfr  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/ericmaskfr/status/2119910195325481026
+## 66. 一次生成合集 (One-shot reel)
+- 分区: 仅视频/仅视频  作者: WesRoth  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/WesRoth/status/2119953913160093817
+## 67. Opus 对 Fable (Opus 5.5 vs Fable 5.2)
+- 分区: 仅视频/仅视频  作者: dom_scholz  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/dom_scholz/status/2119933150025363661
+## 68. 纯代码整部电影，配音画面全包 (A whole movie in code)
+- 分区: 仅视频/仅视频  作者: mattshumer_  收录: 2026-11-10
+- 简介:  / Voices, graphics, everything.
+- 链接: 介绍: https://x.com/mattshumer_/status/2119900920347828670
+## 69. AAA 级 three.js 篮球 (AAA three.js basketball)
+- 分区: 仅视频/仅视频  作者: alightinastorm  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/alightinastorm/status/2120010936584945922
+## 70. 数据管线写着写着做成的设计稿 (A data-pipeline write-up that became a design)
+- 分区: 仅视频/仅视频  作者: theo  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/theo/status/2120104895646937409
+## 71. 打字生成墨水字形，实时流体 + 音效 (Ink letters)
+- 分区: 仅视频/仅视频  作者: op7418  收录: 2026-11-10
+- 简介:  / Type a character and it becomes live fluid ink, with sound.
+- 链接: 介绍: https://x.com/op7418/status/2120085300185833878
+## 72. 火箭发射，Fable 对 Opus (Rocket launch (Fable vs Opus))
+- 分区: 仅视频/仅视频  作者: Bhavani_00007  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/Bhavani_00007/status/2119902204320780676
+## 73. Fable 剪的关于 Fable 剪辑的视频 (A video edited by Fable about editing with Fable)
+- 分区: 仅视频/仅视频  作者: rileybrown  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/rileybrown/status/2119973951027724385
+## 74. 一天做出 MMO 世界 (A stylized MMO world in a day)
+- 分区: 仅视频/仅视频  作者: Izkimar  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/Izkimar/status/2119931740940640542
+## 75. 同提示词 5.1 对 5.2 的 App 改版 (App redesign, 5.1 vs 5.2)
+- 分区: 仅视频/仅视频  作者: RuslanKyrch  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/RuslanKyrch/status/2119896220814762218
+## 76. Fable 对 Opus 同题 (Same prompt, Fable vs Opus)
+- 分区: 仅视频/仅视频  作者: notjazii  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/notjazii/status/2119886035421442097
+## 77. 粉笔画活过来 (Chalk art comes alive)
+- 分区: 仅视频/仅视频  作者: dfeinition  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/dfeinition/status/2119881243990859818
+## 78. 布料褶皱与光 (Fabric and light)
+- 分区: 仅视频/仅视频  作者: dfeinition  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/dfeinition/status/2119886262211625062
+## 79. Blender + Reaper 声音设计 (Blender + Reaper sound design)
+- 分区: 仅视频/仅视频  作者: AmirMushich  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/AmirMushich/status/2119903338078564844
+## 80. 割草模拟器 (Lawn-mowing simulator)
+- 分区: 仅视频/仅视频  作者: _MaxBlade  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/_MaxBlade/status/2119992020076814436
+## 81. Fable + ElevenLabs MCP 做广告 (An ad with the ElevenLabs MCP)
+- 分区: 仅视频/仅视频  作者: ElevenCreative  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/ElevenCreative/status/2120025947709837525
+## 82. Blender 城堡，Fable 对 Opus (Blender castle (Fable vs Opus))
+- 分区: 仅视频/仅视频  作者: Stefan_3D_AI  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/Stefan_3D_AI/status/2120041169719894165
+## 83. Blender 鹈鹕骑自行车，4800 行 Python (Pelican riding a bicycle in Blender)
+- 分区: 仅视频/仅视频  作者: themianoo  收录: 2026-11-10
+- 简介:  / ~4,800 lines of Python, 444 frames.
+- 链接: 介绍: https://x.com/themianoo/status/2120042064666882266
+## 84. 剑斗游戏 (Sword-fighting game)
+- 分区: 仅视频/仅视频  作者: EvanMilenko  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/EvanMilenko/status/2119969113762082931
+## 85. 音乐 MV (Music video)
+- 分区: 仅视频/仅视频  作者: WesRoth  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/WesRoth/status/2119911161386934330
+## 86. Unreal Engine 5.9 MCP 跑 4 小时 (4 hours in Unreal Engine 5.9 via MCP)
+- 分区: 仅视频/仅视频  作者: _MaxBlade  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/_MaxBlade/status/2120109725740159390
+## 87. 漂浮在空中的 1886 年纽约 (1886 New York floating in the sky)
+- 分区: 仅视频/仅视频  作者: semichenkko  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/semichenkko/status/2119960596951236675
+## 88. three.js 莫妮卡的公寓 (Monica's apartment in three.js)
+- 分区: 仅视频/仅视频  作者: chetaslua  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/chetaslua/status/2120111159726727321
+## 89. SwiftUI 换瞳色 App (SwiftUI eye-color app)
+- 分区: 仅视频/仅视频  作者: solotechdev  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/solotechdev/status/2120071690482794603
+## 90. 交响乐 (A symphony)
+- 分区: 仅视频/仅视频  作者: RJasonHA  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/RJasonHA/status/2120007540713099768
+## 91. 能在公寓里真做出来的机器人 (A robot you could build at home)
+- 分区: 仅视频/仅视频  作者: mattshumer_  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/mattshumer_/status/2119889518564147409
+## 92. 鹈鹕骑自行车经典测试 (Pelican on a bicycle (classic test))
+- 分区: 仅视频/仅视频  作者: abhinavflac  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/abhinavflac/status/2119884257145581980
+## 93. 黏土动画 (Claymation)
+- 分区: 仅视频/仅视频  作者: dfeinition  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/dfeinition/status/2119892208937517201
+## 94. 4 台游戏机械概念，VFX 物理 (Four game-machine concepts)
+- 分区: 仅视频/仅视频  作者: techartist_  收录: 2026-11-10
+- 简介:  / VFX, mechanics and physics tests.
+- 链接: 介绍: https://x.com/techartist_/status/2119946891106394518
+## 95. 深夜图书馆两万四千页飞舞 (A library at midnight)
+- 分区: 仅视频/仅视频  作者: lemomo_ai  收录: 2026-11-10
+- 简介:  / 24,000 pages take flight.
+- 链接: 介绍: https://x.com/lemomo_ai/status/2120118194409193682
+## 96. 巴赫风格赋格（LilyPond） (A Bach-style fugue)
+- 分区: 仅视频/仅视频  作者: aug5thmusic  收录: 2026-11-10
+- 简介:  / Written in LilyPond.
+- 链接: 介绍: https://x.com/aug5thmusic/status/2119907891419480107
+## 97. 动作融合讲解机器人 (Motion blending, explained by a robot)
+- 分区: 仅视频/仅视频  作者: dfeinition  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/dfeinition/status/2119870838606381391
+## 98. 用绘图工具复刻波拉波拉照片 (Recreating a Bora Bora photo)
+- 分区: 仅视频/仅视频  作者: AlchainHust  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/AlchainHust/status/2120065556003102731
+## 99. 解魔方机器人，Fable 对 Opus (Rubik's cube robot (Fable vs Opus))
+- 分区: 仅视频/仅视频  作者: charliejhills  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/charliejhills/status/2120105823737397644
+## 100. 照 Riley 做自己的工作室 (A studio rebuilt from photos)
+- 分区: 仅视频/仅视频  作者: rpnickson  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/rpnickson/status/2119969928304357507
+## 101. 一句话给 BlewUp 做发布片 (A launch film from one sentence)
+- 分区: 仅视频/仅视频  作者: wangray  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/wangray/status/2120040640423850168
+## 102. 儿童英语启蒙动画 (Kids' English cartoon)
+- 分区: 仅视频/仅视频  作者: linxiaobei888  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/linxiaobei888/status/2119978892861829227
+## 103. Blender 海蛇缠船 (Sea serpent in Blender)
+- 分区: 仅视频/仅视频  作者: Stefan_3D_AI  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/Stefan_3D_AI/status/2120039417981333599
+## 104. 四模型同题文字特效 (Four models, one text effect)
+- 分区: 仅视频/仅视频  作者: leppppp1  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/leppppp1/status/2119960122713899015
+## 105. 420 个蛋白亚基组装病毒衣壳 (Virus capsid from 420 subunits)
+- 分区: 仅视频/仅视频  作者: TekonBurns  收录: 2026-11-10
+- 简介:  / One prompt, one HTML file.
+- 链接: 介绍: https://x.com/TekonBurns/status/2119871565311660260
+## 106. 有无 ElevenLabs 音效的游戏对比 (Game with and without ElevenLabs audio)
+- 分区: 仅视频/仅视频  作者: ElevenCreative  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/ElevenCreative/status/2119963230403776554
+## 107. 开声音看的效果 (Sound-on piece)
+- 分区: 仅视频/仅视频  作者: guanmo_ai  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/guanmo_ai/status/2119989925038985382
+## 108. 狮子从地毯里爬出，Fable 对 Gemini (Lion from a carpet (Fable vs Gemini))
+- 分区: 仅视频/仅视频  作者: kinderlayer  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/kinderlayer/status/2120112222227648957
+## 109. $36 的权游级巨龙 (A $36 Game of Thrones dragon)
+- 分区: 仅视频/仅视频  作者: Lummox_eth  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/Lummox_eth/status/2120093679243194793
+## 110. 手机上跑的 Artifact 游戏 (A mobile game running as an Artifact)
+- 分区: 仅视频/仅视频  作者: ChrisGPT  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/ChrisGPT/status/2119989626568126509
+## 111. 发布当天做的片子（附提示词 PDF） (A day-one film (prompt PDF shared))
+- 分区: 仅视频/仅视频  作者: flxrnc  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/flxrnc/status/2119961301791174720
+## 112. Blender 复刻特斯拉 Roadster 翻板 (Tesla Roadster kickflip in Blender)
+- 分区: 仅视频/仅视频  作者: Stefan_3D_AI  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/Stefan_3D_AI/status/2120101582444597446
+## 113. 浮岛上建造中的埃菲尔铁塔 (Paris on a floating island)
+- 分区: 仅视频/仅视频  作者: ItsmeAjayKV  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/ItsmeAjayKV/status/2119896772713849174
+## 114. 雪花球，Fable 对 Opus (Snow Globe (Fable vs Opus))
+- 分区: 仅视频/仅视频  作者: MrTacticalX  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/MrTacticalX/status/2119949557664735583
+## 115. 代码搭的唐人街 (Chinatown in code)
+- 分区: 仅视频/仅视频  作者: RJasonHA  收录: 2026-11-10
+- 简介: （无）
+- 链接: 介绍: https://x.com/RJasonHA/status/2120075740222005569
+## 116. Oil Paint 手绘油画风游戏 (Oil Paint — hand-painted game)
+- 分区: 游戏  作者: BlendiByl  收录: 2026-11-12
+- 简介: 不到一小时做成；每帧约 150 万笔笔触，浏览器里跑 200 帧；开源 / Made in under an hour. Every frame is about 1.5 million brush strokes, running at 200 fps in a browser tab. Open source.
+- 链接: 试玩: https://patch.gg/blendi/oil-paint | 介绍: https://x.com/BlendiByl/status/2120341251178594532
+## 117. CROSSTOWN 纽约开放世界（早期试玩） (CROSSTOWN — open-world New York (early preview))
+- 分区: 游戏  作者: mattshumer_  收录: 2026-11-12
+- 简介: 「Rockstar 花了 8 年，Fable 5.2 要 7 天做完」；目前只开放一部分城市，按 B 可以提反馈 / "Rockstar took 8 years. Fable 5.2 is gonna do it in 7 days." Only part of the city is in so far; press B to send feedback.
+- 链接: 试玩: https://nyc.somethingbig.ai/ | 介绍: https://x.com/mattshumer_/status/2120282133503820150
+## 118. LANTERNFALL
+- 分区: 游戏  作者: loktar00  收录: 2026-11-12
+- 简介: 整个游戏连动画、模型都由它生成，敌人死亡的特效很细 / The whole game — animations, models, everything — generated by Fable. Watch the effect when enemies die.
+- 链接: 试玩: https://loktar00.github.io/lanternfall/ | 介绍: https://x.com/loktar00/status/2120192761542615271
+## 119. Rooftop Rally 天台匹克球（Unreal 5.9） (Rooftop Rally — pickleball in Unreal 5.9)
+- 分区: 游戏  作者: chongdashu  收录: 2026-11-12
+- 简介: Fable 5.2 + Unreal Engine 5.9 预览版；角色用 Tripo，其余资产和关卡都是它做的 / Fable 5.2 with the Unreal Engine 5.9 preview. Characters from Tripo; the other 3D assets and the rest by Fable.
+- 链接: 试玩: https://wavedash.com/games/rooftop-rally | 介绍: https://x.com/chongdashu/status/2120154573356793883
+## 120. Dread & District 奇幻运输模拟 (Dread & District)
+- 分区: 游戏  作者: emollick  收录: 2026-11-12
+- 简介: 一段模糊的需求交给一群 Agent 去争论美术、设定和笑话，做出「靠物流打败邪恶」的游戏 / A fantasy transport sim "with heart": one vague paragraph, then a bunch of agents arguing about art, lore and jokes. Good logistics defeats evil.
+- 链接: 试玩: https://dread-and-district.netlify.app | 介绍: https://x.com/emollick/status/2120248525254742318
+## 121. 雾锁山门 3D 动作游戏 (Mist-Locked Mountain Gate — 3D action game)
+- 分区: 游戏  作者: op7418  收录: 2026-11-12
+- 简介: 一个下午、45 亿 token；模型、场景、动作都是它做的，全部装在一个 30MB 的 HTML 里 / One afternoon, 4.5 billion tokens. Models, scenes and moves all by Fable, packed into a single 30 MB HTML file.
+- 链接: 试玩: https://op7418.github.io/guizang-game-skill/ | 介绍: https://x.com/op7418/status/2120694045299327187
+## 122. The Waking River 奇幻航行 (The Waking River)
+- 分区: 游戏  作者: flxrnc  收录: 2026-11-12
+- 简介: 一条提示词加几次追问；五个随航行苏醒的世界，配乐也是代码生成 / One prompt and a few follow-ups: five sleeping worlds that wake as you sail through, with a score made from code.
+- 链接: 试玩: https://rivergame-kappa.vercel.app | 介绍: https://x.com/flxrnc/status/2120494277528580110
+## 123. First Crush 酿酒教学游戏 (First Crush)
+- 分区: 游戏  作者: kieranklaassen  收录: 2026-11-12
+- 简介: 从刷桶、压 250 公斤葡萄到测糖度、选酵母，边玩边讲原理；页面里点 Try it / A winemaking game: scrub the vat, crush 250 kg of fruit, read the hydrometer, pick a yeast — and it explains why. Click "Try it" on the page.
+- 链接: 试玩: https://frontier.every.to/experiments/first-crush | 介绍: https://x.com/kieranklaassen/status/2119871673294037280
+## 124. Painted Valley 吉卜力风山谷 (Painted Valley)
+- 分区: 3D 世界  作者: BlendiByl  收录: 2026-11-12
+- 简介: 可以走进去的手绘风场景；开源 / A Ghibli-inspired hand-painted valley you can walk through. Open source.
+- 链接: 试玩: https://patch.gg/blendi/painted-valley | 介绍: https://x.com/BlendiByl/status/2120694003230560585
+## 125. Impossible Spaces 不可能空间 (Impossible Spaces)
+- 分区: 3D 世界  作者: BlendiByl  收录: 2026-11-12
+- 简介: 迷幻的「不可能空间」体验；开源 / A trippy "impossible spaces" experience. Open source.
+- 链接: 试玩: https://patch.gg/blendi/impossible-spaces | 介绍: https://x.com/BlendiByl/status/2120314459793355262
+## 126. Rome, AD 320 古罗马 (Rome, AD 320)
+- 分区: 3D 世界  作者: petergostev  收录: 2026-11-12
+- 简介: 一条提示词，Fable 5.2 Max 跑了一夜，花费 $2,618 / One prompt, Fable 5.2 (Max) running overnight, $2,618.
+- 链接: 试玩: https://fable-rome.surge.sh/ | 介绍: https://x.com/petergostev/status/2120167560700383572
+## 127. 湾区 250 年 (Bay Area Through Time)
+- 分区: 3D 世界  作者: theojaffee  收录: 2026-11-12
+- 简介: 缩放到任意城市或街区，选 1769 年以来的任一年看当时的样子 / Zoom to any city or neighborhood, pick any year back to 1769 and see what it looked like.
+- 链接: 试玩: https://bay.theojaffee.net | 介绍: https://x.com/theojaffee/status/2120312766544437738
+## 128. 逾越节的耶路撒冷 (Jerusalem at Passover)
+- 分区: 3D 世界  作者: kplikethebird  收录: 2026-11-12
+- 简介: 按史料用 Blender 建的沉浸式 3D 耶路撒冷，可以在街上走 / An immersive, historically grounded 3D Jerusalem built with Blender. Wander the streets.
+- 链接: 试玩: https://fable-jerusalem.vercel.app/ | 介绍: https://x.com/kplikethebird/status/2119900775727902732
+## 129. Matrix Vibe 黑客帝国之城 (Matrix Vibe)
+- 分区: 3D 世界  作者: tornikegomareli  收录: 2026-11-12
+- 简介: 雨、闪电、云层，飞进去感受氛围 / A city in the Matrix mood — rain, lightning, clouds. Fly through it.
+- 链接: 试玩: https://feelthematrix.com | 源码: https://github.com/tornikegomareli/Matrix | 介绍: https://x.com/tornikegomareli/status/2120227696261120225
+## 130. 程序化手臂绑定 (Procedural Arm Rig)
+- 分区: 3D 世界  作者: apekshik  收录: 2026-11-12
+- 简介: 不做 3A 大作，只把一条手臂做到极致：骨架、权重、IK，握拳时肌肉会鼓起 / Instead of one-shotting a AAA game: a single arm with bone armature, weight-painted mesh, IK, and muscles that swell as the fist tightens.
+- 链接: 试玩: http://procedural-arm-rig.vercel.app | 介绍: https://x.com/apekshik/status/2120224530367119758
+## 131. Galaxy Dive 飞进星系 (Galaxy Dive)
+- 分区: 3D 世界  作者: handsher_NGU  收录: 2026-11-12
+- 简介: 20 分钟生成 / "God took 6 days, Fable 5.2 took 20 min." Fly into a galaxy.
+- 链接: 试玩: https://galaxy-dive.vercel.app | 介绍: https://x.com/handsher_NGU/status/2119910478025789655
+## 132. 能走进去的 Claude 演示间 (A Claude demo you can walk into)
+- 分区: 3D 世界  作者: dfeinition  收录: 2026-11-12
+- 简介: 受 @rileybrown 启发；走进房间，坐到任意一台电脑前 / Inspired by @rileybrown: walk in and sit at any computer.
+- 链接: 试玩: https://claude.ai/artifact/R6YBDkAm2GjAC5A65D9djx | 介绍: https://x.com/dfeinition/status/2120330644261589051
+## 133. Robotics Lab 机器人开发板实验室 (Robotics Lab)
+- 分区: 网页工具  作者: 0xMovez  收录: 2026-11-12
+- 简介: 8 块真实开发板的 3D 模型，逐件装芯片、焊接、接电路 / Eight real boards (Arduino Uno, Raspberry Pi 4…) in 3D: place chips, solder them in, wire real circuits.
+- 链接: 试玩: http://robotics-lab-app.vercel.app | 介绍: https://x.com/0xMovez/status/2120239217880268919
+## 134. Keep 像素世界密码强度条 (Keep — password strength meter)
+- 分区: 网页工具  作者: crtvTeknologist  收录: 2026-11-12
+- 简介: 把密码强度条做成一个活的像素世界 / A password strength indicator rendered as a living pixel world.
+- 链接: 试玩: https://pixel-worlds.vercel.app/keep/ | 源码: https://github.com/finktheartist/pixel-worlds | 介绍: https://x.com/crtvTeknologist/status/2119894073024606617
+## 135. Spine Menu 菜单动效 (Spine Menu)
+- 分区: 网页工具  作者: seanaiux  收录: 2026-11-12
+- 简介: 页面附提示词 / "Have you ever seen a menu that looks better?" The page includes the prompt.
+- 链接: 试玩: https://uberdesigner.ai/t/spine-menu | 介绍: https://x.com/seanaiux/status/2120222459110789574
+## 136. Where is everybody? 费米悖论调查 (Where Is Everybody?)
+- 分区: 网页工具  作者: emollick  收录: 2026-11-12
+- 简介: 让它「解决费米悖论」：整理数据、检验假说、接受批评后给出最可能的答案 / Asked to "solve the Fermi Paradox": it marshals data, tests hypotheses and pressure-tests them against critics.
+- 链接: 试玩: https://where-is-everybody-fermi.netlify.app/ | 介绍: https://x.com/emollick/status/2120359214157603139
+## 137. PC Build Lab 装机实验室 (PC Build Lab)
+- 分区: 网页工具  作者: Tetriss112  收录: 2026-11-12
+- 简介: 在浏览器里把一台 $1,279 的主机一件件装起来，8 个步骤，可以故意装错 / Assemble a $1,279 gaming rig part by part in 3D, in 8 steps — and wreck it on purpose before touching real parts.
+- 链接: 试玩: https://tetriss22.github.io/pc-build-lab/ | 介绍: https://x.com/Tetriss112/status/2120520587411935288
+## 138. Ambient Town 氛围音乐工作站 (Ambient Town)
+- 分区: 网页工具  作者: kieranklaassen  收录: 2026-11-12
+- 简介: 前电影配乐师花一周晚上做的 DAW：支持 Ableton Push、多路麦克风、效果器，还有一起作曲的 Agent；页面里点 Try it / An ambient DAW built over a week of nights by a former film composer: Ableton Push support, mics, effects, a synth and an agent that composes with you. Click "Try it" on the page.
+- 链接: 试玩: https://frontier.every.to/experiments/ambient-town | 介绍: https://x.com/kieranklaassen/status/2119868196773929160
+## 139. anymove 视频转动作 (anymove)
+- 分区: 网页工具  作者: rehan_shei  收录: 2026-11-12
+- 简介: 把 AI 视频里的动作解算到 3D 武士骨架上，不用动捕服；开源 / Solves the moves in an AI video clip onto a real 3D rig — no mocap suit, no keyframes. Open source.
+- 链接: 试玩: https://patch.gg/patch/anymove | 介绍: https://x.com/rehan_shei/status/2120409150870159414
+## 140. 骑车的鹈鹕：60 秒手绘风短片 (The Pelican, Tired of the Road)
+- 分区: 动画  作者: chetaslua  收录: 2026-11-12
+- 简介: 一个 HTML 文件，画面和声音全是代码，没有图片、音频和库 / A 60-second hand-painted-look film about the SVG-test pelican. One HTML file; every pixel and every sound is code.
+- 链接: 试玩: https://github.com/ChetasLua/pelican-riding-a-bicycle | 源码: https://github.com/ChetasLua/pelican-riding-a-bicycle | 介绍: https://x.com/chetaslua/status/2120438091647218025
+## 141. 用 3D 短片讲芝诺悖论：手指为什么永远碰不到 (A 3D film explaining Zeno's paradox)
+- 分区: 仅视频/仅视频  作者: anxuanng  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/anxuanng/status/2120088745139638375
+## 142. 发明新曲式：一首形状像训练过程的交响曲 (A symphony shaped like a training run)
+- 分区: 仅视频/仅视频  作者: imjustnewatai  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/imjustnewatai/status/2120383964686729410
+## 143. 计算机图形学发展史动画 (The history of computer graphics, animated)
+- 分区: 仅视频/仅视频  作者: aollivier82  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/aollivier82/status/2120260208245043663
+## 144. 不会写代码的人做的开放世界《Age of Dragon》 (Age of Dragon, an open world by a non-coder)
+- 分区: 仅视频/仅视频  作者: M__Houser  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/M__Houser/status/2120253236309569696
+## 145. 三个词生成的跑步动作预演 (Previz run cycles from three words)
+- 分区: 仅视频/仅视频  作者: akakuma0219  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/akakuma0219/status/2120030634248929556
+## 146. Blender 里建布加迪 Tourbillon 并渲染成片 (Bugatti Tourbillon modeled and rendered in Blender)
+- 分区: 仅视频/仅视频  作者: xikhar  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/xikhar/status/2119966147328299284
+## 147. 电子宠物硬件：PCB、外壳、渲染全流程 (A Tamagotchi: PCB, enclosure and render)
+- 分区: 仅视频/仅视频  作者: adamdotnew  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/adamdotnew/status/2120071630139621540
+## 148. 「拿出最高水平的视频」，后半段有反转 ("Show me your best video" — with a twist)
+- 分区: 仅视频/仅视频  作者: rute1203d  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/rute1203d/status/2120077147872391540
+## 149. 37 秒不剪辑，飞越无限生成的地形 (37-second uncut flight over endless terrain)
+- 分区: 仅视频/仅视频  作者: KanaWorks_AI  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/KanaWorks_AI/status/2120098607382880627
+## 150. Claude 标志动画 (Claude logo animation)
+- 分区: 仅视频/仅视频  作者: LexnLin  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/LexnLin/status/2120167637133238295
+## 151. Blender 机械键盘，从建模到打字 (A mechanical keyboard in Blender, typing included)
+- 分区: 仅视频/仅视频  作者: MrTacticalX  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/MrTacticalX/status/2120342453807157720
+## 152. 一句话短片《美》 ("Beauty", a short film from one sentence)
+- 分区: 仅视频/仅视频  作者: thomaszhou_  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/thomaszhou_/status/2120389154970509666
+## 153. 按图纸把还没盖的房子做成 3D 漫游 (A walkthrough of a house not built yet)
+- 分区: 仅视频/仅视频  作者: oalanicolas  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/oalanicolas/status/2120266468780585456
+## 154. 设计一套字体，再拍一部关于它的纪录片 (Designed a font, then a documentary about it)
+- 分区: 仅视频/仅视频  作者: jsnnsa  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/jsnnsa/status/2120161161803088061
+## 155. 90 年代玩具广告 (A '90s toy commercial)
+- 分区: 仅视频/仅视频  作者: kevin_t_ngo  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/kevin_t_ngo/status/2119972124211454139
+## 156. 90 年代麦片广告 (A '90s cereal commercial)
+- 分区: 仅视频/仅视频  作者: kevin_t_ngo  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/kevin_t_ngo/status/2120308118127309173
+## 157. 动画片头 (An animated show intro)
+- 分区: 仅视频/仅视频  作者: kevin_t_ngo  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/kevin_t_ngo/status/2120540964909711415
+## 158. 科学史 3D 电影之旅 (A cinematic 3D journey through the history of science)
+- 分区: 仅视频/仅视频  作者: DeryaTR_  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/DeryaTR_/status/2119974354260013293
+## 159. BRYCEBALL：把渲染器当游戏引擎 (BRYCEBALL: a renderer used as a game engine)
+- 分区: 仅视频/仅视频  作者: pleometric  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/pleometric/status/2119973274402668852
+## 160. Three.js 骑龙游戏 (A dragon game in Three.js)
+- 分区: 仅视频/仅视频  作者: EvanMilenko  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/EvanMilenko/status/2120322640048959503
+## 161. 钩针珊瑚礁 (Crochet coral reef)
+- 分区: 仅视频/仅视频  作者: petergostev  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/petergostev/status/2120125927086600681
+## 162. 超人飞越计算机图形学史，纯 JS (Superman flies through CG history, pure JS)
+- 分区: 仅视频/仅视频  作者: chetaslua  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/chetaslua/status/2120548065044234504
+## 163. Starry Nightrider 星夜骑行 (Starry Nightrider)
+- 分区: 游戏  作者: ebbyamir  收录: 2026-11-12
+- 简介: 梵高骑车穿过他的《星夜》 / Van Gogh riding through his Starry Night, as a game.
+- 链接: 试玩: https://starrynightrider.com | 介绍: https://x.com/ebbyamir/status/2120284261089673376
+## 164. Fable 5.2 FPS 复现（4 个单文件演示） (Fable 5.2 FPS Repro)
+- 分区: 游戏  作者: wquguru  收录: 2026-11-12
+- 简介: 模型、声音、贴图全是代码；方法和源码都开源 / Four single-file 3D FPS demos: models, sound and textures all in code. Method and source are open.
+- 链接: 试玩: https://wquguru.github.io/fable52-fps-repro/ | 源码: https://github.com/wquguru/fable52-fps-repro | 介绍: https://x.com/wquguru/status/2120383332722905400
+## 165. Lumina Zombies 新地图 (Lumina Zombies)
+- 分区: 游戏  作者: LuminaBench  收录: 2026-11-12
+- 简介: 几条提示词做出一张带彩蛋的新地图，并把另外两张图的硬件需求和延迟减半 / A brand-new map with easter eggs in a few prompts, plus upgrades that halved hardware demand and latency on the other two maps.
+- 链接: 试玩: https://luminazombies.com/ | 介绍: https://x.com/LuminaBench/status/2120660076927099048
+## 166. SKYWAKE 飞行任务 (SKYWAKE)
+- 分区: 游戏  作者: aniketjart  收录: 2026-11-12
+- 简介: Fable 5.2 + Opus 5.5 + Crayon + three.js / A flying quest game made with Fable 5.2, Opus 5.5, Crayon and three.js.
+- 链接: 试玩: https://app.usecrayon.ai/play/992c2130-43da-416b-a577-aed9514d3057 | 介绍: https://x.com/aniketjart/status/2120378493729222700
+## 167. Ringfall《命运》风格 FPS (Ringfall)
+- 分区: 游戏  作者: rehan_shei  收录: 2026-11-12
+- 简介: 开源，可以拿去改 / A Destiny-inspired FPS. Open source and remixable.
+- 链接: 试玩: https://patch.gg/games/rehan/ringfall | 介绍: https://x.com/rehan_shei/status/2119994607291584962
+## 168. Chairmageddon 椅子末日 (Chairmageddon)
+- 分区: 游戏  作者: argofowl  收录: 2026-11-12
+- 简介: 摧毁一个全是蓝椅子的和平小镇 / Destroy a peaceful town of blue chairs. Yes, you can vortex the baby stroller.
+- 链接: 试玩: https://fowllabs.com/fable-5-2/chairmageddon/ | 介绍: https://x.com/argofowl/status/2120568779537273263
+## 169. SR-71 发动机拆解 (SR-71 engine teardown)
+- 分区: 3D 世界  作者: konstantinsaifo  收录: 2026-11-12
+- 简介: 8 万英尺高空的 SR-71，剖开一台发动机；拖动速度旋钮，看进气道怎么接管推力 / The SR-71 at 80,000 ft with one engine cut open. One knob, the speed: watch the inlet take over from the engine.
+- 链接: 试玩: https://airsup.ai/lab/sr-71?mach=3.2 | 介绍: https://x.com/konstantinsaifo/status/2120518933103182193
+## 170. Best Seat in the House 演唱会座位视角 (Best Seat in the House)
+- 分区: 网页工具  作者: RyanSael  收录: 2026-11-12
+- 简介: 买票前先看每个座位看到的舞台，完全可交互 / Concert seat maps where you see the exact view from every seat before you buy. Fully interactive.
+- 链接: 试玩: https://sael.net/seat-arena | 介绍: https://x.com/RyanSael/status/2120544205558915329
+## 171. Farewell Light
+- 分区: 游戏  作者: RyanSael  收录: 2026-11-12
+- 简介: 一晚上做出的玩法演示 / A gameplay demo made overnight.
+- 链接: 试玩: https://sael.net/demo/farewell-light/ | 介绍: https://x.com/RyanSael/status/2120695866684231998
+## 172. 格斗游戏（手机浏览器可玩） (Fighting game (plays on phones))
+- 分区: 游戏  作者: s_shigel  收录: 2026-11-12
+- 简介: 一晚上迭代出来的格斗游戏 / A fighting game iterated overnight, playable in a mobile browser.
+- 链接: 试玩: https://claude.ai/artifact/QvSjL7Hexf3nKdUP9Zerr7 | 介绍: https://x.com/s_shigel/status/2120300080569975034
+## 173. Giant Leap 从月球跳回地球 (Giant Leap)
+- 分区: 游戏  作者: handsher_NGU  收录: 2026-11-12
+- 简介: 只需要跳 / Jump from the Moon to the Earth. You just jump.
+- 链接: 试玩: https://giant-leap.vercel.app | 介绍: https://x.com/handsher_NGU/status/2120287667141374212
+## 174. IRONDUSK — Yard 7 射击关卡 (IRONDUSK — Yard 7)
+- 分区: 游戏  作者: vista8  收录: 2026-11-12
+- 简介: 一条提示词要一个 3A 画风的小关卡；另一条做了支持 AI 和双人对战的 3D 打砖块 / One prompt asking for a tiny FPS level that can keep up with AAA visuals. A second prompt made a 3D brick breaker with AI and two-player modes.
+- 链接: 试玩: https://qiaomu.t5t6.com/irondusk-yard-7/ | 介绍: https://x.com/vista8/status/2120383046239285264
+## 175. 开放世界冒险卡丁车 (Open-world kart adventure)
+- 分区: 游戏  作者: realWeZZard  收录: 2026-11-12
+- 简介: 一次生成，耗时三小时；主线半小时可以通关 / One-shot in three hours; the main quest takes about half an hour.
+- 链接: 试玩: https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj | 介绍: https://x.com/realWeZZard/status/2120379500492185939
+## 176. Midnight Pass 山路漂移 (Midnight Pass)
+- 分区: 游戏  作者: andreysuperior  收录: 2026-11-12
+- 简介: 一个 HTML 文件、603 行、零素材；漂移物理、整座山和引擎声都是生成的 / One HTML file, 603 lines, zero assets: real drift physics, a generated mountain, synthesized engine and tyres.
+- 链接: 试玩: https://claude.ai/artifact/UD9pGEN4QFA8F5EadRw8eL | 介绍: https://x.com/andreysuperior/status/2120666660130746458
+## 177. Patchwork Quilt 拼布定格风 (Patchwork Quilt)
+- 分区: 游戏  作者: BlendiByl  收录: 2026-11-12
+- 简介: 整张地图都是代码；开源 / A patchwork, stop-motion style game slice. The whole map is code. Open source.
+- 链接: 试玩: https://patch.gg/blendi/patchwork-quilt | 介绍: https://x.com/BlendiByl/status/2120746541636047347
+## 178. Pine Hollow 会动的滑雪场 (Pine Hollow — a living ski hill)
+- 分区: 3D 世界  作者: loktar00  收录: 2026-11-12
+- 简介: 照着一个旧的 2D 版本做成 3D，并让它「加点个性」 / A 3D ski hill based on an old 2D version, asked to "give it some character".
+- 链接: 试玩: https://loktar00.github.io/pine-hollow/ | 介绍: https://x.com/loktar00/status/2120432591606067359
+## 179. Calibre 5.2 机械表 (Calibre 5.2 watch)
+- 分区: 3D 世界  作者: Andrew_Blumson  收录: 2026-11-12
+- 简介: 没有参考图，一条文字提示词一次生成；three.js + WebGPU / No reference image: one text prompt, one shot. three.js and WebGPU.
+- 链接: 试玩: https://calibre-watch-snowy.vercel.app/ | 介绍: https://x.com/Andrew_Blumson/status/2120097749177606559
+## 180. 睡一觉醒来：Blender + Unreal 做好的游戏场景 (Woke up to this: game environment in Blender + Unreal)
+- 分区: 仅视频/仅视频  作者: RezAIT00  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/RezAIT00/status/2120498246426706176
+## 181. Three.js 第一人称射击，零外部素材 (A first-person shooter in Three.js, no external assets)
+- 分区: 仅视频/仅视频  作者: JaydenDavisNC  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/JaydenDavisNC/status/2120306434575392793
+## 182. 同一指令改用 Blender 做的循环短片 (A looping short made in Blender)
+- 分区: 仅视频/仅视频  作者: ICO_AIvideo  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/ICO_AIvideo/status/2120311646933680355
+## 183. 把 three.js 公寓搬进 Blender (A three.js apartment recreated in Blender)
+- 分区: 仅视频/仅视频  作者: MengTo  收录: 2026-11-12
+- 简介: （无）
+- 链接: 介绍: https://x.com/MengTo/status/2120316203738829180
+## 184. Tennis：让它放开做，结果是个 Pong (Tennis)
+- 分区: 游戏  作者: photonstorm  收录: 2026-11-13
+- 简介: 让它「放开做一个游戏」，看着只是个 Pong，玩起来才知道不止于此 / Asked to "go wild" making a game, it returned what looks like a Pong clone — until you play it.
+- 链接: 试玩: https://tennis.sixfingerpunch.com/ | 介绍: https://x.com/photonstorm/status/2120330010112434313
+## 185. Cayley 浏览器飞行模拟 (Cayley flight simulator)
+- 分区: 游戏  作者: lionel_mora  收录: 2026-11-13
+- 简介: 一夜生成，按真实空气动力学逐段计算机翼的升力和阻力 / One-shot overnight: real wing physics that computes lift and drag for each part of the wing.
+- 链接: 试玩: https://lauramionel.github.io/cayley-flight-simulator/ | 介绍: https://x.com/lionel_mora/status/2120554787812860294
+## 186. MAAD MAXXING
+- 分区: 游戏  作者: Andrew_Blumson  收录: 2026-11-13
+- 简介: 纯代码、零素材；前 3 关可玩，音频用 ElevenLabs / 100% code, no assets. First 3 stages playable; audio by ElevenLabs.
+- 链接: 试玩: https://maad-maxxing.vercel.app/ | 介绍: https://x.com/Andrew_Blumson/status/2120599812512833557
+## 187. Cozy Lisbon 飞越里斯本 (Cozy Lisbon)
+- 分区: 游戏  作者: goncalo_canhoto  收录: 2026-11-13
+- 简介: 一条提示词做的小飞机游戏，在里斯本上空慢慢飞 / A one-prompt cozy game about a little plane flying over Lisbon.
+- 链接: 试玩: https://cozylisbon.vercel.app | 介绍: https://x.com/goncalo_canhoto/status/2119932946346094690
+## 188. Banana Mine Rush 矿洞卡丁车 (Banana Mine Rush)
+- 分区: 游戏  作者: 0xChuckstock  收录: 2026-11-13
+- 简介: 3D 卡丁车，浏览器免登录就能玩，带多人和排行榜 / A 3D kart racer on Remix: plays instantly in the browser with no account, with multiplayer and leaderboards.
+- 链接: 试玩: https://remix.gg/g/banana-mine-rush | 介绍: https://x.com/0xChuckstock/status/2120125184606658728
+## 189. Save the World 拯救世界 (Save the World)
+- 分区: 游戏  作者: global_techgirl  收录: 2026-11-13
+- 简介: 街道、3D 模型和音效都是它做或找的，宣传视频也是它自己玩着录的；电脑上玩最好 / It built the street, found the 3D models and sounds, and played the game itself to record the trailer. Best on a laptop.
+- 链接: 试玩: https://save-the-world-fable.vercel.app/ | 介绍: https://x.com/global_techgirl/status/2120246750459961453
+## 190. HITOFUDE 一筆 水墨动作游戏 (HITOFUDE)
+- 分区: 游戏  作者: positronx_  收录: 2026-11-13
+- 简介: 每一帧都是代码画的墨；Boss 会擦掉关卡，你的剑是一支毛笔 / Every frame brushed in code as sumi ink on paper. The boss erases the level; your sword is a paintbrush.
+- 链接: 试玩: https://shubhu121.github.io/hitdude/play/ | 介绍: https://x.com/positronx_/status/2120374208043876422
+## 191. PULP AI 原生音频工作站 (PULP — an AI-native DAW)
+- 分区: 网页工具  作者: The_Alex  收录: 2026-11-13
+- 简介: Windows 原生 DAW；让 Claude 做音乐时它会自己打开这个工作站编曲 / A native Windows digital audio workstation. Ask Claude for music and it opens the DAW and makes the song.
+- 链接: 试玩: https://github.com/AlexAtFF/pulp-daw-public | 源码: https://github.com/AlexAtFF/pulp-daw-public | 介绍: https://x.com/The_Alex/status/2119917226769985785
+## 192. X-Ray Mirror X 光镜子 (X-Ray Mirror)
+- 分区: 网页工具  作者: HashemGhaili  收录: 2026-11-13
+- 简介: 摄像头对着脸，实时看到头骨、大脑和肌肉；张嘴下巴跟着动，举起手能看到手骨，画面不出本机 / Point a webcam at your face and see the skull, brain and muscles, tracked live. Open your mouth and the jaw opens; the video never leaves your computer.
+- 链接: 试玩: https://hashem-al-ghaili.github.io/xray-mirror/ | 源码: https://github.com/Hashem-Al-Ghaili/xray-mirror | 介绍: https://x.com/HashemGhaili/status/2120202746121085321
+## 193. 加拉塔萨雷球场座位视角 (Galatasaray seat view)
+- 分区: 网页工具  作者: molenbeek84  收录: 2026-11-13
+- 简介: 买票前看 RAMS Park 每个看台位置看到的球场 / See the view of the pitch from every block at RAMS Park before you buy a ticket.
+- 链接: 试玩: https://gsplan.org | 介绍: https://x.com/molenbeek84/status/2120847639411331097
+## 194. 把 2D 平面图变成能逛的 3D 漫游 (2D blueprints turned into 3D walkthroughs)
+- 分区: 仅视频/仅视频  作者: everestchris6  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/everestchris6/status/2120175941616128277
+## 195. 「拿出你现在最强的视频」 ("Show me your best video")
+- 分区: 仅视频/仅视频  作者: suna_gaku  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/suna_gaku/status/2119952985933697063
+## 196. Blender 动画 (An animation made with Blender)
+- 分区: 仅视频/仅视频  作者: aecyydesign  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/aecyydesign/status/2120239401821487149
+## 197. 一条提示词在 Unreal Engine 5 里做的赛车游戏 (A racing game in Unreal Engine 5 from one prompt)
+- 分区: 仅视频/仅视频  作者: GPTabby  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/GPTabby/status/2119909996645298519
+## 198. 终于会折纸了 (It can finally fold origami)
+- 分区: 仅视频/仅视频  作者: ryoma_nakajima  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/ryoma_nakajima/status/2120052388434473233
+## 199. 写 Python 控制 Blender 做完整支视频 (A whole video made by writing Python for Blender)
+- 分区: 仅视频/仅视频  作者: alexmichael  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/alexmichael/status/2119876626179870838
+## 200. 像素风高斯泼溅 (Pixel-art gaussian splats)
+- 分区: 仅视频/仅视频  作者: JungleSilicon  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/JungleSilicon/status/2120452158961397975
+## 201. 「想看看你的作品」，它交出了这个 ("Show me your work")
+- 分区: 仅视频/仅视频  作者: Kashiko_AIart  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/Kashiko_AIart/status/2120640633346097400
+## 202. 视频转 3D 动画 (Video to 3D animation)
+- 分区: 仅视频/仅视频  作者: KHvostikk  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/KHvostikk/status/2119939061049889130
+## 203. Dragon's Nest 龙巢，three.js + Tripo (Dragon's Nest, three.js + Tripo)
+- 分区: 仅视频/仅视频  作者: scottstts  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/scottstts/status/2120254108104007712
+## 204. House Bangers 浩室舞曲生成器 (House Bangers generator)
+- 分区: 网页工具  作者: deedydas  收录: 2026-11-13
+- 简介: 学完乐理后每种乐器试上千种节奏挑最好的，编成 72 小节的浩室舞曲，要开声音 / It learned music theory, tries thousands of patterns per instrument and arranges the best into a 72-bar house track. Sound on.
+- 链接: 试玩: https://claude.ai/artifact/N6bSgS4ZH5ifFQfg8sm4dv | 介绍: https://x.com/deedydas/status/2120905625852936318
+## 205. Ancient Babylon 古巴比伦城 (Ancient Babylon, 600 BC)
+- 分区: 3D 世界  作者: literallydenis  收录: 2026-11-13
+- 简介: 公元前 600 年的巴比伦，它自己查史料和建筑图纸，跑了 8 小时，能自由逛 / Babylon rebuilt from historical documents and plans it found itself, over an 8-hour run. Walk around freely.
+- 链接: 试玩: https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28 | 介绍: https://x.com/literallydenis/status/2120866958790848953
+## 206. Room at Dawn 黎明的卧室 (Room at Dawn)
+- 分区: 3D 世界  作者: LexnLin  收录: 2026-11-13
+- 简介: three.js 写的写实卧室，没用任何现成模型和贴图，全是代码生成 / A photoreal bedroom in three.js with no pre-made models or textures; everything is code.
+- 链接: 试玩: https://github.com/Leonxlnx/room-at-dawn | 源码: https://github.com/Leonxlnx/room-at-dawn | 介绍: https://x.com/LexnLin/status/2120910879361548565
+## 207. Origami Helper 3D 折纸教程 (Origami Helper)
+- 分区: 网页工具  作者: ryoma_nakajima  收录: 2026-11-13
+- 简介: 3D 看折纸步骤，可以任意角度转，支持 AR，免费免注册，一天做完 / Learn origami folds in 3D from any angle, with AR. Free, no sign-up, built in one day.
+- 链接: 试玩: https://origamihelper.com | 介绍: https://x.com/ryoma_nakajima/status/2120472383241011323
+## 208. Fire in Ice 冰中之火 (Fire in Ice)
+- 分区: 3D 世界  作者: tkm_hmng8  收录: 2026-11-13
+- 简介: 冰块里燃烧的火焰，不用 three.js，纯 WebGPU 写的写实效果 / Realistic fire burning inside ice, written in raw WebGPU without three.js.
+- 链接: 试玩: https://supernatural-ft.vercel.app/fire-in-ice | 介绍: https://x.com/tkm_hmng8/status/2120813043101946324
+## 209. Thunder Valley 恐龙追逐 (Thunder Valley dino chase)
+- 分区: 游戏  作者: loktar00  收录: 2026-11-13
+- 简介: 不用引擎和库，自己写的 WebGL 渲染器，恐龙和树都是一层层像素叠成的 3D / Vanilla JS with its own WebGL renderer; dinos, trees and terrain are stacked 2D pixel slices.
+- 链接: 试玩: https://loktar00.github.io/llm-test-pages/fable52-dino-chase/ | 介绍: https://x.com/loktar00/status/2120905457380507991
+## 210. Survivors 吸血鬼幸存者 + 魔兽式装备 (Survivors)
+- 分区: 游戏  作者: BLACKST0CK  收录: 2026-11-13
+- 简介: 幸存者玩法加魔兽式升级和装备，单人或最多 4 人合作 / Vampire Survivors with WoW-style leveling and loot. Solo or co-op for up to 4.
+- 链接: 试玩: https://remix.gg/g/survivors | 介绍: https://x.com/BLACKST0CK/status/2120329788896498123
+## 211. Thimble Knights 动物卡牌对战 (Thimble Knights)
+- 分区: 游戏  作者: _nilni  收录: 2026-11-13
+- 简介: 实时策略卡牌对战，角色是一群可爱小动物 / A real-time animal card battle game.
+- 链接: 试玩: https://www.aigameshare.com/games/animal-card-battle-game?play=1&mode=fullscreen | 介绍: https://x.com/_nilni/status/2120435983032447382
+## 212. Thermal 滑翔伞 (Thermal)
+- 分区: 游戏  作者: loktar00  收录: 2026-11-13
+- 简介: 驾驶滑翔伞借热气流飞到终点目标 / A little hang glider game: ride the thermals and reach the target.
+- 链接: 试玩: https://loktar00.github.io/llm-test-pages/fable52-hang-glider/ | 介绍: https://x.com/loktar00/status/2121005021131083851
+## 213. Hoppy Meadow 跳跳草地 (Hoppy Meadow)
+- 分区: 游戏  作者: 0xChuckstock  收录: 2026-11-13
+- 简介: 看起来是普通平台跳跃，到旗杆之后才有反转 / Looks like a simple platformer until you reach the flagpole.
+- 链接: 试玩: https://remix.gg/g/hoppy-meadow | 介绍: https://x.com/0xChuckstock/status/2120620907865473448
+## 214. Harbor Lights Grand Prix 港口大奖赛 (Harbor Lights Grand Prix)
+- 分区: 游戏  作者: Tetriss112  收录: 2026-11-13
+- 简介: 一个 HTML 文件：像素小岛上 20 辆车跑 22 个弯的街道赛，赛前可以下注（虚拟筹码） / One HTML file: 20 pixel cars on a 22-corner street circuit, with a betting window before each race (play money).
+- 链接: 试玩: https://tetriss22.github.io/harbor-gp/ | 介绍: https://x.com/Tetriss112/status/2120946576663134308
+## 215. The Vast Horizon 文字冲浪 (The Vast Horizon)
+- 分区: 游戏  作者: OdinLovis  收录: 2026-11-13
+- 简介: 多人在同一片湖上冲浪，输入一个词就会改变世界 / A multiplayer surf game on a shared lake; type a word and the world changes.
+- 链接: 试玩: https://the-vast-horizon.vercel.app | 介绍: https://x.com/OdinLovis/status/2120198469755503091
+## 216. 像素画变 3D 世界 (Pixel art to 3D world)
+- 分区: 3D 世界  作者: dfeinition  收录: 2026-11-13
+- 简介: 把一幅像素画做成可以走进去的 3D 世界，鲸鱼带你看它是怎么做的 / A piece of pixel art turned into an interactive 3D world, with a whale showing how it was made.
+- 链接: 试玩: https://claude.ai/artifact/HGk1WNqTgrGEE8ndBkEipB | 介绍: https://x.com/dfeinition/status/2120933859999059970
+## 217. BRIX '84 打砖块 (BRIX '84)
+- 分区: 游戏  作者: 0xChuckstock  收录: 2026-11-13
+- 简介: 看似普通打砖块，吃到第二个道具后画风突变 / Block breaker that gets wild after the second power-up.
+- 链接: 试玩: https://remix.gg/g/brix-84 | 介绍: https://x.com/0xChuckstock/status/2120896397839126579
+## 218. Cozy Bakery 葡萄牙合作厨房 (Cozy Bakery)
+- 分区: 游戏  作者: goncalo_canhoto  收录: 2026-11-13
+- 简介: 类似 Overcooked 的多人做饭游戏，做蛋挞和 francesinha，1–4 人，手机也能玩 / An Overcooked-style co-op cooking game around Portugal, 1 to 4 players, works on mobile.
+- 链接: 试玩: https://cozybakery.vercel.app | 介绍: https://x.com/goncalo_canhoto/status/2120530199649432063
+## 219. Handful 岛屿之神 (Handful: Island God)
+- 分区: 游戏  作者: _nilni  收录: 2026-11-13
+- 简介: 你当神，帮小点们找到光 / Play a god and guide the little dots to the light.
+- 链接: 试玩: https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen | 介绍: https://x.com/_nilni/status/2120639452146250153
+## 220. HX-6 六足机器人登陆三个星球 (HX-6 Hexapod, Three Worlds)
+- 分区: 3D 世界  作者: Acoramaa  收录: 2026-11-13
+- 简介: 同一台 14 公斤六足机器人在火星、月球、木卫二上行走，每只脚自己找落脚点，可以自己开 / The same 14 kg hexapod on Mars, the Moon and Europa; every foot finds its own ground. Drive it yourself.
+- 链接: 试玩: https://glittery-stardust-885b97.netlify.app | 介绍: https://x.com/Acoramaa/status/2120839083895538093
+## 221. IGNITION 零界 格斗游戏 (IGNITION fighting game)
+- 分区: 游戏  作者: s_shigel  收录: 2026-11-13
+- 简介: 2D 格斗游戏，带生成的语音和音效，能存对战记录和回放 / A 2D fighting game with generated voices and sound, play logs and replays.
+- 链接: 试玩: https://fighting-game-ignition.saito-931.workers.dev | 介绍: https://x.com/s_shigel/status/2120895161890914336
+## 222. Great Wave 神奈川冲浪 (Great Wave)
+- 分区: 游戏  作者: _nilni  收录: 2026-11-13
+- 简介: 走进北斋《神奈川冲浪里》，划船躲过风神雷神，去富士山 / Surf into Hokusai's Great Wave, row past the wind and thunder gods toward Mount Fuji.
+- 链接: 试玩: https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen | 介绍: https://x.com/_nilni/status/2120797996610994355
+## 223. 它真的会做设计：一整套记账分账 App 的界面组件 (It can actually design)
+- 分区: 仅视频/仅视频  作者: dominikmartn  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/dominikmartn/status/2120154832694858224
+## 224. Atlas + Fable 5.2 + three.js
+- 分区: 仅视频/仅视频  作者: XRarchitect  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/XRarchitect/status/2120947265007440052
+## 225. T 细胞的一生，8 分 40 秒科普片：剧本、核对免疫学、Blender 建模渲染和配乐都是它做的 (The life of a T cell, an 8-minute film)
+- 分区: 仅视频/仅视频  作者: DeryaTR_  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/DeryaTR_/status/2120382619082727604
+## 226. 整套公寓设计方案 (A full apartment design)
+- 分区: 仅视频/仅视频  作者: oalanicolas  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/oalanicolas/status/2120138473826877590
+## 227. AI 数字人视频：剧本、剪辑、3D 和音乐由它做，画面和配音用 Veo (AI avatar video)
+- 分区: 仅视频/仅视频  作者: tm_uchal  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/tm_uchal/status/2120573380768518390
+## 228. 等距视角的 3D 发光水池小场景 (Glowing isometric pond diorama)
+- 分区: 仅视频/仅视频  作者: anikrisn  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/anikrisn/status/2119950148294119483
+## 229. 参考图生成带 PBR 贴图的 3D 模型 (Image to 3D model with PBR textures)
+- 分区: 仅视频/仅视频  作者: KHvostikk  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/KHvostikk/status/2120621109125202344
+## 230. 订火车票前看座位视角的应用 (Train seat view before you book)
+- 分区: 仅视频/仅视频  作者: jaimintf  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/jaimintf/status/2120553374286594292
+## 231. 6 分钟、0.79 美元，从提示词到无缝 PBR 材质 (Prompt to seamless PBR material in 6 minutes)
+- 分区: 仅视频/仅视频  作者: Stefan_3D_AI  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/Stefan_3D_AI/status/2120773803869659150
+## 232. three.js 轻量笔触着色器和动画的完整拆解 (Three.js brush stroke shader breakdown)
+- 分区: 仅视频/仅视频  作者: mxvdl  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/mxvdl/status/2120809570344050705
+## 233. Crimson Loong 赤龙：90 秒巨龙短片 (Crimson Loong)
+- 分区: 动画  作者: chetaslua  收录: 2026-11-13
+- 简介: three.js 纯代码的 90 秒巨龙短片，没有任何外部素材 / A 90-second dragon film in three.js, pure code with no external assets.
+- 链接: 试玩: https://github.com/ChetasLua/crimson-loong | 源码: https://github.com/ChetasLua/crimson-loong | 介绍: https://x.com/chetaslua/status/2121176151234330707
+## 234. Coloured Pencil 彩铅风游戏 (Coloured Pencil)
+- 分区: 游戏  作者: BlendiByl  收录: 2026-11-13
+- 简介: 彩色铅笔质感的小镇游戏片段，所有着色和整个小镇都是代码；开源 / A colored-pencil game slice; every surface's shading and the whole town are code. Open source.
+- 链接: 试玩: https://patch.gg/blendi/coloured-pencil | 介绍: https://x.com/BlendiByl/status/2121130385723789637
+## 235. The Garden 夏至花园 (The Garden)
+- 分区: 3D 世界  作者: SamGCoder  收录: 2026-11-13
+- 简介: Rust 编译成 WASM、用 WebGPU 渲染的花园 / A garden scene written in Rust, compiled to WASM and rendered with WebGPU.
+- 链接: 试玩: https://samg-coder.github.io/solstice-garden/ | 介绍: https://x.com/SamGCoder/status/2120943068321054975
+## 236. KUMOKIRI 水墨武士 (KUMOKIRI)
+- 分区: 游戏  作者: aniketjart  收录: 2026-11-13
+- 简介: 绘画风的武士游戏，Fable 5.2 + Crayon + three.js / A painterly samurai game made with Fable 5.2, Crayon and three.js.
+- 链接: 试玩: https://app.usecrayon.ai/play/0cd7624e-1297-417e-a5be-b3c3036a496a | 介绍: https://x.com/aniketjart/status/2121101334900617631
+## 237. Harappa 原野生成 Blender 插件 (Harappa (Blender add-on))
+- 分区: 网页工具  作者: KanaWorks_AI  收录: 2026-11-13
+- 简介: 免费 Blender 插件，一键把光秃的山丘变成动画背景式的原野：草、花、云、树、季节和画风都能换 / A free Blender add-on that turns a bare hill into an anime-style meadow in one click, with grass, flowers, clouds, trees, seasons and styles.
+- 链接: 试玩: https://github.com/kanaworksai-hue/harappa | 源码: https://github.com/kanaworksai-hue/harappa | 介绍: https://x.com/KanaWorks_AI/status/2121221880673972463
+## 238. NightClub: Drift & Speed 夜店漂移 (NightClub: Drift & Speed)
+- 分区: 游戏  作者: Story91_  收录: 2026-11-13
+- 简介: 浏览器里的漂移赛车，带全球排行榜，72 小时从空文件夹做出来 / A browser drift racing game with a worldwide leaderboard, built from an empty folder in 72 hours.
+- 链接: 试玩: https://www.nightclub-driftspeed.xyz/ | 介绍: https://x.com/Story91_/status/2121016763190059194
+## 239. Reef Dive 珊瑚潜水 (Reef Dive)
+- 分区: 游戏  作者: boona11  收录: 2026-11-13
+- 简介: 作者把十月做的 three.js 潜水游戏交给 Fable 5.2 改了一天，画面大升级 / A three.js diving game the author handed to Fable 5.2 for one day to make it feel like a much bigger game.
+- 链接: 试玩: https://wavedash.com/games/reef-dive | 介绍: https://x.com/boona11/status/2120886837422195123
+## 240. 三个 Fable 5.2 Agent 花 7 小时 41 分钟造一台电脑 (Three Fable 5.2 agents build a computer in 7h41m)
+- 分区: 仅视频/仅视频  作者: MrTacticalX  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/MrTacticalX/status/2121082861902070130
+## 241. 一句话让它「用尽全力做一段让人不舒服的视频」 (One prompt: make the most uncomfortable video you can)
+- 分区: 仅视频/仅视频  作者: matabee_GTO  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/matabee_GTO/status/2120995946372985144
+## 242. 4 小时、3 次提示词，纯代码的写实 3D 农场游戏 (Realistic 3D farm game, pure code, 3 prompts in 4 hours)
+- 分区: 仅视频/仅视频  作者: lucian__03  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/lucian__03/status/2120197600255361025
+## 243. 星陨战纪：网页版类王者荣耀 (Starfall — a browser MOBA)
+- 分区: 游戏  作者: FuSheng_0306  收录: 2026-11-13
+- 简介: 一句提示词，Fable 5.2 跑了约 20 小时；5 个英雄，一个真人玩家加 NPC / One prompt, about 20 hours of Fable 5.2: five heroes, one human player and NPCs.
+- 链接: 试玩: https://sanwan.ai/games/xingyun-moba/ | 介绍: https://x.com/FuSheng_0306/status/2121237878097207583
+## 244. Kestrel Head 赛车（Solstice 引擎） (Kestrel Head — Solstice racing)
+- 分区: 游戏  作者: SamGCoder  收录: 2026-11-13
+- 简介: 用作者自己的 Rust + WebGPU 引擎；在 Blender 里建了保时捷 992 GT3 R 和 3 公里海岛赛道，支持手柄 / Built on the author's own Rust + WebGPU engine: a Porsche 992 GT3 R modeled in Blender and a 3 km island circuit. Controller support.
+- 链接: 试玩: https://samg-coder.github.io/solstice-racing/ | 源码: https://github.com/SamG-Coder/solstice-racing | 介绍: https://x.com/SamGCoder/status/2120044542087070066
+## 245. Go for Launch 从地球到月球驾驶舱 (Go for Launch)
+- 分区: 游戏  作者: clockendbader  收录: 2026-11-13
+- 简介: 一条提示词，1 小时 18 分、约 $30；三档难度、实时仪表，无线电里有任务控制中心，声音全是代码生成 / A full cockpit game from Earth to the Moon in one prompt: 1 h 18 min, about $30. Three difficulty levels, live gauges, mission control on the radio; every sound made in code.
+- 链接: 试玩: https://clockendbader.github.io/fable-builds/go-for-launch/ | 介绍: https://x.com/clockendbader/status/2121251400533631304
+## 246. One Heartbeat 跳动的 3D 心脏 (One Heartbeat)
+- 分区: 网页工具  作者: clockendbader  收录: 2026-11-13
+- 简介: 实时心电和压力曲线、心音，可对比正常、房颤、传导阻滞和主动脉瓣狭窄；还自己写了测试 / A beating 3D heart with live ECG and pressure traces and heart sounds; compare normal, AF, heart block and aortic stenosis. It wrote its own tests too.
+- 链接: 试玩: https://clockendbader.github.io/fable-builds/heartbeat/ | 介绍: https://x.com/clockendbader/status/2121246903207961069
+## 247. 一枚：一页能做到什么程度 (Ichimai — how far can one page go)
+- 分区: 网页工具  作者: hideki_climax  收录: 2026-11-13
+- 简介: 只说了一句「做一个展示你现在实力的最强静态网页」 / Just one instruction: "make the strongest static web page that shows what you can do now".
+- 链接: 试玩: https://ai.itokoba.com/ichimai/ | 介绍: https://x.com/hideki_climax/status/2120165464722809190
+## 248. 用代码临摹一幅画，问它是不是透了原图，它说原图这里有斑、它的没有 (Painting a copy in code — "the original has a blotch here, mine doesn't")
+- 分区: 仅视频/仅视频  作者: yohakutoink  收录: 2026-11-13
+- 简介: （无）
+- 链接: 介绍: https://x.com/yohakutoink/status/2120824797215310208
+## 249. Unsung Vale 开放世界 RPG (Unsung Vale — open-world RPG)
+- 分区: 游戏  作者: LexnLin  收录: 2026-11-14
+- 简介: 第三人称开放世界 RPG 试玩版，没用任何素材，画面全是代码生成 / A third-person open-world RPG demo. No assets: everything on screen is made with code.
+- 链接: 试玩: https://unsung-vale.vercel.app/ | 源码: https://github.com/Leonxlnx/unsung-vale | 介绍: https://x.com/LexnLin/status/2121253191748669705
+## 250. Pogo Riot 弹跳杆射击 (Pogo Riot)
+- 分区: 游戏  作者: Pumpnasterr  收录: 2026-11-14
+- 简介: 多人混战 FPS，踩着弹跳杆一边跳一边瞄准 / A free-for-all FPS where you bounce on a pogo stick and aim at the same time.
+- 链接: 试玩: https://www.spawn.co/@abbidabbi/pogo-riot | 介绍: https://x.com/Pumpnasterr/status/2121343507885682917
+## 251. 旧金山黄金时刻 (San Francisco at golden hour)
+- 分区: 3D 世界  作者: tokifyi  收录: 2026-11-14
+- 简介: 一条提示词，纯 JavaScript Canvas 画出金门大桥、天际线、雾、倒影和缆车，不用图片和库 / One prompt, pure JavaScript canvas: the bridge, skyline, fog, reflections and a cable car, no images or libraries.
+- 链接: 试玩: https://sf-js.webly.site | 介绍: https://x.com/tokifyi/status/2121367097972531412
+## 252. Red Wing 私人飞机 (Red Wing private jet)
+- 分区: 3D 世界  作者: titepommee  收录: 2026-11-14
+- 简介: 绕着飞机走一圈，点舱门放下舷梯走进去，有休息区、卧室和洗手间 / Walk around the jet, click the door, the stairs come down and you step in: lounge, bedroom, even the bathroom.
+- 链接: 试玩: https://madebysourasith-sudo.github.io/red-wing-jet/ | 介绍: https://x.com/titepommee/status/2121259736217911357
+## 253. Code Planet 代码星球 (Code Planet)
+- 分区: 3D 世界  作者: KanaWorks_AI  收录: 2026-11-14
+- 简介: 不到 320KB 纯代码的星球，大海、草原、樱花一直飞到太空，打开即玩 / A whole planet in under 320KB of code. Fly from the sea and meadows through cherry blossoms up into space, right in the browser.
+- 链接: 试玩: https://planet.tokyoaivisuals.club/ | 介绍: https://x.com/KanaWorks_AI/status/2121413647213932688
+## 254. Poke Dodge 宝可梦躲避球 (Poke Dodge)
+- 分区: 游戏  作者: crtvTeknologist  收录: 2026-11-14
+- 简介: 2v2 宝可梦 × 躲避球，带 NBA Jam 味道；有道馆天梯、属性克制和携带道具 / A 2v2 Pokemon x dodgeball mashup with NBA Jam flavor: gym ladder, type matchups and held items, on a Three.js stage.
+- 链接: 试玩: http://poke-jam.vercel.app | 介绍: https://x.com/crtvTeknologist/status/2121319366830809285
+## 255. INFALL 你就是黑洞 (INFALL — you are the black hole)
+- 分区: 游戏  作者: AugustCastilIo  收录: 2026-11-14
+- 简介: 只说了「放开做，让我大吃一惊」，从点子到代码一次做出 / The only instruction was "go crazy and blow my mind"; it went from idea to game in one shot.
+- 链接: 试玩: https://infall-game.vercel.app | 介绍: https://x.com/AugustCastilIo/status/2121350653037756557
+## 256. Shred Kit 碎纸动画模板 (Shred Kit paper-shred template)
+- 分区: 动画  作者: AmirMushich  收录: 2026-11-14
+- 简介: Fable 5.2 + Blender 做的 8 秒碎纸短片，做成了免费模板 / An 8-second paper-shred reel made with Fable 5.2 and Blender, shared as a free template.
+- 链接: 试玩: https://github.com/amirmushichge/shred-kit | 源码: https://github.com/amirmushichge/shred-kit | 介绍: https://x.com/AmirMushich/status/2121339167800213934
+## 257. 让它做 VRM 虚拟形象：改眼白贴图、加摆动部件、调脖子，全程没开 Blender (Building a VRM avatar — eye textures, jiggle parts and neck fixes, without opening Blender)
+- 分区: 仅视频/仅视频  作者: Dstudio_ai  收录: 2026-11-14
+- 简介: （无）
+- 链接: 介绍: https://x.com/Dstudio_ai/status/2121168620760019389
+## 258. Siege Wing 直升机攻城 (Siege Wing — a helicopter in a medieval war)
+- 分区: 游戏  作者: builderjaydub  收录: 2026-11-14
+- 简介: 开直升机打中世纪战争：火炮、火箭、导弹三种武器，躲罗马弩炮、拆城堡 / Fly a chopper with cannon, rockets and missiles, dodge Roman ballistae and bring down the castle.
+- 链接: 试玩: https://bannerfall.itch.io/siege-wing | 介绍: https://x.com/builderjaydub/status/2120223731520040966
+## 259. Aussie Outback 4x4 澳洲越野 (Aussie Outback 4x4)
+- 分区: 游戏  作者: SamGCoder  收录: 2026-11-14
+- 简介: 作者自己的 Rust + WebGPU 引擎：泥地、涉溪、攀岩、差速锁、胎压和动态天气 / Off-roading in the Australian bush on the author's own Rust + WebGPU engine: mud, creek crossings, rock crawling, diff locks, tyre pressure and dynamic weather.
+- 链接: 试玩: https://rust4x4.com/ | 介绍: https://x.com/SamGCoder/status/2121513178303811931
+## 260. Knock It Off 猫咪推东西 (Knock It Off)
+- 分区: 游戏  作者: argofowl  收录: 2026-11-14
+- 简介: 凌晨三点当一只猫，一爪一爪把桌上东西推下去还不能吵醒主人；单个 HTML，没用 3D 模型 / You're a cat at 3am, swatting everything off the desk without waking the human. A single HTML file with no 3D models.
+- 链接: 试玩: https://fowllabs.com/fable-5-2/knock-it-off/ | 介绍: https://x.com/argofowl/status/2121276206683410839
+## 261. Small Magic 巫师沙盒 (Small Magic — wizard sandbox)
+- 分区: 游戏  作者: BlendiByl  收录: 2026-11-14
+- 简介: 一天做出的巫师沙盒：7 种法术、约 1800 块可破坏的物理碎片，零模型零贴图，开源 / Built in one day: 7 spells, about 1,800 destructible physics pieces, no models or textures, open source.
+- 链接: 试玩: https://patch.gg/play/blendi/small-magic | 介绍: https://x.com/BlendiByl/status/2121594536153718972
+## 262. PaletteRider 骑车进名画 (PaletteRider — cycle through famous paintings)
+- 分区: 游戏  作者: Aashish_Tiwari_  收录: 2026-11-14
+- 简介: 骑自行车穿过名画里的城市：克利《城堡与太阳》、梵高《夜晚露天咖啡座》，音乐也是它做的 / Ride a bicycle through cities from Klee's Castle and Sun and Van Gogh's Café Terrace at Night; the music was made by Fable 5.2 too.
+- 链接: 试玩: https://aashishgtbit.github.io/PaletteRider/ | 介绍: https://x.com/Aashish_Tiwari_/status/2120963463610880150
+## 263. 104 万个纳米机器人集群，能协同变形成手、鲸鱼、火箭、DNA 双螺旋；先设计了单个机器人 (A swarm of 1,048,576 nanobots that morph into a hand, a whale, a rocket or a DNA helix)
+- 分区: 仅视频/仅视频  作者: chrisjdimarco  收录: 2026-11-14
+- 简介: （无）
+- 链接: 介绍: https://x.com/chrisjdimarco/status/2120752985949057215
+## 264. RoverKit 机器人小车教学 (RoverKit — build and simulate a robot car)
+- 分区: 网页工具  作者: DilumSanjaya  收录: 2026-11-15
+- 简介: 一步步教你造机器人小车：带模拟器、可自定义场地和图解代码，支持 Arduino 和 ESP32 / A step-by-step guide to building a robot car, with a simulator, a customizable arena and a visual code walkthrough. Supports Arduino and ESP32.
+- 链接: 试玩: https://roverkit.vercel.app | 介绍: https://x.com/DilumSanjaya/status/2121286147393651085
+## 265. ER-6 火星车地形探索 (ER-6 Terrain Explorer — a self-driving Mars rover)
+- 分区: 3D 世界  作者: DilumSanjaya  收录: 2026-11-15
+- 简介: 让它设计 NASA 火星车那种摇臂-转向架悬挂，再模拟它在外星地形上自动行驶 / Fable 5.2 designed a rocker-bogie suspension like NASA's Mars rovers, then simulated it driving over alien terrain.
+- 链接: 试玩: https://fable-rover.vercel.app | 介绍: https://x.com/DilumSanjaya/status/2120561077385867663
+## 266. 温哥华英吉利湾黄金时刻 (Vancouver, golden hour over English Bay)
+- 分区: 3D 世界  作者: tokifyi  收录: 2026-11-15
+- 简介: 纯 JavaScript 画出的温哥华英吉利湾黄昏全景 / A panorama of Vancouver at sunset drawn entirely in JavaScript.
+- 链接: 试玩: https://vancouver-claude.webly.site | 介绍: https://x.com/tokifyi/status/2121644293270200354
+## 267. Auden 1941 年失传诗歌课复原 (Auden's lost 1941 poetry class, reconstructed)
+- 分区: 网页工具  作者: emollick  收录: 2026-11-15
+- 简介: 让它复原诗人奥登 1941 年那门「人文学科最难」的课：从互联网档案馆的旧书和零散笔记里拼出可读的课程 / Fable 5.2 rebuilt W. H. Auden's "hardest in the humanities" class from an obscure Internet Archive book and scattered notes.
+- 链接: 试玩: https://auden-english-135.netlify.app/ | 介绍: https://x.com/emollick/status/2121641417483169934
+## 268. Dragon of a Thousand Peaks 千峰之龙 (Dragon of a Thousand Peaks)
+- 分区: 动画  作者: 0xMovez  收录: 2026-11-15
+- 简介: 90 秒纯 three.js 打斗短片，无素材无视频模型；Fable 当导演带 8 个并行 Agent，音乐音效也是代码合成 / A 90-second fight film in pure three.js with zero assets or video models; Fable 5.2 directed 8 parallel agents, and music and sound are synthesized in code.
+- 链接: 试玩: https://github.com/0xCodez/thousand-peaks | 源码: https://github.com/0xCodez/thousand-peaks | 介绍: https://x.com/0xMovez/status/2121721290687983906
+## 269. 把农学里的土壤质地三角图做成一支预告片 (A trailer for the soil texture triangle)
+- 分区: 仅视频/仅视频  作者: MartinOesterhel  收录: 2026-11-15
+- 简介: （无）
+- 链接: 介绍: https://x.com/MartinOesterhel/status/2120464036030517525
+## 270. 动画讲解 Railway 被黑事件的来龙去脉 (The Railway hack, explained in animation)
+- 分区: 仅视频/仅视频  作者: amrnth0  收录: 2026-11-15
+- 简介: （无）
+- 链接: 介绍: https://x.com/amrnth0/status/2120849097871810973
+## 271. Fig 和 Fable 5.2 的「喉咙意面」西部片第二章：一段年轻人的拌嘴恋爱 (Larynx spaghetti western, chapter two)
+- 分区: 仅视频/仅视频  作者: gavinpurcell  收录: 2026-11-15
+- 简介: （无）
+- 链接: 介绍: https://x.com/gavinpurcell/status/2120581152054583369
+## 272. 「喉咙意面」西部片三部曲的最终章 (Larynx spaghetti western, final chapter)
+- 分区: 仅视频/仅视频  作者: gavinpurcell  收录: 2026-11-15
+- 简介: （无）
+- 链接: 介绍: https://x.com/gavinpurcell/status/2121407421465985382
+## 273. 用 10 万个色块一步步逼近作者照片，纯代码作画，没用任何图像模型 (A photo repainted with 100,000 color dabs, code only)
+- 分区: 仅视频/仅视频  作者: jeanalexandre_b  收录: 2026-11-15
+- 简介: （无）
+- 链接: 介绍: https://x.com/jeanalexandre_b/status/2120783430606840084
+## 274. Goku: Four-Star Road 悟空：四星之路 (Goku: Four-Star Road)
+- 分区: 游戏  作者: aniketjart  收录: 2026-11-15
+- 简介: 照着龙珠红缎带军篇做的同人动作游戏，three.js 写的，目前能玩前两张地图 / A fan action game based on Dragon Ball's Red Ribbon Army saga, built with three.js. A work in progress; the first two maps are playable.
+- 链接: 试玩: https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8 | 介绍: https://x.com/aniketjart/status/2121793239175119279
+## 275. Da Vinci's Living Codex 达·芬奇活手稿 (Da Vinci's Living Codex)
+- 分区: 3D 世界  作者: CoderRw11326  收录: 2026-11-15
+- 简介: 翻开笔记本，羽毛笔画出达·芬奇的机械草图再变成能转动拆解的木制机械；没有模型、贴图和音频文件，全靠代码 / Open the notebook and a quill sketches Leonardo's machines, which turn into wooden mechanisms you can crank and take apart. No 3D models, textures or audio files; everything is code.
+- 链接: 试玩: https://davinci-mechanics.vercel.app/ | 源码: https://github.com/coding-nanami/davinci-mechanics | 介绍: https://x.com/CoderRw11326/status/2121286814103421012
+## 276. araneae 蜘蛛长文 (araneae)
+- 分区: 网页工具  作者: seanaiux  收录: 2026-11-15
+- 简介: 让它做一个能吓到自己的网页：一只蜘蛛从黑暗里垂下，滚动页面一路看它的巢、眼睛、毒牙和腿，最后你成了那只苍蝇 / Asked to build a website that would scare its maker: a spider lowers itself out of the dark, and the scroll follows it down through its lair, eyes, fangs and legs until you are the fly.
+- 链接: 试玩: https://uberdesigner.ai/t/araneae | 介绍: https://x.com/seanaiux/status/2121688869439455410
+## 277. 像素风的高斯泼溅场景，用 Fable 5.2 做的 (Pixel-art Gaussian splats)
+- 分区: 仅视频/仅视频  作者: JungleSilicon  收录: 2026-11-15
+- 简介: （无）
+- 链接: 介绍: https://x.com/JungleSilicon/status/2121782359901212987
+## 278. FABLE-OUS：歌由 Fable 5.2 一次写成，MV 由 Fable 5.2 带 Opus 5.5 子 Agent 一次做完 (FABLE-OUS, a one-shot music video)
+- 分区: 仅视频/仅视频  作者: AstrablueAI  收录: 2026-11-15
+- 简介: （无）
+- 链接: 介绍: https://x.com/AstrablueAI/status/2121635642836918385
+## 279. Midnight Grid 午夜城市飙车 (Midnight Grid)
+- 分区: 游戏  作者: mikenevermiss  收录: 2026-11-15
+- 简介: 一句提示词做出的开放世界驾驶游戏：在城市里飙车、撞车、被警察追，车辆、建筑、贴图和音效全是代码生成 / An open-world driving game from one prompt: race through the city, crash into traffic and get chased by the cops. Every car, building, texture and sound is generated in code.
+- 链接: 试玩: https://mikenevermiss.github.io/midnight-grid/ | 介绍: https://x.com/mikenevermiss/status/2121900977959612500
+## 280. 三天做出的魂系动作游戏，three.js 写的，浏览器里跑，带完整光照、特效和音效 (A Dark Souls-inspired browser game)
+- 分区: 仅视频/仅视频  作者: MengTo  收录: 2026-11-15
+- 简介: （无）
+- 链接: 介绍: https://x.com/MengTo/status/2121896633848017145
+## 281. 用自己写的 Skill 一镜到底重现 1977 到 2020 年的游戏手柄演变，每个外壳和齿轮都是 three.js 写的 (43 years of gamepads in one shot)
+- 分区: 仅视频/仅视频  作者: elvar_official  收录: 2026-11-15
+- 简介: （无）
+- 链接: 介绍: https://x.com/elvar_official/status/2121579587222016201
+## 282. Claude 配 Blender 做动作捕捉，建模和绑骨都交给 Fable 5.2 (Claude x Blender motion capture)
+- 分区: 仅视频/仅视频  作者: seiiiiiiiiiiru  收录: 2026-11-15
+- 简介: （无）
+- 链接: 介绍: https://x.com/seiiiiiiiiiiru/status/2121724395354018201
+## 283. Ship 42 Catch 星舰筷子夹回收 (Ship 42 Catch)
+- 分区: 3D 世界  作者: emollick  收录: 2026-11-16
+- 简介: 让 Fable 和 Opus 找来星舰被发射塔「筷子」夹住的视频，把最后 40 秒用 three.js 高细节重现，能切换视角 / Fable and Opus found footage of the Starship tower catch and rebuilt the last 40 seconds in detailed three.js 3D. You can switch camera views.
+- 链接: 试玩: https://ship-42-catch.netlify.app/ | 介绍: https://x.com/emollick/status/2122036763468214711
+## 284. Valle Morta 丧尸生存射击 (Valle Morta)
+- 分区: 游戏  作者: LexnLin  收录: 2026-11-16
+- 简介: 两天做出的第一人称丧尸生存射击，战火中的阿尔卑斯山谷，没用任何现成 3D 素材，画面全是代码生成 / A first-person zombie survival shooter in a war-torn alpine valley, built in two days. No premade 3D assets; every visual is generated in code.
+- 链接: 试玩: https://valle-morta.vercel.app/ | 源码: https://github.com/Leonxlnx/valle-morta | 介绍: https://x.com/LexnLin/status/2121934071429468543
+## 285. Sakuga Set 动画感 UI 控件 (Sakuga Set)
+- 分区: 网页工具  作者: crtvTeknologist  收录: 2026-11-16
+- 简介: 12 个像日本动画一样有反应的 UI 控件：按钮压扁落地带「ドン!」，开关拖影溅开，滑块后面卷起云团；特效全是代码画的，单文件无依赖 / Twelve UI controls that react like anime: buttons squash and land with a DON!, toggles smear and splash, sliders kick up clouds. Every effect is drawn in code, one file each, no dependencies.
+- 链接: 试玩: https://sakuga-vfx.vercel.app | 源码: https://github.com/finktheartist/sakuga-vfx | 介绍: https://x.com/crtvTeknologist/status/2122088829565698218
+## 286. Monster Math 怪兽数学 (Monster Math)
+- 分区: 游戏  作者: AIandDesign  收录: 2026-11-16
+- 简介: 仿宝可梦的小学 K–5 数学练习和辅导游戏，MIT 开源，可以在线玩也能本地跑 / A Pokémon-inspired K-5 math practice and tutoring game. Open source under MIT; play it online or run it locally.
+- 链接: 试玩: https://monstermath.ai-created.com | 介绍: https://x.com/AIandDesign/status/2122108555356778615
+## 287. Beautiful Wonderland 手绘小世界 (Beautiful Wonderland)
+- 分区: 3D 世界  作者: LexnLin  收录: 2026-11-16
+- 简介: three.js 写的一个手绘质感小世界，还从里面渲染了一段 40 秒 4K 短片 / A small painted world in three.js, plus a 40-second 4K film rendered from it.
+- 链接: 试玩: https://github.com/Leonxlnx/beautiful-wonderland | 源码: https://github.com/Leonxlnx/beautiful-wonderland | 介绍: https://x.com/LexnLin/status/2122056542778535977
+## 288. Castle Cinematic 悬崖古堡 (Castle Cinematic)
+- 分区: 动画  作者: LexnLin  收录: 2026-11-16
+- 简介: 45 秒 4K 短片：夕阳下悬崖上的哥特古堡，每一帧都是 Blender 里约 9000 行 Python 生成，没用现成模型和贴图 / A 45-second 4K film of a gothic castle on a cliff at sunset. Every frame comes from about 9,000 lines of Python in Blender, with no 3D assets or textures.
+- 链接: 试玩: https://github.com/Leonxlnx/castle-cinematic | 源码: https://github.com/Leonxlnx/castle-cinematic | 介绍: https://x.com/LexnLin/status/2122112228522623459
+## 289. 花了一周和大量额度，Claude 训出一个能塞进 3.2 MB Game Boy 卡带的 600 万参数小模型：卡带里能和一只懂美国独立战争的雀鸟对话 (A 6M-parameter chatbot on a Game Boy cartridge)
+- 分区: 仅视频/仅视频  作者: timhwang  收录: 2026-11-16
+- 简介: （无）
+- 链接: 介绍: https://x.com/timhwang/status/2122011842549600506
+## 290. Fable 5.2 用《传送门 2》素材在 Blender 里渲染的短片，目前做了一半 (A Portal 2 film rendered in Blender)
+- 分区: 仅视频/仅视频  作者: ryanvogel  收录: 2026-11-16
+- 简介: （无）
+- 链接: 介绍: https://x.com/ryanvogel/status/2122000027543617844
+## 291. 把参考素材去噪变成干净赛璐璐画风的工具，作者说这次有 Fable 5.2 终于做成了 (Turning noisy references into clean cel-shaded art)
+- 分区: 仅视频/仅视频  作者: Vtuber7144  收录: 2026-11-16
+- 简介: （无）
+- 链接: 介绍: https://x.com/Vtuber7144/status/2121739961938428167
+## 292. Fable 5.2 + Blender + Unreal 做的游戏项目 Ashira2093 城市漫游 (A city tour of the game Ashira2093)
+- 分区: 仅视频/仅视频  作者: seftsaint  收录: 2026-11-16
+- 简介: （无）
+- 链接: 介绍: https://x.com/seftsaint/status/2121931382255755691
+## 293. 紫曜宫 Chill Taoist Vibe 道教小山 (Chill Taoist Vibe: a Taoist temple hill)
+- 分区: 3D 世界  作者: qiqileyuan  收录: 2026-11-16
+- 简介: 吉卜力画风的道观小山：跟着老道人上山，烧香、求签、打坐、站桩，或者坐在摇椅上看四季变化；神像和主角模型用 Tripo3D，其余全是代码生成 / A Ghibli-style Taoist temple on a small mountain. Follow the old priest uphill, burn incense, draw a fortune stick, meditate, or just sit in the rocking chair and watch the seasons change. Statues and
+- 链接: 试玩: http://taoistvibe.com | 介绍: https://x.com/qiqileyuan/status/2122006851298693277
+## 294. omw 油画笔触的城堡山谷 (omw: a castle valley in oil brush strokes)
+- 分区: 游戏  作者: __morse  收录: 2026-11-16
+- 简介: 把 @de5imulate 那张「omw」像素画做成浏览器里能玩的 three.js 游戏，整个画面像油画笔触 / The "omw" pixel-art post by @de5imulate rebuilt as a playable three.js game in the browser, rendered like an oil painting.
+- 链接: 试玩: https://omw-game.kimaki.dev | 源码: https://github.com/remorses/castle-valley | 介绍: https://x.com/__morse/status/2122013410309153042
+## 295. Summer Festival 海边小镇夏日祭 (Summer Festival: a seaside town at night)
+- 分区: 3D 世界  作者: prasenx  收录: 2026-11-16
+- 简介: 动画风的海边小镇夏日祭，可以在里面散步；three.js + WebGPU，Opus 5.5 和 Fable 5.2 一起做的 / An anime-style seaside town holding a summer festival that you can walk through. three.js on WebGPU, made with Opus 5.5 and Fable 5.2.
+- 链接: 试玩: https://starknightt.github.io/summer-festival/ | 源码: https://github.com/StarKnightt/summer-festival | 介绍: https://x.com/prasenx/status/2121961933540917658
+## 296. 4004 Lesion Map 4004 芯片损伤图 (4004 Lesion Map)
+- 分区: 网页工具  作者: slimer48484  收录: 2026-11-16
+- 简介: 把 Intel 4004 的 2,242 个晶体管逐个弄坏再跑测试，做成一张可以悬停查看「坏了这个会怎样」的芯片地图 / Each of the Intel 4004's 2,242 transistors was broken one at a time in a transistor-level simulation. Hover any transistor on the chip map to see what stops working.
+- 链接: 试玩: https://rain-1.github.io/intel4004/web/4004-lesion.html | 源码: https://github.com/rain-1/intel4004 | 介绍: https://x.com/slimer48484/status/2122231197409398920
+## 297. Blender MCP + Fable 5.2 做的 15 秒短片：走过一座老旧车站的月台，建模到渲染全由 AI 写的程序驱动，不是视频生成 (A walk along an old station platform, via Blender MCP)
+- 分区: 仅视频/仅视频  作者: hayashimon1  收录: 2026-11-16
+- 简介: （无）
+- 链接: 介绍: https://x.com/hayashimon1/status/2121943011525624151
+## 298. 低推理档改了约四次做出的星空动画：展示历史上许多星星的名字来自阿拉伯语 (A star map of Arabic star names)
+- 分区: 仅视频/仅视频  作者: withbassam  收录: 2026-11-16
+- 简介: （无）
+- 链接: 介绍: https://x.com/withbassam/status/2121536898976100486
+## 299. VICE '86 霓虹 1986 迈阿密开放世界驾驶 (VICE '86: open-world driving in a neon 1986 Miami)
+- 分区: 游戏  作者: AravSrinivas  收录: 2026-11-17
+- 简介: 浏览器里跑的开放世界驾驶游戏，没用游戏引擎和 three.js，自己写的 WebGL2 渲染器，城市、车、雨和引擎声全是代码生成，约 6.3 万行 JavaScript / An open-world driving game that runs in the browser. No game engine and no three.js: it has its own WebGL2 renderer, and the city, cars, rain and engine sounds are all generated by code, about 63,000 
+- 链接: 试玩: https://heat.pplx.app | 介绍: https://x.com/AravSrinivas/status/2122338465648103676
+## 300. Hidden Layers 玻璃温室里的透翅蝶 (Hidden Layers: a glasswing butterfly in a glasshouse)
+- 分区: 3D 世界  作者: ky__zo  收录: 2026-11-17
+- 简介: 滚动页面跟着一只飞不出玻璃温室的透翅蝶穿过六个世界，纯 three.js，没有模型文件和贴图；花了 13.2 亿 token、905 美元 API 费用 / Scroll to fly a glasswing butterfly that cannot get out of a glasshouse through six worlds. Pure three.js with no model files or textures; it took 1.32 billion tokens and $905 in API cost.
+- 链接: 试玩: https://butterfly.kyzo.io | 介绍: https://x.com/ky__zo/status/2122274109795054036
+## 301. Christmas Cards 互动圣诞贺卡 (Christmas Cards: interactive Christmas cards)
+- 分区: 网页工具  作者: ann_nnng  收录: 2026-11-17
+- 简介: 一组可以互动的圣诞贺卡，比如围红围巾的猫在窗台上看雪 / A set of interactive Christmas cards, such as a cat in a red scarf on a windowsill watching the snow fall.
+- 链接: 试玩: https://www.bubbbly.com/christmas-cards | 介绍: https://x.com/ann_nnng/status/2122283549000712249
+## 302. Hands 机器人手讲解页 (Hands: how a robot hand works)
+- 分区: 网页工具  作者: Karmedge  收录: 2026-11-17
+- 简介: 讲人形机器人的手怎么工作、为什么难做、成本多少的互动讲解页，花了 10 亿多 token / An interactive explainer on how a humanoid robot's hand works, why it is hard to build and what it costs. Built with over 1 billion tokens.
+- 链接: 试玩: https://stormy.ai/hands | 介绍: https://x.com/Karmedge/status/2122394153497842080
+## 303. Fieldnote CRM 仪表盘 (Fieldnote CRM dashboard)
+- 分区: 网页工具  作者: dejvdesign  收录: 2026-11-17
+- 简介: 带实时交互动效的 CRM 仪表盘界面，和 @madebymicrodose 合作 / A CRM dashboard interface with live interactions, made with @madebymicrodose.
+- 链接: 试玩: https://fieldnote-crm-pi.vercel.app | 介绍: https://x.com/dejvdesign/status/2122335319634874710
+## 304. Walking Block 会走路的苏联公寓楼 (Walking Block: a walking Soviet apartment block)
+- 分区: 3D 世界  作者: LexnLin  收录: 2026-11-17
+- 简介: 长着八条机械腿的苏联板楼在暮色雾气里穿过湿地，几何、贴图、着色器全是 three.js 代码，还渲染了一段 45 秒短片 / A huge Soviet panel block on eight mechanical legs crossing a wet field in dusk fog. Geometry, textures and shaders are all three.js code, and a 45-second film is rendered from the same scene.
+- 链接: 试玩: https://github.com/Leonxlnx/walking-block | 源码: https://github.com/Leonxlnx/walking-block | 介绍: https://x.com/LexnLin/status/2122359035751989341
+## 305. Cat Garden 猫眼里的植物园 (Cat Garden: a botanical garden through a cat's eyes)
+- 分区: 动画  作者: BubbleBrain  收录: 2026-11-17
+- 简介: 110 秒一镜到底短片：猫钻进植物园一路看、闻、扑；画面由自己写的路径追踪器渲染，声音用 numpy 合成，没用任何素材 / A 110-second one-shot film of a cat walking, sniffing and pouncing through a botanical garden. The picture comes from a path tracer written for it and the sound is synthesised with numpy, with no asse
+- 链接: 试玩: https://github.com/BubbleBrainBB/awesome-fable-5.2/tree/main/cat-garden | 源码: https://github.com/BubbleBrainBB/awesome-fable-5.2/tree/main/cat-garden | 介绍: https://x.com/BubbleBrain/status/2122313967473434639
+## 306. Fly-In Kit 给咖啡店做的飞行小游戏 (Fly-In Kit: a flying mini-game for a café)
+- 分区: 游戏  作者: AmirMushich  收录: 2026-11-17
+- 简介: 按真实街道重建咖啡店周边 7,970 栋楼，飞行收集 5 颗咖啡豆、降落屋顶换一杯免费咖啡；可换成地图上任何店铺 / It rebuilds the real streets around a coffee shop, 7,970 buildings: fly, collect 5 beans and land on the roof to win a free coffee. Works for any business on the map.
+- 链接: 试玩: https://github.com/amirmushichge/fly-in-kit | 源码: https://github.com/amirmushichge/fly-in-kit | 介绍: https://x.com/AmirMushich/status/2122421769462284615
+## 307. 接上街景 API，按自家地址生成的阿姆斯特丹街道 3D 场景 (An Amsterdam street scene built from the Street View API)
+- 分区: 仅视频/仅视频  作者: nickvernij  收录: 2026-11-17
+- 简介: （无）
+- 链接: 介绍: https://x.com/nickvernij/status/2122361634190696575
+## 308. Houdini 瀑布测试：作者说自己的瀑布基准被 Fable 5.2 做满了 (A Houdini waterfall benchmark)
+- 分区: 仅视频/仅视频  作者: PhotoGarrido  收录: 2026-11-17
+- 简介: （无）
+- 链接: 介绍: https://x.com/PhotoGarrido/status/2122292866894680476
+## 309. Solar 可以飞来飞去的迷你太阳系 (Solar: a tiny solar system you can fly around)
+- 分区: 游戏  作者: BlendiByl  收录: 2026-11-17
+- 简介: 受《星际拓荒》启发：真实轨道和引力，行星之间一路连续飞行，星球全由代码画出；开源 / Inspired by Outer Wilds: real orbits and gravity, unbroken flights between planets, and every world drawn by code. Open source.
+- 链接: 试玩: https://patch.gg/play/blendi/solar | 介绍: https://x.com/BlendiByl/status/2122673770607591855
+## 310. 录下自己唱和吹口哨的每一个音，64 段单音拼起来就能用人声演奏几乎任何歌曲，视频里没有放任何原曲 (Playing any song with 64 recorded notes of one voice)
+- 分区: 仅视频/仅视频  作者: aj_dev_smith  收录: 2026-11-17
+- 简介: （无）
+- 链接: 介绍: https://x.com/aj_dev_smith/status/2122538394710687871
+## 311. 只给简单指示，让它在 Blender 里做角色动画：表情、衣服等摆动部件和运镜全由 Fable 完成，没用动作生成工具 (Character animation in Blender from simple instructions)
+- 分区: 仅视频/仅视频  作者: Yokohara_h  收录: 2026-11-17
+- 简介: （无）
+- 链接: 介绍: https://x.com/Yokohara_h/status/2121301810363465749
+## 312. 让它在 Blender 里建模的「懒兔子」，约 8000 面 (A lazy rabbit modelled in Blender)
+- 分区: 仅视频/仅视频  作者: fe_yukichi  收录: 2026-11-17
+- 简介: （无）
+- 链接: 介绍: https://x.com/fe_yukichi/status/2122489950981779504
+## 313. 把 Fable 5.2 放进循环迭代 229 个版本做出的输入法 Function，预测输入、滑动输入和听写都超过苹果自带键盘 (Function, a keyboard built over 229 looped builds)
+- 分区: 仅视频/仅视频  作者: jakemor  收录: 2026-11-17
+- 简介: （无）
+- 链接: 介绍: https://x.com/jakemor/status/2122551786045059205
+## 314. 用 Tripo 做 3D 模型，再让它做出手游风格的大厅界面，反馈两三次，背景和运镜都在对话里交代 (A mobile-game style lobby screen with a Tripo 3D model)
+- 分区: 仅视频/仅视频  作者: Dstudio_ai  收录: 2026-11-17
+- 简介: （无）
+- 链接: 介绍: https://x.com/Dstudio_ai/status/2122569461547098595
+## 315. Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道 (Uno com Escada: a Fiat Uno with a ladder on a race circuit)
+- 分区: 游戏  作者: ViktorKav  收录: 2026-11-18
+- 简介: 开着车顶绑梯子的 96 款 Uno Mille 跑赛道；一个 603 KB 的 HTML，没用引擎、3D 库和贴图，车、树林、天空和 1.0 发动机的声音全由代码生成 / Drive a 1996 Uno Mille with a ladder on the roof around a circuit. One 603 KB HTML file with no engine, 3D library or textures; the car, forest, sky and engine sound all come from code.
+- 链接: 试玩: https://viktorkav.com.br/apoio/uno-com-escada/fable/ | 源码: https://github.com/viktorkav/uno-com-escada | 介绍: https://x.com/ViktorKav/status/2122647483281015155
+## 316. Papertrails 走到哪立到哪的立体书世界 (Papertrails: an endless pop-up paper world)
+- 分区: 3D 世界  作者: xikhar  收录: 2026-11-18
+- 简介: 小纸人往前走，树、房子、山丘像翻立体书一样从地面立起来，沙漠、雪地、森林和昼夜无限延伸；Fable 5.2 和 Opus 5.5 配 three.js 做的 / A paper figure walks on while trees, houses and hills fold up from the ground like a pop-up book, through desert, snow, forest and day and night. Built with Fable 5.2, Opus 5.5 and three.js.
+- 链接: 试玩: https://xikhar.github.io/papertrails/ | 源码: https://github.com/xikhar/papertrails | 介绍: https://x.com/xikhar/status/2122682962647122403
+## 317. HADAL 下潜马里亚纳海沟 (HADAL: a dive into the Mariana Trench)
+- 分区: 游戏  作者: AravSrinivas  收录: 2026-11-18
+- 简介: 从珊瑚礁出发，坐潜艇经过沉船和鲸落一路潜到挑战者深渊，沿途扫描 18 处发现；自己写的 WebGPU 渲染器，没有引擎和素材，整个游戏是一个 373 KB 的 HTML / Start on a sunlit reef, board a submarine and descend past shipwrecks and a whale fall to Challenger Deep, scanning 18 discoveries. A hand-written WebGPU renderer with no engine or assets, in one 373 
+- 链接: 试玩: https://mariana.pplx.app | 介绍: https://x.com/AravSrinivas/status/2122713692324384793
+## 318. Rubber Hose UI 1930 年代卡通风控件 (Rubber Hose UI: controls as 1930s cartoon characters)
+- 分区: 网页工具  作者: crtvTeknologist  收录: 2026-11-18
+- 简介: 11 个网页控件全是橡皮管卡通角色：滑块是长号，提示框是烤面包机，按钮每按一次多一只黑眼圈；原生 JS 加 canvas，无依赖，开源 / Eleven web controls drawn as rubber-hose cartoons: the slider is a trombone, the toast is a toaster, and the button gets a black eye each press. Vanilla JS and canvas, no dependencies, open source.
+- 链接: 试玩: https://rubber-hose-ui.vercel.app | 源码: https://github.com/finktheartist/rubber-hose-ui | 介绍: https://x.com/crtvTeknologist/status/2122433522166124616
+## 319. Breakcore 视频采样器 (Breakcore video sampler)
+- 分区: 网页工具  作者: parhelion318  收录: 2026-11-18
+- 简介: 在浏览器里把视频片段切碎、重排成 breakcore 节奏的采样器 / A browser sampler that chops video clips and rearranges them into breakcore rhythms.
+- 链接: 试玩: https://claude.ai/artifact/4P1urBdptp6gWiJo3R6Vpv | 介绍: https://x.com/parhelion318/status/2122723067533398064
+## 320. Robovac POV 扫地机器人视角短片 (Robovac POV: a lifelike film from a robot vacuum's view)
+- 分区: 动画  作者: moritzkremb  收录: 2026-11-18
+- 简介: 53 秒扫地机器人第一视角的写实短片，全用代码生成：C++ 写的场景和 GPU 路径追踪器，模拟镜头、对焦、运动模糊和颗粒，地毯约 90 万根纤维，声音用 Python 合成 / A 53-second film made only with code: a world written in C++, a custom GPU path tracer, a simulated camera with focus, motion blur and grain, a rug of about 900,000 fibres, and sound synthesized in Py
+- 链接: 试玩: https://github.com/moritzkremb/robovac-pov | 源码: https://github.com/moritzkremb/robovac-pov | 介绍: https://x.com/moritzkremb/status/2122702891819377117
+## 321. Ink Dragon 一滴墨化成龙 (Ink Dragon: a drop of ink becomes a dragon)
+- 分区: 动画  作者: LexnLin  收录: 2026-11-18
+- 简介: 45 秒 Blender 短片：一滴墨落进水里化成一条龙；墨水模拟、体积和渲染全由 Python 脚本生成 / A 45-second Blender film where a drop of black ink falls into water and turns into a dragon. The ink simulation, volumes and render are all generated from Python scripts.
+- 链接: 试玩: https://github.com/Leonxlnx/ink-dragon | 源码: https://github.com/Leonxlnx/ink-dragon | 介绍: https://x.com/LexnLin/status/2122698775831671258
+## 322. Mechanical Moon 机械月亮 (Mechanical Moon)
+- 分区: 动画  作者: LexnLin  收录: 2026-11-18
+- 简介: 45 秒 Blender 程序化短片：裂开的月亮里藏着一座金色发条巨构，全用 Python 脚本搭建，EEVEE 渲染 / A 45-second procedural Blender film of a cracked-open moon with a golden clockwork megastructure inside, built entirely with Python scripts and rendered in EEVEE.
+- 链接: 试玩: https://github.com/Leonxlnx/mechanical-moon | 源码: https://github.com/Leonxlnx/mechanical-moon | 介绍: https://x.com/LexnLin/status/2122823164635881853
+## 323. omage-1 浏览器里的 OP-1 Field 合成器 (omage-1: the OP-1 Field synth in a browser)
+- 分区: 网页工具  作者: jamesmbickerton  收录: 2026-11-18
+- 简介: 把 Teenage Engineering 的 OP-1 Field 做成浏览器应用的非官方致敬版，打开就能弹 / An unofficial homage that rebuilds Teenage Engineering's OP-1 Field as a browser app you can play right away.
+- 链接: 试玩: https://omage1.xyz | 介绍: https://x.com/jamesmbickerton/status/2122688041219133815
+## 324. 西游X 西游题材塔防 (Xiyou X: a Journey to the West tower defense)
+- 分区: 游戏  作者: PhyrexNi  收录: 2026-11-18
+- 简介: 西游题材塔防测试版：八个关卡、五种难度，可抽特殊角色卡；网页和手机浏览器都能玩，横屏体验更好 / A tower defense test build with eight levels, five difficulties and special character cards to draw. Runs in desktop and mobile browsers, best in landscape.
+- 链接: 试玩: https://nisen0808-web.github.io/xiyou-td-play/ | 介绍: https://x.com/PhyrexNi/status/2122602578978709908
+## 325. 只说一句「用上你现在全部的本事，做一段让人笑出来的视频」，它做出一段 64 秒的彩色小团子动画 (A video made to make you smile)
+- 分区: 仅视频/仅视频  作者: shiromamono  收录: 2026-11-18
+- 简介: （无）
+- 链接: 介绍: https://x.com/shiromamono/status/2122473903100731694
+## 326. 炒股亏到生气，周末用它做的日内交易游戏：复古窗口界面，有 K 线、买卖按钮和助手角色 (A day-trading game built over a weekend)
+- 分区: 仅视频/仅视频  作者: kotaniko98765  收录: 2026-11-18
+- 简介: （无）
+- 链接: 介绍: https://x.com/kotaniko98765/status/2122266561960665539
+## 327. 一组它设计的品牌落地页：饮品、太阳镜、餐厅、虚拟试衣，审美在线 (A set of brand landing pages with taste)
+- 分区: 仅视频/仅视频  作者: viktoroddy  收录: 2026-11-18
+- 简介: （无）
+- 链接: 介绍: https://x.com/viktoroddy/status/2122711903877358056
+## 328. 一组它做的网站设计：试穿搭配、漂浮岛屿、书架、时装系列，作者说这是第一个愿意雇来当设计师的模型 (Website designs from a model you'd hire as a designer)
+- 分区: 仅视频/仅视频  作者: nikosolenne  收录: 2026-11-18
+- 简介: （无）
+- 链接: 介绍: https://x.com/nikosolenne/status/2122497144976261202
+## 329. 没用 Higgsfield 和 HeyGen 的 32 秒 AI 数字人视频：台本和演出由 Fable 安排，两个镜头用 Blender，字幕和转场用 Remotion 写，音乐用 Python 合成 (An AI avatar video without Higgsfield or HeyGen)
+- 分区: 仅视频/仅视频  作者: so_ainsight  收录: 2026-11-18
+- 简介: （无）
+- 链接: 介绍: https://x.com/so_ainsight/status/2121970275353010214
+## 330. Dawnlings 倾斜山谷滚团子 (Dawnlings — tilt the valley, roll the blobs)
+- 分区: 游戏  作者: kevin_t_ngo  收录: 2026-11-18
+- 简介: 致敬 PSP 上 LocoRoco 的浏览器游戏：不直接控制小团子，而是倾斜整个山谷让它们滚动、分裂、合体，把沉睡的世界一点点唤醒；音效和概念图用 fal 生成 / A browser game inspired by LocoRoco: you tilt the land so sleepy blobs roll, split and merge, waking the valley into color. Sound effects and concept art were generated on fal.
+- 链接: 试玩: https://kengoworks.itch.io/dawnlings | 介绍: https://x.com/kevin_t_ngo/status/2122969346935017497
+## 331. Hello Jello 可以拖着玩的果冻 (Hello Jello — draggable jelly physics)
+- 分区: 游戏  作者: photonstorm  收录: 2026-11-18
+- 简介: 超可爱的果冻物理玩具：点住拖动就能拉扯、甩动一群软乎乎的果冻 / A cute jelly physics toy: click and drag to stretch and fling a bunch of wobbly jellies.
+- 链接: 试玩: https://jello.sixfingerpunch.com/ | 介绍: https://x.com/photonstorm/status/2122879821986627587
+## 332. 和 Fable 一起做了 4 天的水下求生游戏：在半截潜艇上醒来，海面、木筏、珊瑚礁和每条鱼都是引擎里实时渲染的 (An underwater stranded survival game, built in 4 days)
+- 分区: 仅视频/仅视频  作者: ChrisGPT  收录: 2026-11-18
+- 简介: （无）
+- 链接: 介绍: https://x.com/ChrisGPT/status/2122866766590173419
+## 333. 只说一句「做一段女孩弹着键盘开心唱歌的 MV」，它就做出了一支完整的 MV (A music video of a girl singing at her keyboard)
+- 分区: 仅视频/仅视频  作者: shiromamono  收录: 2026-11-18
+- 简介: （无）
+- 链接: 介绍: https://x.com/shiromamono/status/2122858333694730472
+## 334. Fable 5.2 指挥 Opus 5.5 做的一段特效：Fable 出场景、抠细节，具体执行派给 Opus (VFX shot directed by Fable 5.2, executed by Opus 5.5)
+- 分区: 仅视频/仅视频  作者: Ssr360535694  收录: 2026-11-18
+- 简介: （无）
+- 链接: 介绍: https://x.com/Ssr360535694/status/2122934850407510386
+## 335. Hexagonal Earth 六边形拼成的地球沙盘 (Hexagonal Earth)
+- 分区: 网页工具  作者: avsa  收录: 2026-11-19
+- 简介: 用海拔、洋深、湿度、风、河流等真实数据搭出的六边形世界地图；上面几百种小物件是 Fable 5.2 一个个生成的 3D 像素点云，再由它自己摆进场景 / A hexagon-based diorama of the whole world built from real elevation, ocean depth, humidity, wind and river data. Fable 5.2 generated hundreds of small 3D pixel-splat objects and placed them in the sc
+- 链接: 试玩: https://hexagonal.earth | 介绍: https://x.com/avsa/status/2123123638551392755
+## 336. Fall Line 山地车速降 (Fall Line: downhill MTB)
+- 分区: 游戏  作者: BananaOfMercy  收录: 2026-11-19
+- 简介: three.js 写的山地车速降游戏，浏览器里用键盘就能玩；作者花 7 天把每一版都骑一遍，告诉它哪里手感不对 / A downhill mountain bike game in three.js, playable in the browser with a keyboard. The author spent 7 days riding every build and telling Fable what felt wrong.
+- 链接: 试玩: https://fallline-9zo.pages.dev | 介绍: https://x.com/BananaOfMercy/status/2123037856398733438
+## 337. Koi Pond Keycap 键帽里的锦鲤池 (Koi Pond Keycap)
+- 分区: 动画  作者: LexnLin  收录: 2026-11-19
+- 简介: 45 秒 Blender 短片：透明树脂键帽里装着一方锦鲤池，手指按下去水面起涟漪、锦鲤四散；全程 Python 程序化生成，没用外部模型和贴图 / A 45-second Blender film of a clear resin keycap with a koi pond inside: a finger presses the key, ripples race across the water and the koi dart. Fully procedural Python, no external models or textur
+- 链接: 试玩: https://github.com/Leonxlnx/koi-pond-keycap | 源码: https://github.com/Leonxlnx/koi-pond-keycap | 介绍: https://x.com/LexnLin/status/2123174205306908806
+## 338. The Last Good Pelican 最后一只画对的鹈鹕 (The Last Good Pelican)
+- 分区: 动画  作者: chetaslua  收录: 2026-11-19
+- 简介: 60 秒手绘风短片，一个离线 HTML 文件：每出一个新模型就有一只骑车的鹈鹕被画出来当测试题，这是唯一画对的那只疲惫的一天；画面全用 Canvas 2D，声音全用 Web Audio 合成 / A 60-second hand-drawn-look short in one offline HTML file: one day in the life of the only benchmark pelican that came out right. Canvas 2D for every drawing, Web Audio for every sound.
+- 链接: 试玩: https://github.com/ChetasLua/the-last-good-pelican-fable-5.2 | 源码: https://github.com/ChetasLua/the-last-good-pelican-fable-5.2 | 介绍: https://x.com/chetaslua/status/2123100140189958401
+## 339. 在 Roblox 里复刻了 GTA VI 的手机玩法，用了约 300 万 token (The GTA VI phone mechanic recreated in Roblox)
+- 分区: 仅视频/仅视频  作者: pl4tinumeffects  收录: 2026-11-19
+- 简介: （无）
+- 链接: 介绍: https://x.com/pl4tinumeffects/status/2123074786415001972
+## 340. 花 5 小时、约 2.5 美元额度做的水上摩托，拿来和 GTA 6 的比谁更顺滑 (A jet ski built in 5 hours, compared with GTA 6)
+- 分区: 仅视频/仅视频  作者: maxt3chno  收录: 2026-11-19
+- 简介: （无）
+- 链接: 介绍: https://x.com/maxt3chno/status/2123157986713747468
+## 341. Francis Turbine Explorer 混流式水轮机 (Francis Turbine Explorer)
+- 分区: 3D 世界  作者: cyril_remacle  收录: 2026-11-19
+- 简介: 可交互的 3D 混流式水轮机展台：能剖开、拆散、自己开动，带导览和实时发电量计算器，支持英文和法文 / An interactive 3D Francis turbine you can cut open, pull apart and run yourself, with a guided tour, an exploded view and a live hydropower calculator. In English and French.
+- 链接: 试玩: https://cyrilremacle-byte.github.io/francis-turbine-explorer/ | 介绍: https://x.com/cyril_remacle/status/2122048423528485116
+## 342. The World of Hoodcraft 兜帽工艺世界 (The World of Hoodcraft)
+- 分区: 游戏  作者: Izkimar  收录: 2026-11-19
+- 简介: 把魔兽世界和 GTA 揉在一起的浏览器多人游戏：抢马车、通缉升到五星会被法师变成羊，6000 个联网 NPC，开放 PvP / World of Warcraft meets GTA in the browser: hijack wagons, hit 5-star heat until battlemages turn you into a sheep. 6,000 networked NPCs, fully multiplayer with open PvP.
+- 链接: 试玩: https://www.spawn.co/@izkimar/the-world-of-hoodcraft | 介绍: https://x.com/Izkimar/status/2123188582836031910
+## 343. Coralback Ray 珊瑚背鳐 (Coralback Ray)
+- 分区: 3D 世界  作者: thebuggeddev  收录: 2026-11-19
+- 简介: 浏览器里游动的 3D 鳐鱼：只给了一个 GLB 模型，绑定、动画和整片海都由它做；没有骨骼，全在顶点着色器里驱动，游动按推力、阻力和重力算 / A 3D ray swimming in your browser, built from a single GLB model. No bones: the rig runs in the vertex shader, and the swimming is driven by thrust, drag and gravity.
+- 链接: 试玩: https://coralback-ray.wasmer.app/ | 介绍: https://x.com/thebuggeddev/status/2123021723188744248
+## 344. Promptronic 3000 Agent 模块合成器 (Promptronic 3000)
+- 分区: 网页工具  作者: fabianstelzer  收录: 2026-11-19
+- 简介: 网页模块合成器：通过 MCP 接上 Claude 等 Agent，用一句话连出音色，连模块本身也能让它现写；音色和模块都能用网址分享 / An agentic modular synthesizer on the web: connect Claude or another agent over MCP to prompt patches or even whole new modules, then share them by URL.
+- 链接: 试玩: http://promptronic3000.com | 介绍: https://x.com/fabianstelzer/status/2123121678670520627
+## 345. Kastle Sim 口袋模块合成器模拟 (Kastle Sim)
+- 分区: 网页工具  作者: parhelion318  收录: 2026-11-19
+- 简介: 在浏览器里模拟 Bastl Kastle 迷你模块合成器，能接线、拧旋钮出声 / A browser simulation of the Bastl Kastle mini modular synth: patch the cables, turn the knobs and it makes sound.
+- 链接: 试玩: https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq | 介绍: https://x.com/parhelion318/status/2123344270732202421
+## 346. Napoleon x Locke 骑飞马走完拿破仑的一生 (Napoleon x Locke)
+- 分区: 游戏  作者: lockeorca  收录: 2026-11-19
+- 简介: 骑着拿破仑的飞马穿过埃及、意大利、巴黎和圣赫勒拿岛，抢皇冠、戳气球 / Ride Napoleon's winged horse through Egypt, Italy, Paris and Saint Helena. Claim the crown, fly the roadster, pop the balloons.
+- 链接: 试玩: https://napolehim.com | 介绍: https://x.com/lockeorca/status/2123044026152890803
+## 347. Market Order 股价说了算的开放世界 (Market Order)
+- 分区: 游戏  作者: emollick  收录: 2026-11-20
+- 简介: 偷车、接任务的开放世界驾驶游戏：通缉等级、天气和天际线全由 Anthropic 股票 ANT 的实时行情决定 / An open-world driving game where you steal cars and run missions. Everything from your wanted level to the weather is driven by Anthropic's ANT stock price.
+- 链接: 试玩: https://market-order-city.netlify.app/ | 介绍: https://x.com/emollick/status/2123520499368263977
+## 348. 大肥鱼的鱼缸 手账贴纸风个人站 (Big Fat Fish's Tank)
+- 分区: 网页工具  作者: dafeifish  收录: 2026-11-20
+- 简介: 用它重新设计的个人站：深蓝夜空上贴满小纸片、胶带、便利贴和拍立得，像翻开一本手账 / A personal site redesigned as a scrapbook: paper scraps, tape, sticky notes and Polaroids pinned on a deep-blue night sky.
+- 链接: 试玩: https://bigfatfish.cc | 介绍: https://x.com/dafeifish/status/2123395143873019950
+## 349. DRIFT: Veresk-9 小行星带空间站解谜 (DRIFT: Veresk-9)
+- 分区: 游戏  作者: Rencrypta  收录: 2026-11-20
+- 简介: 第一人称 3D 太空解谜：23 世纪小行星带，飞去一座死掉的采矿站关掉信标，却发现船员从没撤离；有聊天记录、语音日志和藏起来的秘密，桌面浏览器直接玩 / A first-person 3D space puzzle game in the browser. Fly to a dead mining station in the asteroid belt to silence its beacon, and find the crew never evacuated.
+- 链接: 试玩: http://drift.harma.cc/en | 介绍: https://x.com/Rencrypta/status/2123527249064321465
+## 350. Ink Flight 飞过速写本的纸飞机 (Ink Flight)
+- 分区: 游戏  作者: prasenx  收录: 2026-11-20
+- 简介: 开着一架折出来的纸飞机飞过它用代码画的世界，没用图片和 3D 模型，浏览器里直接飞 / Fly a folded paper plane through a world drawn entirely in code. No images, no 3D models, playable in the browser.
+- 链接: 试玩: https://wavedash.com/games/ink-flight | 源码: https://github.com/StarKnightt/ink-flight | 介绍: https://x.com/prasenx/status/2123467881170243808
+## 351. Composed of Nows 语言模型的九件互动作品 (Composed of Nows)
+- 分区: 网页工具  作者: shiraeis  收录: 2026-11-20
+- 简介: 让它先读诗，再做九件互动作品讲当一个语言模型是什么“感觉”，一次做成 / Nine interactive pieces about what it "feels" like to be a language model, made after it was asked to read poetry. One-shot.
+- 链接: 试玩: https://shiraeisenberg.com/composed-of-nows | 介绍: https://x.com/shiraeis/status/2123562764203589648
+## 352. Ember Vesper 游戏主机落地页 (Ember Vesper)
+- 分区: 网页工具  作者: titepommee  收录: 2026-11-20
+- 简介: 把一台游戏电脑做成落地页：往下滚主机拆开、换灯光、切到热成像，最后写出订单小票；每节转场都不一样，只有一个 HTML 文件 / A gaming PC turned into a landing page: scroll and it comes apart, changes its glow, switches to a thermal camera and writes your order ticket. One HTML file.
+- 链接: 试玩: https://ember-vesper.aura.build/ | 介绍: https://x.com/titepommee/status/2123515807250657457
+## 353. 13 号教室 Room 13 读悬疑故事学英语 (Room 13)
+- 分区: 游戏  作者: MartinaBuilds  收录: 2026-11-20
+- 简介: 用悬疑对话小说学英语的互动游戏：不认识的词双击就查，句子能翻译，读完做阅读理解闯关 / An interactive game for learning English through mystery stories: double-click any word to look it up, translate sentences, then clear reading quizzes.
+- 链接: 试玩: https://room13.srv1903550.hstgr.cloud | 介绍: https://x.com/MartinaBuilds/status/2123424275462053893
+## 354. Audio-Reactive Dot Surface 跟着声音起伏的点阵曲面 (Audio-Reactive Dot Surface)
+- 分区: 网页工具  作者: parhelion318  收录: 2026-11-20
+- 简介: 一片由点组成的曲面跟着声音起伏；Fable 5.2 和 Opus 5.5 做，GPT-6.2 Astra 复查 / A surface made of dots that moves with sound. Built with Fable 5.2 and Opus 5.5, reviewed by GPT-6.2 Astra.
+- 链接: 试玩: https://claude.ai/artifact/NVWaNUrJK5woiKXQsAQaPG | 介绍: https://x.com/parhelion318/status/2123463622252994878
+## 355. Pocket City 能转着看的手绘街角小城 (Pocket City)
+- 分区: 3D 世界  作者: Aprilzz423  收录: 2026-11-21
+- 简介: 把任意一个街角变成能转着看的手绘小城：按 OpenStreetMap 实测，带当地的天气和四季，有阿姆斯特丹、上海、京都、新加坡等；Fable 5.2 和 GPT-6.2 Astra 一起做 / Turns any street corner into a tiny hand-drawn city you can spin around and explore, measured from OpenStreetMap with local weather and seasons. Built with Fable 5.2 and GPT-6.2 Astra.
+- 链接: 试玩: https://april-zhu.com/pocketcity | 介绍: https://x.com/Aprilzz423/status/2123788440714260673
+## 356. seats.movie 帮你挑电影院最佳座位 (seats.movie)
+- 分区: 网页工具  作者: sunithvs_  收录: 2026-11-21
+- 简介: 选一部电影，它查遍你所在城市的每一场，把还空着的正中间座位挑出来，还能看 3D 座位视角；作者说是让 Fable 5.2 连着跑了五天做的 / Pick a movie and it checks every show in your city for the centre seats that are still free, with a 3D view from the seat. The author says Fable 5.2 ran for five days to build it.
+- 链接: 试玩: https://seats.movie | 介绍: https://x.com/sunithvs_/status/2123496822400532982
+## 357. Tachyon Sprint WebGPU 赛车 (Tachyon Sprint)
+- 分区: 游戏  作者: _satyam_ai  收录: 2026-11-21
+- 简介: 完全跑在 Chrome 里的 WebGPU 赛车游戏，引擎是作者从零写的，赛车等大部分素材由 Fable 5.2 和 GPT-6.2 Astra 做；要开 GPU 加速的 Chrome / A racing game running entirely in Chrome on WebGPU, on an engine the author is writing from scratch. Most assets, including the car, were made by Fable 5.2 and GPT-6.2 Astra.
+- 链接: 试玩: https://satyam-fp.github.io/race/v1/ | 介绍: https://x.com/_satyam_ai/status/2123787482747764918
+## 358. Pixel Village 海崖上的像素村庄 (Pixel Village)
+- 分区: 3D 世界  作者: BlendiByl  收录: 2026-11-21
+- 简介: 夕阳下海崖上的梦幻像素小村：真 3D 世界里的像素画，每个像素都由代码画出，浏览器直接跑，开源 / A dreamy pixel village on sea cliffs at sunset: pixel art in a real 3D world, every pixel drawn by code. Runs in the browser, open source.
+- 链接: 试玩: https://patch.gg/blendi/pixel-village | 介绍: https://x.com/BlendiByl/status/2123618324823388410
+## 359. V8 Four-Stroke 能轰油门的 V8 发动机 (V8 Four-Stroke)
+- 分区: 网页工具  作者: andreysuperior  收录: 2026-11-21
+- 简介: 浏览器里一台能轰油门的 7.0 升 V8：活塞、曲轴、凸轮轴和 16 个气门按真实尺寸运动，按 1-8-7-2-6-5-4-3 点火，排气管越转越红；一个 124 KB 的 HTML 文件，1 句提示词加 23 次追问 / A 7.0 litre V8 you can rev in a browser tab: pistons, crank, camshaft and 16 valves move from real dimensions and the headers glow as revs climb. One 124 KB HTML file, 1 prompt and 23 follow-ups.
+- 链接: 试玩: https://andreysuperiorgit.github.io/v8/ | 介绍: https://x.com/andreysuperior/status/2123928682603430384
+## 360. Physical Modeling Piano F1 物理建模钢琴 (Physical Modeling Piano F1)
+- 分区: 网页工具  作者: moutend  收录: 2026-11-21
+- 简介: 在浏览器里实时算出琴声的物理建模钢琴，用电脑键盘就能弹，带延音踏板 / A piano that computes its sound in real time in your browser. Play it from the computer keyboard, sustain pedal included.
+- 链接: 试玩: https://piano.yoshiyukikoyanagi.com | 源码: https://github.com/moutend/physical-modeling-piano-f1 | 介绍: https://x.com/moutend/status/2123776671501451468
+## 361. Bistro School 经营法式小馆 (Bistro School)
+- 分区: 游戏  作者: WilliamZhu3541  收录: 2026-11-21
+- 简介: 你有一家米其林一星的法式小馆，周五晚上员工一个接一个带着麻烦来找你，目标是升到三星；3D 餐厅经营游戏 / You own a one-Michelin-star French bistro. On a Friday night your staff bring you one problem at a time, and the goal is three stars. A 3D restaurant game.
+- 链接: 试玩: https://bistroschool.app/ | 介绍: https://x.com/WilliamZhu3541/status/2123173309286158597
+## 362. 把《罗摩衍那》做成角色动作游戏：逛罗摩的家、打恶魔、和神鹰阇吒优一起飞；Unity 加 Blender 做 (The Ramayana as a character action game)
+- 分区: 仅视频/仅视频  作者: Thaxnay  收录: 2026-11-21
+- 简介: （无）
+- 链接: 介绍: https://x.com/Thaxnay/status/2123487166831734894
+## 363. GTA Shenzhen GTA 版深圳全城 (GTA Shenzhen)
+- 分区: 游戏  作者: KinGao476942  收录: 2026-11-22
+- 简介: 按 OSM 实景数据建出的深圳全城：8.3 万栋楼、6.2 万条路，能在天上飞、落地开车、搜地点导航，晚上还能开全城灯光秀；Fable 5.2 加 Tripo 做了三天 / The whole city of Shenzhen built from OpenStreetMap data: 83,182 buildings and 62,088 roads. Fly over it, land and drive a car, search for any place, and set off a city-wide light show at night. Made 
+- 链接: 试玩: https://gtashenzhen.com | 介绍: https://x.com/KinGao476942/status/2123967104601014521
+## 364. Slow Plant Synth 会慢慢长大的植物合成器 (Slow Plant Synth)
+- 分区: 网页工具  作者: parhelion318  收录: 2026-11-22
+- 简介: 一株模拟植物按地点、时间和天气生长，几天里慢慢发出各不相同的声音；Fable 5.2 和 Opus 5.5 一起做的 / A simulated plant that grows with your location, the time and simulated weather, and makes its own sounds over days. Made with Fable 5.2 and Opus 5.5.
+- 链接: 试玩: https://claude.ai/artifact/5ki5nJzDaayYMNhxymZBNT | 介绍: https://x.com/parhelion318/status/2123982460090503626
+## 365. EBB 变形水滴物理平台解谜 (EBB — a shapeshifting water platformer)
+- 分区: 游戏  作者: Rubzem  收录: 2026-11-22
+- 简介: 扮演一团能融化、结冰、飘起来的水去解谜的物理平台游戏；全程序化生成，只有 190 KB，一小时做完 / A physics platformer where you play as water that melts, freezes and floats to solve puzzles. Entirely procedural, 190 KB, built in one hour.
+- 链接: 试玩: https://tesana.com/game/ebb | 介绍: https://x.com/Rubzem/status/2124142554371502140
+## 366. Turbo Stack 精灵堆叠赛车 (Turbo Stack)
+- 分区: 游戏  作者: blueemi99  收录: 2026-11-22
+- 简介: 用精灵堆叠技术（把像素画一层层叠起来，转到任何角度都能看）做的赛车游戏 / A racing game drawn with sprite stacking, where layers of pixel art are stacked so a car can be seen from any angle.
+- 链接: 试玩: https://turbo-stack-nine.vercel.app | 介绍: https://x.com/blueemi99/status/2124207899501101247
+## 367. Riemann Hypothesis, live 能转着看的黎曼猜想 (Riemann Hypothesis, live)
+- 分区: 网页工具  作者: andreysuperior  收录: 2026-11-22
+- 简介: 可以旋转的 ζ 函数地形：102 个零点在浏览器里现算现验，全落在一条线上，再一步步叠出素数；单个 HTML 文件，不用任何库 / A zeta landscape you can rotate. 102 zeros are found and checked live in your browser, all on one line, then added up to rebuild the primes. One HTML file with no libraries.
+- 链接: 试玩: https://andreysuperiorgit.github.io/riemann | 介绍: https://x.com/andreysuperior/status/2124274426225008910
+## 368. Pattinson-Verse 罗伯特·帕丁森全角色闯关 (Pattinson-Verse)
+- 分区: 游戏  作者: noclipepe  收录: 2026-11-22
+- 简介: 把罗伯特·帕丁森演过的角色串成一个街机清版游戏：邦德、蝙蝠侠、霍格沃茨、暮光之城、沙丘；GPT-6.2 Astra 和 Fable 5.2 一起做的 / An arcade brawler that puts Robert Pattinson's roles in one game: James Bond, Batman, Hogwarts, Twilight and Dune. Built with GPT-6.2 Astra and Fable 5.2.
+- 链接: 试玩: https://noclipepe.pages.dev/pattinson-verse/ | 介绍: https://x.com/noclipepe/status/2124204825294295250
+## 369. Music Maker 在空气里拉弦弹奏的乐器 (Music Maker — an instrument you play in thin air)
+- 分区: 网页工具  作者: HashemGhaili  收录: 2026-11-22
+- 简介: 打开摄像头，双手一捏一拉就在空中拉出一根弦，24 种乐器可选，指尖划过就出声；能叠鼓点、循环录音、导出视频 / Turn on your webcam, pinch with both hands and pull apart to stretch a string in the air, pick one of 24 instruments and sweep a fingertip across it to play. Add beats, loop layers and record the resu
+- 链接: 试玩: https://hashem-al-ghaili.github.io/music-maker/ | 源码: https://github.com/Hashem-Al-Ghaili/music-maker | 介绍: https://x.com/HashemGhaili/status/2124135871293329809
+## 370. 让 Fable 5.2 用 Python 给自己做一副嗓音 (Fable 5.2 creates its own voice in Python)
+- 分区: 仅视频/仅视频  作者: kevin_t_ngo  收录: 2026-11-22
+- 简介: （无）
+- 链接: 介绍: https://x.com/kevin_t_ngo/status/2123980980994318416
+## 371. 只学过靠右行驶的端到端驾驶模型，Fable 5.2 直接改写权重后也能靠左行驶了 (Fable 5.2 rewrites the weights of a driving model so it can drive on the left)
+- 分区: 仅视频/仅视频  作者: gclue_akira  收录: 2026-11-22
+- 简介: （无）
+- 链接: 介绍: https://x.com/gclue_akira/status/2124072507074646146
+## 372. Rain-Soaked Noodle Stall 雨夜面摊的像素立体画 (Rain-Soaked Noodle Stall — a pixel diorama)
+- 分区: 3D 世界  作者: CapyCola  收录: 2026-11-22
+- 简介: 雨里的面摊、摇晃的灯笼、一锅没人看着的热汤和一只还没走的猫；能拖动旋转、从任意角度看的像素场景，用 Fable 5.2 和 Ink Studio 做的 / A noodle stall in the rain, swaying lanterns, a pot of soup nobody is watching and a cat that has not left. A pixel scene you can drag and rotate to see from any angle, made with Fable 5.2 and Ink Stu
+- 链接: 试玩: https://claude.ai/artifact/HCzUsvWqERjQcgJjRuUUFo | 源码: https://github.com/cola5939/pixel-dioramas | 介绍: https://x.com/CapyCola/status/2124115057101664380
+## 373. The Blue Hour 装饰艺术风的夜色城市 (The Blue Hour — an art deco city at night)
+- 分区: 3D 世界  作者: BlendiByl  收录: 2026-11-22
+- 简介: 照着《蝙蝠侠》动画版的装饰艺术风格做的 3D 场景，全部由代码画出；开源 / A 3D scene in the art deco style of the animated Batman series, all drawn in code. Open source.
+- 链接: 试玩: https://patch.gg/play/blendi/the-blue-hour | 介绍: https://x.com/BlendiByl/status/2124439671006748853
+## 374. ASHEN VIGIL 余烬守夜 (ASHEN VIGIL)
+- 分区: 游戏  作者: CapyCola  收录: 2026-11-22
+- 简介: 只发一句话做出的 3D 类吸血鬼幸存者：雨夜修道院废墟里撑过 5 分钟，5 种武器、7 种强化、4 种杂兵和一个 Boss；约 6900 行代码，画面和声音全由代码生成 / A 3D survivors-like made from a single message: last 5 minutes in a rainy ruined abbey with 5 weapons, 7 upgrades, 4 enemy types and a boss. About 6,900 lines of code, with every visual and sound gene
+- 链接: 试玩: https://claude.ai/artifact/3o9NKKmpezAFEan5SeVaxn | 介绍: https://x.com/CapyCola/status/2123707546779451602
+## 375. Ramayana: The Sacred Fires 罗摩衍那动作冒险 (Ramayana: The Sacred Fires)
+- 分区: 游戏  作者: Thaxnay  收录: 2026-11-23
+- 简介: 扮演罗摩在开阔山谷里守护修行的仙人、找隐藏彩蛋的第三人称动作游戏，电脑和手机浏览器都能玩 / A third-person action-adventure where you play as Rama, cross an open valley, protect the sages and find secrets. Runs in the browser on desktop and mobile.
+- 链接: 试玩: https://thaxnay.com/ramayana/ | 介绍: https://x.com/Thaxnay/status/2124574054296219939
+## 376. Shark Riders 骑鲨鱼射击 (Shark Riders)
+- 分区: 游戏  作者: Pumpnasterr  收录: 2026-11-23
+- 简介: 骑着大白鲨的第一人称射击：在鲨鱼背上开枪、撕咬、用鱼叉拖人，还能潜下水躲起来 / A first-person shooter where you ride a great white: shoot from its back, bite, harpoon enemies and dive to hide. Runs in the browser.
+- 链接: 试玩: https://www.spawn.co/@abbidabbi/shark-riders | 介绍: https://x.com/Pumpnasterr/status/2124565052766216236
+## 377. 蜂鸟眼里的世界：全用代码生成的写实动画，Python 调无界面 Blender 路径追踪，约 30 万株植物、4.7 万棵树，声音也是算出来的，没用任何现成素材 (The world in the eyes of a hummingbird: a photorealistic animation made entirely in code)
+- 分区: 仅视频/仅视频  作者: DanielZambrini  收录: 2026-11-23
+- 简介: （无）
+- 链接: 介绍: https://x.com/DanielZambrini/status/2124583559256313944
+## 378. Vice Corner 罪恶都市街角的像素立体画 (Vice Corner: a pixel diorama of a Vice City street corner)
+- 分区: 3D 世界  作者: CapyCola  收录: 2026-11-23
+- 简介: GTA 6 发售这几天做的罪恶都市街角；能拖动旋转、从任意角度看的像素场景，用 Fable 5.2 和 Ink Studio 做的 / A Vice City street corner made in the days after GTA 6 launched. A pixel scene you can drag, rotate and view from any angle, built with Fable 5.2 and Ink Studio.
+- 链接: 试玩: https://claude.ai/artifact/QoBRCe2QuCU81MkNpVr4hd | 源码: https://github.com/cola5939/pixel-dioramas | 介绍: https://x.com/CapyCola/status/2124797996458229877
+## 379. How FSD Drives 特斯拉自动驾驶眼里的路 (How FSD Drives)
+- 分区: 网页工具  作者: zkevinbai  收录: 2026-11-24
+- 简介: 一套完整的特斯拉 FSD 模拟，七个摄像头各自看到什么都能看，还可以自己接手方向盘 / A full simulation of Tesla FSD. See what each of the seven cameras sees, then take the wheel yourself.
+- 链接: 试玩: https://zkevinbai.com/apps/tesla-fsd | 介绍: https://x.com/zkevinbai/status/2124626274367005100
+## 380. Maple Run 枫叶跑酷 (Maple Run)
+- 分区: 游戏  作者: nan_in_space  收录: 2026-11-24
+- 简介: 地铁跑酷式的跑酷游戏，用 Fable 5.2 重做并开源；上传任意角色图片就能用它来跑，角色是 Viggle PINOC 从单张图生成的带骨骼高斯泼溅 / A Subway Surfers-style runner rebuilt with Fable 5.2 and open sourced. Upload any character image and play as that character; characters are rigged Gaussian splats made from one image with Viggle PINO
+- 链接: 试玩: https://maple-run-fable.vercel.app | 源码: https://github.com/nanha0130/maple-run-fable | 介绍: https://x.com/nan_in_space/status/2125041219244015900
+## 381. Windblown 带女孩穿过八个世界 (Windblown: walk a girl through eight worlds)
+- 分区: 3D 世界  作者: nan_in_space  收录: 2026-11-24
+- 简介: 带着一个女孩走过八个世界的交互网页，用俯冲、跳跃或侧手翻穿过传送门；女孩和场景都是高斯泼溅，每个只用一张图生成 / An interactive web piece. Jump through a portal into each new world with a dive, a leap or a cartwheel. The girl and the scenes are Gaussian splats, each generated from a single image.
+- 链接: 试玩: https://windblown.vercel.app | 介绍: https://x.com/nan_in_space/status/2120212714484330999
+## 382. OpenCode 设计师做的角色引擎：每场戏是脚本不是画，角色、画风、姿势、神态和设计细节一键切换（同事 @thdxr 说是用原版 opencode 加 Fable 5.2 做的） (A character engine: switch character, style, pose and attitude in an instant)
+- 分区: 仅视频/仅视频  作者: iamdavidhill  收录: 2026-11-24
+- 简介: （无）
+- 链接: 介绍: https://x.com/iamdavidhill/status/2124986830236106897
+## 383. Cinderwatch 单文件塔防 (Cinderwatch: a tower defense in a single HTML file)
+- 分区: 游戏  作者: kevin_t_ngo  收录: 2026-11-24
+- 简介: 整个游戏只有一个 HTML 文件的 3D 等距视角塔防，内置 AI 指挥官可以自动布防，浏览器打开就能玩，已开源 / A 3D isometric tower defense that fits in one HTML file. A built-in AI commander can run the defense for you. Open source and playable in the browser.
+- 链接: 试玩: https://kevintngo.github.io/cinderwatch/ | 源码: https://github.com/kevintngo/cinderwatch | 介绍: https://x.com/kevin_t_ngo/status/2125119969109418333
+## 384. 一周、6,528 美元的 Fable 5.2 token，在 Unreal Engine 5.9 里从零做出的游戏：五个种族、16 个带战斗的任务、AI 玩家、6 种能滑翔的坐骑 (One week and $6,528 of Fable 5.2 tokens: a game built from scratch in Unreal Engine 5.9)
+- 分区: 仅视频/仅视频  作者: Stefan_3D_AI  收录: 2026-11-24
+- 简介: （无）
+- 链接: 介绍: https://x.com/Stefan_3D_AI/status/2125143321098264592
+## 385. 指挥 Fable 和 Astra 做的数字孪生城市沙盘：从 OpenStreetMap 提取道路和建筑轮廓，Three.js 建模，带热力图、导览和白模状态 (A digital twin city sandbox built by directing Fable and Astra)
+- 分区: 仅视频/仅视频  作者: Formulasearch  收录: 2026-11-24
+- 简介: （无）
+- 链接: 介绍: https://x.com/Formulasearch/status/2124831184358445175
+## 386. Brushwild 程序化开放世界 RPG (Brushwild: a procedural open-world RPG)
+- 分区: 游戏  作者: kevin_t_ngo  收录: 2026-11-25
+- 简介: 程序化生成的开放世界动作 RPG，整个游戏是一个约 300kB 的 HTML 文件，每个像素都由着色器画成钢笔加彩铅的手绘风；三种职业、技能树、装备、城镇和地牢，电脑和手机浏览器都能玩 / A procedural open-world action RPG in a single ~300kB HTML file. Every pixel is drawn by shaders in a pen and coloured-pencil style. Three classes, skill trees, loot, towns and dungeons, playable on d
+- 链接: 试玩: https://kevintngo.github.io/procedural-rpg/ | 源码: https://github.com/kevintngo/procedural-rpg | 介绍: https://x.com/kevin_t_ngo/status/2125321244686029289
+## 387. Little City 手绘小城建造 (Little City: a hand-drawn city builder)
+- 分区: 游戏  作者: sprezzyyy  收录: 2026-11-25
+- 简介: 受 Townscaper 启发的沙盒造城游戏：放下几个方块，它们自己变成手绘风的小镇并活起来，浏览器打开就能玩 / A sandbox city builder inspired by Townscaper. Place a few blocks, watch them turn into a hand-drawn town, then watch it come to life. Plays in the browser.
+- 链接: 试玩: https://littlecity.io | 源码: https://github.com/yaoderek/littlecity.io | 介绍: https://x.com/sprezzyyy/status/2125321545665192054
+## 388. UNWRITTEN 全用文字字符画的开放世界 (UNWRITTEN: an open world drawn entirely in text characters)
+- 分区: 游戏  作者: Tetriss112  收录: 2026-11-25
+- 简介: ASCII 开放世界动作游戏：世界正被一个词一个词删掉，你是最后一位能把它写回来的抄写员；五片大陆、骑马作战、三种武器、火与闪电，最终 Boss 叫 THE EDITOR；没有一张图片，墙、树、马和每根草都是文字字符，共 2,737 行代码 / An ASCII open-world action game. Something is deleting the world one word at a time, and you are the last Scribe who can write it back. Five lands, horseback combat, three weapons, fire and lightning,
+- 链接: 试玩: https://tetriss22.github.io/unwritten/ | 源码: https://github.com/Tetriss22/unwritten | 介绍: https://x.com/Tetriss112/status/2125302656616849796
+## 389. LanternTown 灯笼小镇广场 (LanternTown: a lantern-lit town square)
+- 分区: 3D 世界  作者: makeshifted  收录: 2026-11-25
+- 简介: 实验性的 three.js 小镇广场：所有模型都用参数定义，光照烘焙进顶点颜色，跑起来很省 / An experimental three.js town square. Every asset is parametrically defined and the lighting is baked into vertex colors, so it runs light.
+- 链接: 试玩: https://zalo.github.io/LanternTown/town/ | 源码: https://github.com/zalo/LanternTown | 介绍: https://x.com/makeshifted/status/2125331267512377844
+## 390. 对着手机说话，让 Fable 5.2 在 Blender 和 Unreal Engine 里做出的着火房屋场景：全程没碰电脑，火用的是作者自己写的 Blender 火焰解算器，渲染和合成都在 Unreal Engine 里，5090 上跑 150–200 帧 (A burning house scene in Blender and Unreal Engine, directed by talking to a phone)
+- 分区: 仅视频/仅视频  作者: hectorVFX  收录: 2026-11-25
+- 简介: （无）
+- 链接: 介绍: https://x.com/hectorVFX/status/2125250192773390610
+## 391. Red Clay Chase 红土路上的警匪追车 (Red Clay Chase: a police chase on red dirt roads)
+- 分区: 游戏  作者: noclipepe  收录: 2026-11-25
+- 简介: GTA 式的浏览器警匪追车：开车在红土路上被警察追，没用游戏引擎，也没用任何素材；作者说 Fable 5.2 花了 2.5 小时、115 美元 / A GTA-style police chase that plays in the browser. No game engine and zero assets. The author says Fable 5.2 spent 2.5 hours and $115 on it.
+- 链接: 试玩: https://noclipepe.pages.dev/chase | 源码: https://github.com/noclipepe/red-clay-chase | 介绍: https://x.com/noclipepe/status/2124805085393813586
+## 392. 黎曼猜想 10 分钟动手课 (The Riemann Hypothesis: a 10-minute hands-on course)
+- 分区: 网页工具  作者: ZondarkAI  收录: 2026-11-25
+- 简介: 交互式教学网站：两节课，每一步都要动手，亲手找到第一个非平凡零点 14.13，看 1000 个零点的波浪叠加出质数分布；中英双语，带教学短片 / An interactive teaching site. Two lessons where every step asks you to do something: find the first non-trivial zero at 14.13 yourself, then watch 1,000 zeros add up into the distribution of primes. I
+- 链接: 试玩: https://riemann.zondark.com/course | 介绍: https://x.com/ZondarkAI/status/2125506885487034601
+## 393. AI 雕刻：Fable 5.2 在 Blender 4.5 里用自带雕刻笔刷刷了 32,139 笔（21,896 笔塑形、10,243 笔上色），底子由 700 个泥球搭成，最后 52.2 万个顶点，一次 10.5 分钟、1.48 美元 (AI sculpting: 32,139 real brush strokes in Blender)
+- 分区: 仅视频/仅视频  作者: Stefan_3D_AI  收录: 2026-11-25
+- 简介: （无）
+- 链接: 介绍: https://x.com/Stefan_3D_AI/status/2125493150517268588
+## 394. 《Tuesday》：一句话让 Fable 做的奇点「快速起飞」短片，MS Paint 画风，素材通过 Glif MCP 生成 ("Tuesday": a short film about the singularity in MS Paint style)
+- 分区: 仅视频/仅视频  作者: fabianstelzer  收录: 2026-11-25
+- 简介: （无）
+- 链接: 介绍: https://x.com/fabianstelzer/status/2125461266999476224
+## 395. 夜里山脊上的山火：单个 HTML 文件，全用代码生成，镜头在山谷里缓缓漂移，可以拖动环视、滚轮缩放；Fable 5.2 Max 做的 (A wildfire on a mountain ridge at night, generated entirely in code)
+- 分区: 仅视频/仅视频  作者: diegocabezas01  收录: 2026-11-25
+- 简介: （无）
+- 链接: 介绍: https://x.com/diegocabezas01/status/2124488567628149034
+## 396. Sky Islands 飞越云海上的浮空岛 (Sky Islands — fly through floating islands above a sea of clouds)
+- 分区: 3D 世界  作者: prasenx  收录: 2026-11-26
+- 简介: 浮空岛、瀑布和一片云海，可以在里面自由飞行；整个作品只有一个不到 100KB 的 HTML 文件 / Floating islands, waterfalls and a sea of clouds you can fly through. The whole thing is a single HTML file under 100 KB.
+- 链接: 试玩: https://starknightt.github.io/sky-islands | 源码: https://github.com/StarKnightt/sky-islands | 介绍: https://x.com/prasenx/status/2125637810011201981
+## 397. Light & Debris 光与碎片 (Light & Debris — push 100,000+ shards around with light)
+- 分区: 3D 世界  作者: Nkondo_funtech  收录: 2026-11-26
+- 简介: 用光标的光推开十几万块碎片；每块碎片的位置、速度和旋转都交给 WebGPU 计算着色器在显卡上算，不占 CPU，网页里也跑得动 / Move a light through more than 100,000 shards and watch them scatter. Position, speed and rotation of every shard are computed in WebGPU compute shaders on the GPU, so the physics stays light enough f
+- 链接: 试玩: https://nkondo-ft.github.io/light-and-debris/ | 源码: https://github.com/nkondo-ft/light-and-debris | 介绍: https://x.com/Nkondo_funtech/status/2125811742001541535
+## 398. Voidlight Depths 太空地牢探险 (Voidlight Depths — a space dungeon crawler in one HTML file)
+- 分区: 游戏  作者: kevin_t_ngo  收录: 2026-11-27
+- 简介: 太空题材的地牢探险游戏，整个游戏是一个 164kB 的 HTML 文件，没有任何素材，贴图、模型和音效全由代码生成 / A space dungeon crawler that fits in a single 164 kB HTML file. No assets: every texture, model and sound is generated in code.
+- 链接: 试玩: https://kevintngo.github.io/voidlight/ | 源码: https://github.com/kevintngo/voidlight | 介绍: https://x.com/kevin_t_ngo/status/2125982976483975534
+## 399. Firefly Jar 天黑前捉萤火虫 (Firefly Jar — catch fireflies before night falls)
+- 分区: 游戏  作者: prasenx  收录: 2026-11-27
+- 简介: 八岁那年的夏夜：在草地上散步，天黑前把二十只萤火虫捉进玻璃罐，再把它们放走；浏览器里直接玩 / A summer evening when you were eight: wander the meadow, catch twenty fireflies in a glass jar before dark, then let them go. Plays in the browser.
+- 链接: 试玩: https://starknightt.github.io/firefly-jar | 源码: https://github.com/StarKnightt/firefly-jar | 介绍: https://x.com/prasenx/status/2125980702336549056
+## 400. Bridge Layer 架桥车拆解 (Bridge Layer — a bridge-laying machine you can take apart)
+- 分区: 3D 世界  作者: konstantinsaifo  收录: 2026-11-27
+- 简介: Fable 5.2 一个零件一个零件设计出来的装甲架桥车，共 4,370 个零件；可以拆开看、设定河面宽度，再看它把 26 米的桥从一岸架到另一岸 / An armoured bridge layer Fable 5.2 designed part by part, 4,370 parts in all. Take it apart, set the river gap, then watch it lay a 26 m bridge from bank to bank.
+- 链接: 试玩: https://airsup.ai/lab/bridge-layer | 介绍: https://x.com/konstantinsaifo/status/2126074879992570105
+## 401. Lumenwake 浮空岛动作 RPG (Lumenwake — a sky-island action RPG in one HTML file)
+- 分区: 游戏  作者: kevin_t_ngo  收录: 2026-11-27
+- 简介: 整个动作 RPG 是一个 802 kB 的 HTML 文件，没有任何素材文件和运行时依赖；在程序生成的世界里做任务、打小怪、斗 Boss 刷装备，浏览器打开就能玩 / An entire action RPG in a single 802 kB HTML file, with no asset files or runtime dependencies. Go on missions through procedural worlds, fight mobs and battle bosses for loot. Plays in the browser.
+- 链接: 试玩: https://kevintngo.github.io/lumenwake/ | 介绍: https://x.com/kevin_t_ngo/status/2126132754849120655
+## 402. KUZUSHI 崩し (KUZUSHI — an open-source game written by Fable and Opus)
+- 分区: 游戏  作者: PixiJS  收录: 2026-11-27
+- 简介: PixiJS 官方放出的开源游戏，完全由 Fable 和 Opus 写成，基于面向 Agent 的 ECS 运行时 Ritmo 和 PixiJS 3D；浏览器里直接玩 / An open-source game PixiJS released, written entirely by Fable and Opus. Built on Ritmo, the agent-first ECS runtime, with PixiJS 3D. Plays in the browser.
+- 链接: 试玩: https://goodstuff.pixijs.io/kuzushi/ | 源码: https://github.com/pixijs/open-games/tree/main/kuzushi | 介绍: https://x.com/PixiJS/status/2126137684506619982
+## 403. KICKOFF 浏览器里的火箭联盟 (KICKOFF — a Rocket League that runs in the browser)
+- 分区: 游戏  作者: BlendiByl  收录: 2026-11-27
+- 简介: 用 Fable 5.2 做的火箭联盟式足球车游戏，在浏览器里跑，手感做得很足，而且开源 / A Rocket-League-style car-soccer game made with Fable 5.2 that runs in the browser. The feel is remarkably convincing, and it is open source.
+- 链接: 试玩: https://patch.gg/play/blendi/kickoff | 介绍: https://x.com/BlendiByl/status/2126219474768740761
+## 404. CRATEFALL 一次成型的 MMO (CRATEFALL — a brand-new MMO one-shot by Fable 5.2)
+- 分区: 游戏  作者: Raynos  收录: 2026-11-27
+- 简介: Fable 5.2 一次成型的全新 MMO，约 18 小时、70 个子 Agent、约 60 小时 Fable 加 40 小时 Opus 的 Agent 工时做出来；浏览器里直接玩 / A brand-new MMO that Fable 5.2 one-shot in about 18 hours, using 70 subagents and roughly 60 Fable plus 40 Opus agent-hours. Plays in the browser.
+- 链接: 试玩: https://raynos.github.io/showcase-zone-clean-room/ | 介绍: https://x.com/Raynos/status/2126017168613466409
+## 405. Chatarunga 零依赖 Rust 象棋引擎 (Chatarunga — a zero-dependency Rust chess engine)
+- 分区: 网页工具  作者: deedydas  收录: 2026-11-27
+- 简介: 从零用 Rust 写的国际象棋引擎，零依赖，ELO 3533，能排进全球前 50–100；对阵头号引擎 Stockfish 胜率 37%、7% 的对局能将死它；全部开源，约 50 美元算力由 Fable 搭配其他工具写成 / A top 50–100 chess engine written from scratch in Rust with zero dependencies, ELO 3533. It scores 37% against the #1 engine Stockfish and checkmates it in 7% of games. Fully open-sourced, built for a
+- 链接: 试玩: https://github.com/deedy/chess-chatarunga | 源码: https://github.com/deedy/chess-chatarunga | 介绍: https://x.com/deedydas/status/2126140365208224057
+## 406. 把 Fable 5.2 接到 SO-101 机械臂上，给它四支马克笔，让它画黄仁勋；附代码和仿真 (Fable 5.2 wired to an SO-101 robot arm, told to paint Jensen Huang)
+- 分区: 仅视频/仅视频  作者: LongLeRobot  收录: 2026-11-27
+- 简介: （无）
+- 链接: 介绍: https://x.com/LongLeRobot/status/2126094850835534049
+## 407. Exponential 第一人称飞船 (Exponential — a first-person spaceship in the browser)
+- 分区: 3D 世界  作者: scottstts  收录: 2026-11-28
+- 简介: Fable 5.2 打底、再用 neon 持续打磨的第一人称 3D 飞船体验，基于 WebGPU、物理光照和空间音效；在浏览器里从内到外探索一艘完整的飞船 / A first-person 3D spaceship experience that Fable 5.2 laid the foundation for and neon kept polishing. Built with WebGPU, physically based lighting and spatial acoustics, it lets you explore a complet
+- 链接: 试玩: http://exponential.scottsun.io | 介绍: https://x.com/scottstts/status/2126411782411427883
+## 408. Assetora 资产仪表盘 (Assetora — an asset dashboard built in two days)
+- 分区: 网页工具  作者: marcelkargul  收录: 2026-11-28
+- 简介: 用 Fable 5.2 配合两个设计类 Skill、两天时间在 Next.js 里做出的完整资产管理仪表盘，浏览器打开就是可用的后台界面 / A full asset-management dashboard built in Next.js in about two days with Claude Fable 5.2 and two design-focused skills. Opens straight to a working dashboard in the browser.
+- 链接: 试玩: https://assetora.vercel.app | 介绍: https://x.com/marcelkargul/status/2126119817849815490
+## 409. 8848 珠峰生存游戏 (8848 — a survival game on Everest)
+- 分区: 游戏  作者: AravSrinivas  收录: 2026-11-30
+- 简介: 在珠穆朗玛峰上求生的浏览器游戏；Perplexity 多 Agent 模式做的，Fable 5.2 当总指挥、Gemini Neon 当子 Agent，总花费约 1,160 美元 / A browser survival game set on Mount Everest, built by Perplexity in multi-agent mode with Fable 5.2 as the orchestrator and Gemini Neon subagents. Total cost was about $1,160.
+- 链接: 试玩: https://everest.pplx.app | 介绍: https://x.com/AravSrinivas/status/2126731322123227495
+## 410. Paper Snow 纸片小镇的下雪天 (Paper Snow — a snow day game in one HTML file)
+- 分区: 游戏  作者: prasenx  收录: 2026-11-30
+- 简介: 雪后清晨的纸片小镇小游戏，整个作品是一个 98KB 的 HTML 文件，没有图片、3D 模型和音频文件 / A cozy snow day game set in a paper town. The whole thing is a single 98 KB HTML file with no images, 3D models or sound files.
+- 链接: 试玩: https://starknightt.github.io/paper-snow | 源码: https://github.com/StarKnightt/paper-snow | 介绍: https://x.com/prasenx/status/2126314965833560130
+## 411. Thread Ripper 漫画风肉鸽 (Thread Ripper — a manga-style roguelike)
+- 分区: 游戏  作者: aniketjart  收录: 2026-11-30
+- 简介: 受《黑色五叶草》新一季启发的漫画风肉鸽动作游戏；Fable 5.2 + Gemini Neon + Crayon + three.js / A manga-style roguelike action game inspired by the new season of Black Clover. Made with Fable 5.2, Gemini Neon, Crayon and three.js.
+- 链接: 试玩: https://app.usecrayon.ai/play/thread-ripper | 介绍: https://x.com/aniketjart/status/2126597257445384288
+## 412. Age of Epochs 假期做的策略游戏 (Age of Epochs — a holiday-break game)
+- 分区: 游戏  作者: sokrypton  收录: 2026-11-30
+- 简介: 假期项目：浏览器里玩的游戏，用 Opus 5.5 和 Fable 5.2 开发，配乐来自 Suno，片头动画来自 Gemini / A holiday-break project that plays in the browser. The game was developed with Opus 5.5 and Fable 5.2, with a Suno music cover and a Gemini logo animation.
+- 链接: 试玩: https://ageofepochs.com | 介绍: https://x.com/sokrypton/status/2126919540638691352
+## 413. AI Text Detector 不训练神经网络的 AI 文本检测器 (AI Text Detector — no neural network trained)
+- 分区: 网页工具  作者: SamuelFitouss10  收录: 2026-11-30
+- 简介: 不训练神经网络的 AI 文本检测器：让 Claude 把每句话压成另一种语言的笔记，再由没看过原文的 Claude 重写三遍，和原文比对；作者自测误报率低于 1%，和 Fable 5.2 一起迭代出来 / An AI-text detector built without training a neural network. Claude compresses each sentence into notes in another language, a second Claude rewrites the text three ways, and the rewrites are compared
+- 链接: 试玩: http://samuelfitoussi.com/detecteur | 介绍: https://x.com/SamuelFitouss10/status/2127114106000101415
+## 414. Small Zero: Racing Evolved 赛车游戏 (Small Zero: Racing Evolved — a racing game on Spawn)
+- 分区: 游戏  作者: Smallzero  收录: 2026-11-30
+- 简介: 在 Spawn 上用 Fable 5.2 做的 3D 赛车游戏；作者每出一个新模型都拿赛车游戏当测试，说这是目前做到的最高水平 / A 3D racing game made with Fable 5.2 on Spawn. The author builds a racing game as a benchmark for every new model and calls this one the peak so far.
+- 链接: 试玩: https://www.spawn.co/@smallzero/small-zero-racing-evolved | 介绍: https://x.com/Smallzero/status/2127217486542340235
+## 415. 大肥鱼 Live3D 海底互动乐园 (Dafeiyu Live3D — an interactive undersea character)
+- 分区: 3D 世界  作者: Gorden_Sun  收录: 2026-11-30
+- 简介: 可以互动的 3D 角色：眼睛跟着鼠标转，有弹簧骨物理，能摸头、喂食、换装；模型通过 Tripo 3D 的 MCP 生成，其余交给 Fable / An interactive 3D character whose eyes follow the cursor, with spring-bone physics, head pats, feeding and outfits. The model came from Tripo 3D over MCP and Fable did the rest.
+- 链接: 试玩: https://gordensun.github.io/dafeiyu-live3d/ | 源码: https://github.com/GordenSun/dafeiyu-live3d | 介绍: https://x.com/Gorden_Sun/status/2126543937213284609
+## 416. Paperwing 纸飞机飞行游戏 (Paperwing — a paper airplane arcade game)
+- 分区: 游戏  作者: trevin  收录: 2026-11-30
+- 简介: 纸艺风格的纸飞机飞行街机游戏，three.js 加 Papercraft Skill，用 Neon 和 Fable 5.2 一步步迭代；可以添加到主屏幕离线玩 / A papercraft-style paper airplane flying game built with three.js and the Papercraft skill, iterated with Neon and Fable 5.2. It installs as a PWA and works offline.
+- 链接: 试玩: https://demos.trev.in/games/paperwing | 介绍: https://x.com/trevin/status/2126817332450427105
+## 417. DEAD SUMMER 开放世界丧尸游戏 (DEAD SUMMER — an open-world zombie game)
+- 分区: 游戏  作者: Tetriss112  收录: 2026-11-30
+- 简介: 3 小时做出的浏览器丧尸游戏：加油站、商店、药店、地铁和麦田组成的开放世界，进屋屋顶会掀开，有昼夜和下雨，头灯耗电池，还能开皮卡撞丧尸；早期测试版 / A browser zombie game made in 3 hours: an open world with a gas station, store, pharmacy, subway and wheat fields, roofs that lift off when you enter, a day/night cycle, a battery-hungry headlamp and 
+- 链接: 试玩: https://tetriss22.github.io/dead-summer/ | 源码: https://github.com/Tetriss22/dead-summer | 介绍: https://x.com/Tetriss112/status/2127141789907943831
+## 418. 桃太郎：不用视频生成 AI 的动画短片 (Momotaro — an anime-style short without video generation)
+- 分区: 动画  作者: nakazakifam  收录: 2026-11-30
+- 简介: 不用视频生成 AI 做的动画风短片，多个场景连成桃太郎的故事：背景用 3D 搭，赛璐璐图层叠在空间里做出立体感，火焰、蒸汽、光也用代码画；Claude Code（Opus 5.5 / Fable 5.2）+ three.js / An anime-style short telling the Momotaro story across several scenes, made without any video-generation AI. Backgrounds are built in 3D with cel layers placed in the space, and fire, steam and light 
+- 链接: 试玩: https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44 | 介绍: https://x.com/nakazakifam/status/2126487354131275887
+## 419. Blade Runner 2099 飞行车升空镜头 (Blade Runner 2099 spinner lift-off shot)
+- 分区: 动画  作者: apekshik  收录: 2026-11-30
+- 简介: 《银翼杀手 2099》飞行车升空镜头的全部源码：给车和街道建模的 Blender Python、Houdini Pyro 喷流和烟雾、渲染合成脚本和七层实录声音，MIT 开源；由 Claude Code 里的 Fable 写成 / Everything behind a Blade Runner 2099 lift-off shot, open-sourced under MIT: the Blender Python that models the car and street, the Houdini Pyro jets and smoke, the render and comp scripts and a seven
+- 链接: 试玩: https://github.com/apekshik/blade-runner-2099-spinner | 源码: https://github.com/apekshik/blade-runner-2099-spinner | 介绍: https://x.com/apekshik/status/2126822608821977472
+## 420. 让 Fable 5.2 不用文字来讲代数量子引力 (Fable 5.2 tries to describe algebraic quantum gravity without using words)
+- 分区: 仅视频/仅视频  作者: cammakingminds  收录: 2026-11-30
+- 简介: （无）
+- 链接: 介绍: https://x.com/cammakingminds/status/2126813929586471129
+## 421. 纸做的里约热内卢：不是定格动画也不是视频模型，山丘、塞勒隆阶梯的瓷砖、亮灯的窗户和基督像全是 Fable 5.2 + three.js 的代码 (Rio de Janeiro made of paper, all in code with Fable 5.2 and three.js)
+- 分区: 仅视频/仅视频  作者: ofilipeflores  收录: 2026-11-30
+- 简介: （无）
+- 链接: 介绍: https://x.com/ofilipeflores/status/2126690881130610888
+## 422. 把动画角色合成进实拍的德国秋日散步 vlog 里当记者，没用视频生成 AI；Claude Code（Opus 5.5 / Fable 5.2）逐帧跟踪镜头、分层合成 (An anime reporter composited into a live-action walk vlog, no video-generation AI)
+- 分区: 仅视频/仅视频  作者: nakazakifam  收录: 2026-11-30
+- 简介: （无）
+- 链接: 介绍: https://x.com/nakazakifam/status/2126966477441929257
+## 423. Aphelion Station 空间站竞技场射击 (Aphelion Station — a Quake 3-inspired arena shooter)
+- 分区: 游戏  作者: AravSrinivas  收录: 2026-12-01
+- 简介: 受 Quake 3 启发的浏览器竞技场射击：在空间站里一路打到露天甲板，四种能量武器；等离子弹、轨道炮光束、火箭尾焰、闪电和弹痕都是实时着色器。Perplexity 多 Agent 模式做的，Fable 5.2 当总指挥、Gemini Neon 当子 Agent，总花费约 1240 美元 / A browser arena shooter: fight armed guards through a space station and out onto its open decks with four energy weapons. Plasma bolts, a rail beam, rocket trails, arc lightning and glowing scorch mar
+- 链接: 试玩: https://aphelion.pplx.app | 介绍: https://x.com/AravSrinivas/status/2127435993674641499
+## 424. Emberwick 像素银河恶魔城 (Emberwick — a pixel metroidvania)
+- 分区: 游戏  作者: xikhar  收录: 2026-12-01
+- 简介: 一天做出的像素风银河恶魔城试玩版：浏览器里跑，没有游戏引擎、没有库、没有精灵图，全部程序化生成，用 WebGL2 实时逐像素渲染；Fable 5.2 + fal MCP / A playable pixel metroidvania demo made in a day with Fable 5.2 and fal MCP. It runs in the browser with no game engine, no libraries and no sprites: everything is procedural and rendered as pixels in
+- 链接: 试玩: https://xikhar.github.io/emberwick-demo/ | 介绍: https://x.com/xikhar/status/2127443467651747840
+## 425. A Journey 奥尼尔圆筒里的冲浪世界 (A Journey — a surfable world inside an O'Neill cylinder)
+- 分区: 3D 世界  作者: KaladinOG  收录: 2026-12-01
+- 简介: 在奥尼尔圆筒太空殖民地内壁上滑行探索：沙漠、雪地和草甸，可以踩滑板也可以背喷气背包；three.js + WebGPU，几天里用 Fable 5.2 做的 / Explore desert, snow and meadows on the inside of an O'Neill cylinder, on a board or a jetpack. three.js + WebGPU, built with Claude Fable 5.2 over a few days.
+- 链接: 试玩: https://opengame.io/@ball-zee/a-journey | 介绍: https://x.com/KaladinOG/status/2127480224874889592
+## 426. Getting There 小孩和狗的回家路 (Getting There — a storybook game about a kid, a dog and a long way home)
+- 分区: 游戏  作者: Rubzem  收录: 2026-12-01
+- 简介: 手绘绘本感的 2D 治愈小游戏，讲一个小孩和一条狗走很远的路回家；5 小时从零做出，新加 11 章：马丘比丘、泰姬陵、长城、金字塔、里约、蝴蝶森林、圣诞集市等，画面和声音全由 AI 生成 / A calm 2D game with a hand-painted feel, made from scratch in 5 hours. 11 new chapters include Machu Picchu, the Taj Mahal, the Great Wall, the pyramids, Rio, a butterfly forest and a Christmas market
+- 链接: 试玩: https://tesana.com/game/getting-there | 介绍: https://x.com/Rubzem/status/2127489547328233732
+## 427. Tape Ambient Setup 磁带氛围音乐台 (Tape Ambient Setup — a tape-loop ambient instrument)
+- 分区: 网页工具  作者: parhelion318  收录: 2026-12-01
+- 简介: 浏览器里的磁带氛围音乐装置，新加了电路改装的玩具钢琴、坏掉的 CD 和磁带、接触式麦克风等音源；Fable 5.2 + Opus 和其他几个 Agent 做的 / A tape ambient setup in the browser, now with circuit-bent toy pianos, broken CDs and tapes, contact mics and more. Made with Fable 5.2, Opus and some other agents.
+- 链接: 试玩: https://claude.ai/artifact/21kNbBUfWZ1pmQGQuYYNQW | 介绍: https://x.com/parhelion318/status/2126537926393880831
+## 428. CRT Ident 把名字做成 1986 年的片头标志 (CRT Ident — your name as a 1986 logo animation)
+- 分区: 网页工具  作者: AmirMushich  收录: 2026-12-01
+- 简介: 输入名字，生成一段 1986 年显像管电视风格的标志片头动画；作者用它给 Bethesda 做了一个 / Type a name and get a 1986 CRT-style logo ident animation. The author made one for Bethesda with it.
+- 链接: 试玩: https://crt-ident.vercel.app | 介绍: https://x.com/AmirMushich/status/2127549864737399142
+## 429. DRIVE ANYWHERE 把地球上任何地方变成能开车的 3D 城市 (DRIVE ANYWHERE — turn any place on Earth into a 3D city you can drive)
+- 分区: 网页工具  作者: noclipepe  收录: 2026-12-01
+- 简介: 在地图上选个点，点 Build 看城市从地里长出来，用 WASD 开车逛，也能导出 .glb 给 Blender；真实街道和楼高，浏览器里跑，不用注册和 API key / Pick a spot on the map, hit Build and watch the city grow out of the ground, then drive it with WASD or export it as .glb for Blender. Real streets and building heights, runs in the browser, no signup
+- 链接: 试玩: https://noclipepe.com/city | 介绍: https://x.com/noclipepe/status/2127411215534043630
+## 430. Pachinko Noise Synth 柏青哥风噪音模块合成器 (Pachinko Noise Synth — a harsh noise modular synth with pachinko visuals)
+- 分区: 网页工具  作者: parhelion318  收录: 2026-12-01
+- 简介: 受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的 / A deep-fried harsh noise modular synthesizer with over-the-top pachinko-style visuals, inspired by hyperbaroque aesthetics. Fully patchable, with randomizable presets and punch-in effects. Made with F
+- 链接: 试玩: https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp | 介绍: https://x.com/parhelion318/status/2127619858322079827
+## 431. TBM Teardown 盾构机 3D 拆解图 (TBM Teardown — an exploded 3D view of a tunnel boring machine)
+- 分区: 3D 世界  作者: miles_mazy  收录: 2026-12-01
+- 简介: 带娃逛完地铁博物馆后做的盾构机 EPB-6280 拆解图，能拖动视角、一层层拆开看；Fable 5.2 + three.js / An interactive exploded view of the EPB-6280 tunnel boring machine you can rotate and take apart layer by layer, made for the author's kid after a subway museum visit. Fable 5.2 + three.js.
+- 链接: 试玩: https://tbm-teardown.pages.dev/ | 介绍: https://x.com/miles_mazy/status/2127747957340385589
+## 432. 不用视频生成 AI 的三人对口相声式动画，题材是「作画预算被一砍再砍」：每砍一次就抽掉中间帧、背景层或上色层；Claude Code（Opus 5.5 / Fable 5.2）分层制作 (A three-character comedy anime about a shrinking animation budget, no video-generation AI)
+- 分区: 仅视频/仅视频  作者: nakazakifam  收录: 2026-12-01
+- 简介: （无）
+- 链接: 介绍: https://x.com/nakazakifam/status/2127657602318270867
+## 433. Snowdrift 高速漂移赛车 (Snowdrift — a high-speed drifting game)
+- 分区: 游戏  作者: ExponentLabs_  收录: 2026-12-02
+- 简介: 雪地赛道上的高速赛车漂移游戏，电脑和手机浏览器都能玩；Claude Code + Fable 5.2 做的 / A high-speed racing and drifting game on snowy tracks that runs in desktop and mobile browsers. Built with Claude Code and Fable 5.2.
+- 链接: 试玩: https://benchmarks.zzz.link/drifting-game/2026-11-30/ | 介绍: https://x.com/ExponentLabs_/status/2127326828301894088
+## 434. Voidlight VFX 太空特效对战演示 (Voidlight VFX — a playable spell-effects demo)
+- 分区: 游戏  作者: kevin_t_ngo  收录: 2026-12-02
+- 简介: 选一名角色进场看特效的可玩演示，Selvage、Star Knight、Vesper 等角色各有一套技能光效；Fable 5.2 + fal MCP 做的 / Pick a character such as Selvage, Star Knight or Vesper and try out their ability effects in the browser. Made with Fable 5.2 and fal MCP.
+- 链接: 试玩: https://voidlight-vfx.vercel.app | 介绍: https://x.com/kevin_t_ngo/status/2127801225836130765
+## 435. Serpent's Sun 青铜时代大型网游世界 (Serpent's Sun — a huge Bronze Age MMORPG world)
+- 分区: 游戏  作者: Izkimar  收录: 2026-12-02
+- 简介: 大到作者自己逛了 10 多个小时还没走完的 MMORPG：像晨风遇上野蛮人柯南，建在坠落星际文明废墟上的青铜时代世界，没有主线、没有引导，组队挑个方向就出发；Fable 5.2 + Spawn 做的，浏览器里能玩 / An MMORPG world so big its author has explored it for 10+ hours and barely scratched the surface: Morrowind meets Conan in a Bronze Age world built on a fallen star-age civilization, with no rails and
+- 链接: 试玩: https://www.spawn.co/@izkimar/serpent-s-sun | 介绍: https://x.com/Izkimar/status/2127835103841681724
+## 436. 问 Fable 5.2「如果 P=NP 会意味着什么」，它直接做成了一支讲解视频 (Asking Fable 5.2 what it would mean if P=NP — answered as a video)
+- 分区: 仅视频/仅视频  作者: imjustnewatai  收录: 2026-12-02
+- 简介: （无）
+- 链接: 介绍: https://x.com/imjustnewatai/status/2126818230882763124
+## 437. 用 Claude（Fable 5.2 / Opus 5.5）在虚幻引擎 5.8 里重建《银翼杀手》一场街景，附完整制作拆解 (A Blade Runner street scene rebuilt in Unreal Engine 5.8 with Claude, with a full breakdown)
+- 分区: 仅视频/仅视频  作者: echtzeittokyo  收录: 2026-12-02
+- 简介: （无）
+- 链接: 介绍: https://x.com/echtzeittokyo/status/2127813220690010219
+## 438. Zhiying · Red Dragon 纸影·赤龙 皮影风动作游戏 (Zhiying · Red Dragon — a shadow-puppet action game)
+- 分区: 游戏  作者: gkxspace  收录: 2026-12-02
+- 简介: 东方剪纸皮影画风的 3D 动作游戏：水墨漆面实时倒影、冲击波涟漪、皮影幕布投影，能弹反弓箭、重斩破盾；Fable 5.2 编排、Opus 5.5 执行，模型用 Tripo 生成，浏览器里能玩 / A 3D action game in a Chinese paper-cut shadow-puppet style, with ink-lacquer reflections, shockwave ripples, arrow parries and shield-breaking heavy slashes. Orchestrated by Fable 5.2 and executed by
+- 链接: 试玩: https://zhiying-60r.pages.dev | 介绍: https://x.com/gkxspace/status/2128090197900611635
+## 439. 用 Fable 5.2 + MCP 一小时设计了三套不同风格的 App 界面，连音效、触感和文案都做了 (Three app UI designs made in an hour with Fable 5.2 + MCP)
+- 分区: 仅视频/仅视频  作者: tobiadonadon_  收录: 2026-12-02
+- 简介: （无）
+- 链接: 介绍: https://x.com/tobiadonadon_/status/2127825058920108225
+## 440. Glasslight 夕阳下的一杯水 (Glasslight — a glass of water in the late sun)
+- 分区: 网页工具  作者: Aurelien_Gz  收录: 2026-12-03
+- 简介: 实时渲染的玻璃折射实验：夕阳斜照下的一杯水，光线穿过玻璃和水面的折射、焦散都在浏览器里实时算出来；作者拍了自家水杯的光影，让 Fable 5.2 照着几乎一比一复刻，应网友要求开源 / A real-time glass refraction experiment: a glass of water in low sunlight, with refraction and caustics computed live in the browser. The author filmed their own glass and had Fable 5.2 recreate it al
+- 链接: 试玩: https://aureliengmz.github.io/glasslight/ | 源码: https://github.com/Aureliengmz/glasslight | 介绍: https://x.com/Aurelien_Gz/status/2128158126171881721
+## 441. Slow Light 90 年代科幻动画风无限缩放 (Slow Light — an infinite zoom in 90s sci-fi anime style)
+- 分区: 网页工具  作者: kevin_t_ngo  收录: 2026-12-03
+- 简介: 用 20 张画讲一部太空歌剧，每张画藏在上一张里面，一路放大就一路往下讲，画风是 90 年代科幻动画；概念图用 fal 生成，再由 Fable 5.2 用 JavaScript 重新画出来 / A space opera told in twenty drawings, each one hidden inside the last: keep zooming in to move the story forward, all in a 90s sci-fi anime style. Concept images were made with fal, then redrawn in J
+- 链接: 试玩: https://kevintngo.com/slow-light/ | 介绍: https://x.com/kevin_t_ngo/status/2128245482740933048
+## 442. Reelbound 浏览器里玩的动作 RPG (Reelbound — an action RPG you play in the browser)
+- 分区: 游戏  作者: kevin_t_ngo  收录: 2026-12-03
+- 简介: 两个人 4 天做出的动作 RPG，直接在浏览器里玩（只支持电脑）；用 fal、Fable 5.2 和虚幻 5.9 做的，另有一页制作日志 / An action RPG two people made in four days with fal, Fable 5.2 and Unreal Engine 5.9, playable in a desktop browser. A separate page logs how it was made.
+- 链接: 试玩: https://www.playreelbound.com/ | 介绍: https://x.com/kevin_t_ngo/status/2128354817794064456
+## 443. The Last Lantern 90 年代卡通风塔防 (The Last Lantern — a tower defense game in 90s cartoon style)
+- 分区: 游戏  作者: kevin_t_ngo  收录: 2026-12-03
+- 简介: 画风像 90 年代动画片的塔防游戏，浏览器里能玩；fal + Fable 5.2 做的，仓库里公开了提示词 / A tower defense game that looks like a 90s cartoon, playable in the browser. Made with fal and Fable 5.2; the prompt is published in the repo.
+- 链接: 试玩: https://kevintngo.github.io/last-lantern/ | 源码: https://github.com/kevintngo/last-lantern | 介绍: https://x.com/kevin_t_ngo/status/2128480691809890782
+## 444. Last Light 单个 HTML 文件里的 Godot 灯塔游戏 (Last Light — a Godot game in a single HTML file)
+- 分区: 游戏  作者: davidpwalter  收录: 2026-12-03
+- 简介: Godot 游戏塞进一个 HTML 文件：WebGPU 渲染、WebGL 兜底，约 10MB 下载，gdscript 直接写在页面里；约 1300 行的 HTML 由 Fable 5.2 写成 / A Godot game packed into one HTML file: WebGPU rendering with a WebGL fallback, about a 10MB download, with the gdscript written right in the page. Fable 5.2 wrote the roughly 1,300-line file.
+- 链接: 试玩: https://shinygen.ai/godot_html/lighthouse_storm.html | 介绍: https://x.com/davidpwalter/status/2127466185021411421
+## 445. CRASHTERRA 一句提示词做出的外星生存射击 (CRASHTERRA — an alien survival shooter from a single prompt)
+- 分区: 游戏  作者: iamchuck504  收录: 2026-12-04
+- 简介: 一句提示词花 2 小时 40 分钟做出的风格化第一人称射击：坠毁在外星球求生，地形、飞船、怪物、武器和音乐音效全用代码生成，没有一个素材文件；Fable 5.2 编排、Opus 5.5 和 Astra 6.2 一起做 / A stylized first-person shooter about surviving a crash on an alien planet, built from one prompt in 2 hours 40 minutes. Terrain, ship, creatures, weapons, music and sound are all generated in code wi
+- 链接: 试玩: https://crashterra.vercel.app | 介绍: https://x.com/iamchuck504/status/2128353925380080013
+## 446. Templo do Véu 面纱神殿 浏览器魂系动作游戏 (Templo do Véu — a browser soulslike)
+- 分区: 游戏  作者: ViktorKav  收录: 2026-12-04
+- 简介: 一天做出的魂系动作游戏：穿过地下神殿挑战 12 米高的守护者，能翻滚、弹反、举盾、喝药，浏览器里能玩，支持键鼠和手柄；Astra 6.2 在 Blender 做 3D、Sol 6.2 写 Godot、Fable 5.2 统筹，模型用 Tripo 生成 / A soulslike made in one day: cross an underground temple and fight a 12-meter guardian, with rolls, parries, blocking and potions. Plays in the browser with mouse and keyboard or an Xbox controller. A
+- 链接: 试玩: https://viktorkav.com.br/apoio/templo-do-veu/ | 源码: https://github.com/viktorkav/templo-do-veu | 介绍: https://x.com/ViktorKav/status/2128450766751019209
+## 447. SUMMER, REWRITTEN 像素风动漫视觉小说 (SUMMER, REWRITTEN — a pixel-art anime visual novel)
+- 分区: 游戏  作者: cryptowluha  收录: 2026-12-04
+- 简介: 一部小小的像素风动漫视觉小说，照着 Pinterest 找的参考图，15 分钟用 Fable 5.2 从零写代码做出来，浏览器里能玩 / A tiny pixel-art anime visual novel built from scratch in code in about 15 minutes with Fable 5.2, using Pinterest references. Playable in the browser.
+- 链接: 试玩: https://cryptowluha.github.io/summer-rewritten/ | 源码: https://github.com/cryptowluha/summer-rewritten | 介绍: https://x.com/cryptowluha/status/2128612954425942030
+## 448. Hongdeng 灯笼长卷 能走进去的 three.js 落地页 (Hongdeng — a three.js landing page you can walk inside)
+- 分区: 3D 世界  作者: titepommee  收录: 2026-12-04
+- 简介: 能走进去的 three.js 落地页：红灯笼、寺庙大钟、云海上飘起的孔明灯；先画水彩概念图，Fable 5.2 做第一版、Opus 5.5 细修 / A walkable three.js landing page with red lanterns, a temple bell and sky lanterns over the clouds. Watercolor concept first, Fable 5.2 for the first pass, Opus 5.5 to refine.
+- 链接: 试玩: https://madebysourasith-sudo.github.io/lantern-night-v2/ | 介绍: https://x.com/titepommee/status/2128544640332865581
+## 449. 不重新生成任何一帧，实时给视频重新打光的工具；Fable 5.2、Gemini 4 Neon 和 Opus 5.5 一起做的 (Relighting a video in real time without regenerating a frame)
+- 分区: 仅视频/仅视频  作者: egebese  收录: 2026-12-04
+- 简介: （无）
+- 链接: 介绍: https://x.com/egebese/status/2128501624524157120
+## 450. Orrow 1600 个 Agent 一周建成的浏览器开放世界 (Orrow — an open world built by 1,600 agents in a week)
+- 分区: 3D 世界  作者: jsnnsa  收录: 2026-12-07
+- 简介: 一周里 1600 多个 Fable 5.2 Agent 一起建的超大开放世界：所有素材都用代码生成，几百个各有故事的地点，全看完要几十个小时，浏览器里几秒就加载好；作者规划每个地点、亲自逛完再口述修改意见 / A huge browser world built in one week by over 1,600 Fable 5.2 agents. Every asset is made with code, there are hundreds of places with their own stories, it takes dozens of hours to see it all, and i
+- 链接: 试玩: https://www.spawn.co/@j/orrow | 介绍: https://x.com/jsnnsa/status/2128957518655180985
+## 451. HOLLOWCORE 程序化关卡的动漫弹幕射击 (HOLLOWCORE — an anime bullet-hell shooter)
+- 分区: 游戏  作者: kevin_t_ngo  收录: 2026-12-07
+- 简介: 用 fal 和 Fable 5.2 做的动漫风弹幕射击，关卡程序化生成，每局都不一样，浏览器直接玩 / An anime bullet-hell shooter with procedural levels, made with fal and Fable 5.2. Every run is different; play it in the browser.
+- 链接: 试玩: https://kevintngo.github.io/hollowcore/ | 源码: https://github.com/kevintngo/hollowcore | 介绍: https://x.com/kevin_t_ngo/status/2129620714445844975
+## 452. Cloud Surfing 在云海上冲浪 (Cloud Surfing)
+- 分区: 3D 世界  作者: Aurelien_Gz  收录: 2026-12-07
+- 简介: 用 Fable 5.2 做的云上冲浪实验，浏览器里能玩，已开源 / An open-source experiment where you surf across a sea of clouds, made with Fable 5.2. Runs in the browser.
+- 链接: 试玩: https://aureliengmz.github.io/cloud-surfing/ | 源码: https://github.com/Aureliengmz/cloud-surfing | 介绍: https://x.com/Aurelien_Gz/status/2128890930107208027
+## 453. 歸藏 Guizang 个人网站 (Guizang — a personal website)
+- 分区: 网页工具  作者: op7418  收录: 2026-12-07
+- 简介: 歸藏重做的个人网站，主要用 Fable 5.2、Google Neon 和 Opus 5.5 做，素材用即梦 CLI 和 Tripo CLI 生成，信息和数据来自他的个人 Agent 记忆项目 / A designer and creator rebuilt his personal site mainly with Fable 5.2, Google Neon and Opus 5.5, with assets from Jimeng CLI and Tripo CLI and data from his personal Agent memory project.
+- 链接: 试玩: https://guizang.ai | 介绍: https://x.com/op7418/status/2129473465493471252
+## 454. SmartCore 照着自拍天空长出来的草地和体积云 (SmartCore — a lawn and volumetric clouds from photos)
+- 分区: 3D 世界  作者: SamGCoder  收录: 2026-12-07
+- 简介: 作者拍了几张天空和草地的照片，让 Fable 5.2 用 C# / Vulkan 程序化渲染出来：一根根长出来的草地，上面是体积云，附完整源码 / The author took photos of the sky and grass and asked Fable 5.2 to render them procedurally in C# and Vulkan: a lawn grown blade by blade under volumetric clouds. Full source included.
+- 链接: 试玩: https://github.com/SamG-Coder/SmartCore | 源码: https://github.com/SamG-Coder/SmartCore | 介绍: https://x.com/SamGCoder/status/2129507103144652938
+## 455. Pot-Hat Penguin 戴锅帽的企鹅横版平台跳跃 (Pot-Hat Penguin — a cozy side-scrolling platformer)
+- 分区: 游戏  作者: 0xRishi  收录: 2026-12-07
+- 简介: 用 Neon 和 Fable 5.2 把 kevin_t_ngo 的一段动画做成了温馨的横版平台跳跃游戏，PixiJS 写的，浏览器里能玩 / Neon and Fable 5.2 turned an animation by kevin_t_ngo into a cozy side-scrolling platformer built with PixiJS. Plays in the browser.
+- 链接: 试玩: https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg | 介绍: https://x.com/0xRishi/status/2128974363798237467
+## 456. Tiny North Pole 迷你圣诞老人工坊 (Tiny North Pole — a tiny Santa's workshop)
+- 分区: 网页工具  作者: anmoltukrel  收录: 2026-12-07
+- 简介: 21 个 Fable 5.2 Agent 一起做的北极圣诞老人工坊小世界：1600 多个小精灵、48 个彩蛋、68 架雪橇等你去找 / A team of 21 Fable 5.2 agents built a tiny working Santa's workshop with 1,600+ elves, 48 easter eggs and 68 sleighs to find.
+- 链接: 试玩: http://tinynorthpole.com | 介绍: https://x.com/anmoltukrel/status/2128972522066481247
+## 457. Enter the Matrix 把摄像头变成黑客帝国代码雨 (Enter the Matrix — your webcam as falling green code)
+- 分区: 网页工具  作者: noclipepe  收录: 2026-12-07
+- 简介: 把摄像头或任意视频变成 3D 绿色代码雨，脸、衣服、手都认得出来；Fable 5.2 花 25 分钟做的，全在浏览器里跑 / Turns your webcam or any video into 3D falling Matrix code while keeping faces, jackets and hands recognizable. Fable 5.2 built it in 25 minutes; it all runs in the browser.
+- 链接: 试玩: https://noclipepe.com/matrix | 源码: https://github.com/noclipepe/enter-the-matrix | 介绍: https://x.com/noclipepe/status/2129191471504834626
+## 458. GeoPin 每日地理钉图小游戏 (GeoPin — a daily geography game)
+- 分区: 游戏  作者: devteamdrew  收录: 2026-12-07
+- 简介: 每天 10 个城市和国家，在地图上钉出位置，满分 1 万；用 Fable 5.2 做、部署在 Netlify / Pin 10 cities and countries on the map every day, for up to 10,000 points. Built with Fable 5.2 and hosted on Netlify.
+- 链接: 试玩: https://playgeopin.netlify.app/ | 介绍: https://x.com/devteamdrew/status/2128545012103418067
+## 459. Thunder Passage 雷暴海面上的小船 (Thunder Passage — a boat on a stormy ocean)
+- 分区: 3D 世界  作者: chetanankola  收录: 2026-12-07
+- 简介: 雷暴里的海面和小船，three.js WebGPU 实时渲染（另有虚幻 WASM 版）；用 Fable 5.2 和 GPT 6.2 Astra 做 / A boat crossing a thunderstorm ocean, rendered in real time with three.js WebGPU (there is also an Unreal WASM version). Made with Fable 5.2 and GPT 6.2 Astra.
+- 链接: 试玩: https://thunder.3ditions.com | 介绍: https://x.com/chetanankola/status/2129381175655530823
+## 460. Fable 5.2 只用着色器和 GLSL 数学写出一段动画，画面、音效和歌全是代码 (An anime made with pure code: shaders, GLSL math and a coded soundtrack)
+- 分区: 仅视频/仅视频  作者: chetaslua  收录: 2026-12-07
+- 简介: （无）
+- 链接: 介绍: https://x.com/chetaslua/status/2129155502840099315
+## 461. 零 Unity 经验 15 小时做出能开的浴缸越野车：悬挂、软轮胎、氮气、会按开关的司机；Hermes Agent 跑 Fable 5.2 和 Opus 5.5，模型用 Meshy (A drivable bathtub buggy in Unity with zero Unity experience)
+- 分区: 仅视频/仅视频  作者: Stefan_3D_AI  收录: 2026-12-07
+- 简介: （无）
+- 链接: 介绍: https://x.com/Stefan_3D_AI/status/2129510365717565648
+## 462. Fable 5.2 用纯 JavaScript 和 pixelcore Skill 做的一段像素动画 (A pixel animation in plain JavaScript with the pixelcore skill)
+- 分区: 仅视频/仅视频  作者: kevin_t_ngo  收录: 2026-12-07
+- 简介: （无）
+- 链接: 介绍: https://x.com/kevin_t_ngo/status/2128693276610097267
+## 463. 不用视频生成模型、低成本做出能实时对话的动画角色 VTuber，会说话、口型和动作都有；用 Claude Code（Fable 5.2）搭的 (A low-cost real-time talking anime avatar, no video model)
+- 分区: 仅视频/仅视频  作者: nakazakifam  收录: 2026-12-07
+- 简介: （无）
+- 链接: 介绍: https://x.com/nakazakifam/status/2129361295195635842
+## 464. Photoreal Room 能在浏览器里走动的写实房间 (Photoreal Room — a photorealistic room you can walk around in the browser)
+- 分区: 3D 世界  作者: Nkondo_funtech  收录: 2026-12-07
+- 简介: 在 Blender 里做的写实房间，搬到浏览器里可以四处走动；制作过程用了 Fable 5.2 / A photorealistic room built in Blender and brought to the browser, where you can walk around it. Fable 5.2 was used for the work.
+- 链接: 试玩: https://nkondo-ft.github.io/photoreal-room-web/ | 介绍: https://x.com/Nkondo_funtech/status/2128708118771286180
+## 465. 让 Fable 5.2 从零生成并设计的一整套 UI 系统 (A full UI system generated and designed from scratch)
+- 分区: 仅视频/仅视频  作者: ryanvogel  收录: 2026-12-07
+- 简介: （无）
+- 链接: 介绍: https://x.com/ryanvogel/status/2128992855536406533
+## 466. 用 Claude Fable 5.2 做的一段动画：人类从泥土到智能的演化 (An animation of human evolution, from clay to intelligence)
+- 分区: 仅视频/仅视频  作者: withbassam  收录: 2026-12-07
+- 简介: （无）
+- 链接: 介绍: https://x.com/withbassam/status/2128792460310528035
+## 467. Robotics Engineering 可交互的机器人工程免费课 (Robotics Engineering — a free interactive robotics course)
+- 分区: 网页工具  作者: eng_khairallah1  收录: 2026-12-08
+- 简介: 16 章从旋转矩阵讲到人形机器人，每章配一个能动手的 3D 模拟：抓取、回流焊、焊接、插线；3D 模型全是 Fable 5.2 用代码生成的，免费、不用注册 / 16 chapters from rotation matrices to humanoids, each with a hands-on 3D simulation: pick and place, reflow, soldering, plugging in. Fable 5.2 generated every 3D model in code. Free, no sign-up.
+- 链接: 试玩: https://openvibes.si/robotics | 介绍: https://x.com/eng_khairallah1/status/2129959413373173790
+## 468. Potato. Finally. 给一颗土豆做的发布会网站 (Potato. Finally. — a launch site for a potato)
+- 分区: 网页工具  作者: noclipepe  收录: 2026-12-08
+- 简介: 20 个 Claude Agent 给一颗 999 美元的土豆做发布会网站：液态玻璃、三种外观，还有 Pro 版；Fable 5.2，花了 46 美元 / 20 Claude agents built a launch site for a $999 potato: liquid glass, 3 finishes, even a Pro version. Fable 5.2, $46.
+- 链接: 试玩: https://noclipepe.com/potato | 介绍: https://x.com/noclipepe/status/2129995094740906477
+## 469. Babushka 冰封城市里的 MMO 射击游戏 (Babushka — an MMO shooter in a frozen city)
+- 分区: 游戏  作者: BabushkaEnjoyer  收录: 2026-12-08
+- 简介: 作者为这个世界写过几部小说，现在用 Claude Fable 5.2 在 Spawn 上把它做成 MMO 射击游戏：坐地铁、偷自行车、接任务，黑狼来了就跑 / The author wrote whole novels set in this world and is now building it on Spawn with Claude Fable 5.2: ride the metro, steal a bike, take quests, and run when the Black Wolves come.
+- 链接: 试玩: https://www.spawn.co/@babushkaenjoyer/babushka | 介绍: https://x.com/BabushkaEnjoyer/status/2129846068888179027
+## 470. 雪境 Snow Realm 3D 圣诞小镇 (Snow Realm — a 3D Christmas town)
+- 分区: 游戏  作者: yanchuanlab  收录: 2026-12-08
+- 简介: 坐麋鹿雪橇飞过极光下的雪谷和冰灯园，看烟花秀，再写一句话放成烟花发给朋友；用 Fable 5.2 和 Gemini Neon 做了 12 天 / Fly a reindeer sleigh through a snowy valley under the aurora, watch a fireworks show, and send a wish as fireworks to a friend. Built in 12 days with Fable 5.2 and Gemini Neon.
+- 链接: 试玩: https://snowrealm.yivano.com | 介绍: https://x.com/yanchuanlab/status/2129932310640574687
+## 471. 让 Fable 5.2 在 Blender 里搭一场《环太平洋》式的 3D 打斗，再用 Higgsfield HappyWan 做成 45 秒动画，花了 2.25 美元 (A Pacific Rim-style 3D fight scene built in Blender, animated with Higgsfield HappyWan)
+- 分区: 仅视频/仅视频  作者: mattshumer_  收录: 2026-12-08
+- 简介: （无）
+- 链接: 介绍: https://x.com/mattshumer_/status/2129971500069376493
+## 472. SKEIN 浏览器里的动作战斗小型 MMO (SKEIN — an action combat micro-MMO in the browser)
+- 分区: 游戏  作者: Pumpnasterr  收录: 2026-12-08
+- 简介: 作者在 Spawn 7 里用 Fable 5.2 每天做 10 小时做出来的：500 多件可换装备、连招战斗、手写剧情任务，两个种族争夺一个破碎的世界，已开放抢先体验 / Built in Spawn 7 with Fable 5.2, ten hours a day: 500+ pieces of modular gear, combo combat, handwritten quests, and two races fighting over a broken world. Live in early access.
+- 链接: 试玩: https://www.spawn.co/@abbidabbi/skein | 介绍: https://x.com/Pumpnasterr/status/2130134186958668208
+## 473. 用 Tripo3D 和 Charakuru 做角色模型，再让 Fable 5.2 照着别人的打光和 UI 流程搭场景，贴图也由它手动转成赛璐璐风，最后做了一个科技感换色转场 (A cel-shaded character and scene with a tech-style color-swap transition)
+- 分区: 仅视频/仅视频  作者: hxhsandy  收录: 2026-12-08
+- 简介: （无）
+- 链接: 介绍: https://x.com/hxhsandy/status/2129959940177756359
+## 474. BLIGHT 魂系 Boss 战试玩 (BLIGHT — a soulslike boss fight demo)
+- 分区: 游戏  作者: xikhar  收录: 2026-12-08
+- 简介: 浏览器里用 Three.js 跑的魂系动作游戏试玩：素材用 Tripo H3.5 等模型生成，角色的骨骼绑定和动画是 Fable 5.2 在 Blender 里做的 / A soulslike action demo that runs in the browser on Three.js. The assets came from Tripo H3.5 and other models on fal, and Fable 5.2 rigged and animated the characters in Blender.
+- 链接: 试玩: https://xikhar.github.io/blight | 介绍: https://x.com/xikhar/status/2130128573747036616
+## 475. Leonida Springs GTA 风开船游戏 (Leonida Springs — a GTA-style boating game)
+- 分区: 游戏  作者: notjazii  收录: 2026-12-08
+- 简介: 一天做出的 GTA 风格开船游戏：Fable 5.2 用 Tripo 生成 3D 模型、Blender 做动画、Three.js 渲染 / A GTA-style boating game made in one day. Fable 5.2 used Tripo for the 3D models, Blender for the animations and Three.js for rendering.
+- 链接: 试玩: https://tests.jazii.dev/tests/fable-5-2-leonida-springs/ | 源码: https://github.com/ItsJazii/Leonida-Springs | 介绍: https://x.com/notjazii/status/2130291304059797834
+## 476. 没有显卡的双核旧 Mac 上，Fable 5.2 照 4 张图在 Blender 里雕出一只大猩猩 (A gorilla sculpted in Blender from 4 images on an old 2-core Mac with no GPU)
+- 分区: 仅视频/仅视频  作者: bubosees  收录: 2026-12-08
+- 简介: （无）
+- 链接: 介绍: https://x.com/bubosees/status/2128905270604550524
+## 477. Ashgate 科幻回合制 RPG (Ashgate — a sci-fi turn-based RPG)
+- 分区: 游戏  作者: kevin_t_ngo  收录: 2026-12-09
+- 简介: 浏览器里直接玩的科幻回合制 RPG，用 fal 和 Fable 5.2 做的 / A sci-fi turn-based RPG you can play in the browser, made with fal and Fable 5.2.
+- 链接: 试玩: https://kevintngo.github.io/ashgate/ | 介绍: https://x.com/kevin_t_ngo/status/2130441103069634673
+## 478. Neon Coast 海滨小镇警匪追车 (Neon Coast — a cop-chase racer in a seaside town)
+- 分区: 游戏  作者: IndieRoom_  收录: 2026-12-09
+- 简介: GTA 6 发售后做的警匪追车赛车：海滨小镇、12 辆车、警察在后面追、3 圈计时；用 Fable 5.2 和 Meshy Agent 做了约 10 小时、花 170 美元，没有手工建模 / A cop-chase racer made after GTA 6 came out: a seaside town, 12 cars, cops on your tail and 3 timed laps. Built with Fable 5.2 and Meshy Agent in about 10 hours for $170, with no hand modeling.
+- 链接: 试玩: https://meshy.land/g/neon-coast-diy57ugzvugx | 介绍: https://x.com/IndieRoom_/status/2127679719244181962
+## 479. Vibe Directing：给 Fable 5.2 一个粗略想法和一部参考影片，它在 Blender 里搭好场景、用 Higgsfield HappyWan 做成动画，Agent 反复生成直到挑出 10 个满意的 (Vibe Directing: a scene blocked out in Blender and animated with Higgsfield HappyWan)
+- 分区: 仅视频/仅视频  作者: mattshumer_  收录: 2026-12-09
+- 简介: （无）
+- 链接: 介绍: https://x.com/mattshumer_/status/2130384945474335173

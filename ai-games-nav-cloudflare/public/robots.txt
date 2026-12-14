@@ -1,0 +1,52 @@
+# PLAYMORA — https://games.playmora.app/
+# AI 游戏展厅：479 部 AI 生成的浏览器游戏 / 3D 世界 / 动画，304 款可试玩，73 个开源。
+# 欢迎搜索引擎与 AI 爬虫收录。机器可读的站点说明见 /llms.txt，全量作品清单见 /llms-full.txt。
+
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /models-admin.html
+Disallow: /api/
+Disallow: /media/
+
+# --- 搜索引擎 ---
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Baiduspider
+Allow: /
+User-agent: YandexBot
+Allow: /
+User-agent: DuckDuckBot
+Allow: /
+
+# --- AI 训练 / 检索爬虫（明确允许） ---
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: Meta-ExternalAgent
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://games.playmora.app/sitemap.xml

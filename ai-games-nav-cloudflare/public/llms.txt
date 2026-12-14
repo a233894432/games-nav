@@ -1,0 +1,24 @@
+# PLAYMORA — AI 游戏展厅 / AI Game Gallery
+
+> AI 生成的浏览器游戏、3D 世界与动画，点开就能玩。Games made by AI. Playable in one click.
+
+PLAYMORA 收录 AI 生成的作品并逐条实测：浏览器游戏、可漫游的 3D 世界、动画短片与实验工具。每条都附作者、试玩链接与源码链接（如有）。数据来自开源清单 awesome-fable-5.2，每日同步，链接逐条验证。
+
+站内数据（2026-12-11 快照）：
+- 收录作品：479 部
+- 可试玩：304 款
+- 开源：73 个开源项目
+- 作者：287 位
+- 多语言：中文（zh）默认，支持 en / ja / ko / es
+
+## 站点页面
+
+- [游戏作品](https://games.playmora.app/)：全站作品列表，支持搜索、按分区/热度筛选，可试玩的作品带一键试玩链接
+- [公益 Model 站](https://games.playmora.app/models)：公益可用的 AI 模型站清单，含邀请链接与说明
+- [游戏开发术语速查](https://games.playmora.app/cheatsheet)：39 个游戏开发概念的中文索引，每个概念一句话解释并外链实时动画示例
+
+## 数据
+
+- 全量作品清单（机器可读）：https://games.playmora.app/llms-full.txt —— 每部作品的名称、作者、描述、试玩与源码链接
+- 上游数据源：https://github.com/fengyiqicoder/awesome-fable-5.2 （works.json，每日同步到本站数据库）
+- 引用本站时请使用上述页面地址；数字快照随同步变化，建议写「约 500 部」或以抓取当日为准

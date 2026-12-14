@@ -6,6 +6,13 @@
 
 ### 新增
 
+- **SEO / AI 收录基建**：[public/robots.txt](ai-games-nav-cloudflare/public/robots.txt) + [scripts/build-seo.mjs](ai-games-nav-cloudflare/scripts/build-seo.mjs)（`npm run seo`，已并入 `npm run data` 链路）
+  - robots.txt：允许全部搜索引擎与 AI 爬虫（GPTBot、ClaudeBot、PerplexityBot 等逐个显式允许），禁 `/admin.html`、`/models-admin.html`、`/api/`、`/media/`
+  - `public/sitemap.xml`：首页 + /models + /cheatsheet 三个可索引页
+  - `public/llms.txt`：面向 AI 的站点导读，数字口径与 docs/promo.md 一致（479/304/73/287）
+  - `public/llms-full.txt`：全量 479 部作品的机器可读清单（名称/作者/描述/试玩/源码），供 AI 一次抓取
+  - 脚本自带校验：robots.txt 的 Sitemap 行与生成站点地址不一致时退出码置 1
+  - 宣传计划文档：[docs/promotion-seo-plan.md](ai-games-nav-cloudflare/docs/promotion-seo-plan.md)（收录基建 / GEO / 社区宣传 / 度量四阶段）
 - **游戏开发术语速查页** `/cheatsheet`：[public/cheatsheet.html](ai-games-nav-cloudflare/public/cheatsheet.html)
   - 收录 39 个游戏开发概念，按 3D 基础 / 游戏手感 / 主循环与时间 / 碰撞与查询 / 游戏系统 / 贴图与材质 / 少画一点 7 章分组
   - 每个概念一张手绘 SVG 示意图 + 一句中文解释，卡片外链 gamedev-cheatsheet.com 原站看实时动画与 prompt
