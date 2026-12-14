@@ -4,6 +4,7 @@ dist/
 .env
 .env.*
 node_modules/
+ai-games-nav-cloudflare/.wrangler/
 yarn-error.log
 miniprogram_npm/
 miniprogram_dist/

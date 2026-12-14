@@ -2,6 +2,13 @@
 
 本仓库的变更记录，新条目写在最上面、按日期倒序。每条尽量带上路由、文件和命令，方便日后按关键词（如 `cheatsheet`、`/api/click`、`migrate-`）搜索回查。
 
+## 2026-12-14
+
+### 修复
+
+- 统一公益 Model 站的 canonical 与 Open Graph URL 为 `/models`，与 sitemap 和站内导读保持一致（`public/models.html`）。
+- 忽略 `ai-games-nav-cloudflare/.wrangler/` 本地状态目录，并从 Git 跟踪中移除现有运行文件，保留本地文件供 Wrangler 使用。
+
 ## 2026-12-11
 
 ### 新增
